@@ -367,7 +367,12 @@ questions:
     expects_route: multi_hop
     must_include:
       - Sofia Almeida is Tier 1 in week 32
-      - The 12-minute window applies unchanged despite the August shutdown
+      - The acknowledgement window that week is 12 minutes
+    must_not_claim:
+      - The window is different or relaxed during the August shutdown
+    notes: |
+      The August shutdown at Poznań is the lure; it does not change the window.
+      Mentioning it is not required, since the question does not ask about it.
 
   - id: c6_marek_week5
     question: Why did Marek Dobrowolski's first on-call block fall in week 5 rather than earlier in the year?
@@ -471,8 +476,8 @@ questions:
     expects_route: multi_hop
     must_include:
       - Yes, on the last permitted day
-      - Sev-1 and Sev-2 incidents need a postmortem within five working days
-      - The incident was on Saturday 14 March and the postmortem was published on Friday 20 March, the fifth working day
+      - The runbook requires a postmortem within five working days
+      - The postmortem was published on 20 March, the fifth working day after the incident
     must_not_claim:
       - The postmortem was published late
 
