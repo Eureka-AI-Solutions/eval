@@ -130,6 +130,49 @@ func writeMeta(path string, m *Meta) error {
 
 func (l *Log) Done(key string) bool { return l.done[key] }
 
+func ReadMeta(dir string) (*Meta, error) {
+	b, err := os.ReadFile(filepath.Join(dir, "meta.json"))
+	if err != nil {
+		return nil, err
+	}
+	m := &Meta{}
+	return m, json.Unmarshal(b, m)
+}
+
+func Latest(dir string) ([]Record, error) {
+	f, err := os.Open(filepath.Join(dir, "records.jsonl"))
+	if err != nil {
+		return nil, err
+	}
+	defer f.Close()
+	var order []string
+	byKey := map[string]Record{}
+	sc := bufio.NewScanner(f)
+	sc.Buffer(make([]byte, 0, 1<<20), 64<<20)
+	for n := 1; sc.Scan(); n++ {
+		var r Record
+		if err := json.Unmarshal(sc.Bytes(), &r); err != nil {
+			return nil, fmt.Errorf("records.jsonl line %d: %w", n, err)
+		}
+		k := r.Key()
+		prev, seen := byKey[k]
+		if !seen {
+			order = append(order, k)
+		}
+		if !seen || r.Error == "" || prev.Error != "" {
+			byKey[k] = r
+		}
+	}
+	if err := sc.Err(); err != nil {
+		return nil, err
+	}
+	out := make([]Record, 0, len(order))
+	for _, k := range order {
+		out = append(out, byKey[k])
+	}
+	return out, nil
+}
+
 func (l *Log) Append(r Record) error {
 	b, err := json.Marshal(r)
 	if err != nil {
