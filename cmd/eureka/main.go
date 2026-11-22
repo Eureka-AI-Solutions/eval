@@ -15,36 +15,11 @@ import (
 	"time"
 
 	"github.com/Eureka-AI-Solutions/eval/internal/corpus"
+	"github.com/Eureka-AI-Solutions/eval/internal/dotenv"
 	"github.com/Eureka-AI-Solutions/eval/internal/eureka"
 	"github.com/Eureka-AI-Solutions/eval/internal/questions"
 	"github.com/Eureka-AI-Solutions/eval/internal/run"
 )
-
-// loadDotEnv reads KEY=VALUE lines from a gitignored .env; real environment variables win
-func loadDotEnv(path string) error {
-	b, err := os.ReadFile(path)
-	if errors.Is(err, os.ErrNotExist) {
-		return nil
-	}
-	if err != nil {
-		return err
-	}
-	for _, line := range strings.Split(string(b), "\n") {
-		line = strings.TrimSpace(line)
-		if line == "" || strings.HasPrefix(line, "#") {
-			continue
-		}
-		k, v, ok := strings.Cut(line, "=")
-		if !ok {
-			return fmt.Errorf("%s: line %q is not KEY=VALUE", path, line)
-		}
-		k, v = strings.TrimSpace(k), strings.Trim(strings.TrimSpace(v), `"'`)
-		if _, set := os.LookupEnv(k); !set {
-			os.Setenv(k, v)
-		}
-	}
-	return nil
-}
 
 func target() string {
 	if u := os.Getenv("EUREKA_URL"); u != "" {
@@ -415,7 +390,7 @@ func main() {
 		fmt.Fprintln(os.Stderr, "usage: eureka upload|status|ask [flags]")
 		os.Exit(2)
 	}
-	if err := loadDotEnv(".env"); err != nil {
+	if err := dotenv.Load(".env"); err != nil {
 		fmt.Fprintln(os.Stderr, "eureka:", err)
 		os.Exit(1)
 	}
