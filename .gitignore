@@ -2,3 +2,6 @@
 /corpora/*/docs/
 
 /.idea/
+
+# eval account credentials
+/.env
