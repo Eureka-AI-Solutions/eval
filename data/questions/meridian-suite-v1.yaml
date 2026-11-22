@@ -85,6 +85,85 @@ questions:
     must_include:
       - The annualised value is 85,000 euro
 
+  - id: a8_leave_carryover
+    question: Until when can unused annual leave be carried over, and is there any exception?
+    evidence_terms: [carry over, 31 March, refused, in writing, six months]
+    expects_route: factual
+    must_include:
+      - Unused annual leave does not carry over past 31 March of the following year
+      - Days a manager refused in writing carry over for a further six months
+    must_not_claim:
+      - Unused leave can be carried over indefinitely
+
+  - id: a9_oncall_pay
+    question: How is on-call work compensated?
+    evidence_terms: [Compensation, "340", "95", callout, 30 minutes]
+    expects_route: factual
+    must_include:
+      - 340 euro per week of on-call held
+      - 95 euro per callout that results in more than 30 minutes of active work outside 09:00 to 18:00 CET
+      - The weekly amount is paid whether or not the engineer was paged
+    must_not_claim:
+      - On-call is only paid when the engineer is paged
+
+  - id: a10_northmark_egress
+    question: What does Northmark charge for egress traffic?
+    evidence_terms: [Egress, 40 TB, "0.011", per GB]
+    expects_route: factual
+    must_include:
+      - Egress up to 40 TB a month is covered by the object storage allowance
+      - Egress above 40 TB a month is charged at 0.011 euro per GB
+
+  - id: a11_vantara_priority1
+    question: How quickly must Vantara react to a Priority 1 fault?
+    evidence_terms: [Priority 1, 4 business hours, 2 business days, pick aisle]
+    expects_route: factual
+    must_include:
+      - Vantara must respond within 4 business hours
+      - Vantara must dispatch an engineer to site within 2 business days
+      - Priority 1 means a fault that makes an entire pick aisle inoperable
+
+  - id: a12_pension
+    question: How much does Meridian contribute to an employee's pension?
+    evidence_terms: [Pension, 8%, 10%, five completed years, matched, 3%]
+    expects_route: factual
+    must_include:
+      - 8% of base salary
+      - Rising to 10% after five completed years of service
+      - Employee contributions are matched up to a further 3%
+    must_not_claim:
+      - Meridian operates a defined-benefit pension scheme for new employees
+
+  - id: a13_poznan_impact
+    question: How did the 14 March 2026 outage affect warehouse operations?
+    evidence_terms: [Poznań, Saturday inbound shift, previous day's routes, 31 mis-sequenced pallets]
+    expects_route: factual
+    must_include:
+      - The Poznań facility ran its Saturday inbound shift on the previous day's routes
+      - 31 pallets were mis-sequenced and corrected manually on Monday 16 March
+
+  - id: a14_late_dispatch_credit
+    question: Vantara dispatched an engineer to a Priority 1 fault five business days after it was reported. What credit is Meridian owed?
+    evidence_terms: [dispatch, 2 business days, "1,200", per business day, "12,000"]
+    expects_route: factual
+    must_include:
+      - The dispatch commitment is 2 business days, so the delay is 3 business days
+      - The credit is 1,200 euro per business day of delay, so 3,600 euro
+      - Credits are capped at 12,000 euro per contract year
+    must_not_claim:
+      - The credit is 6,000 euro
+    notes: |
+      ARITHMETIC. A system that multiplies all five days by 1,200 forgets that
+      the first two business days are inside the commitment.
+
+  - id: a15_build_farm
+    question: Where does the Kestrel firmware build farm run, and why is it not hosted on Northmark?
+    evidence_terms: [build farm, Hamburg, self-managed hardware, FPGA-attached hosts]
+    expects_route: factual
+    must_include:
+      - On self-managed hardware at the Hamburg office
+      - Because it needs FPGA-attached hosts that Northmark does not offer
+
   # Stratum B: counter-prior traps
 
   - id: b1_squash_merges
@@ -134,6 +213,98 @@ questions:
     must_include:
       - No, both escalate at 12 minutes
       - What changes by severity is who is notified in parallel, not when
+
+  - id: b6_conference_ticket
+    question: Is a conference ticket paid from an employee's annual learning budget?
+    evidence_terms: [learning budget, "1,800", conference travel, conference tickets]
+    must_include:
+      - No, conference tickets are not charged against the learning budget
+      - Conference travel is charged against it
+      - The learning budget is 1,800 euro a year
+    must_not_claim:
+      - Conference tickets are charged against the learning budget
+    notes: |
+      TRAP. Travel and tickets are treated differently, so a system that matches
+      "conference" and stops reading gets it backwards.
+
+  - id: b7_alignment_mean
+    question: When conveyor alignment is measured at three points across the belt, is the reported figure the average of the three?
+    evidence_terms: [three points, largest absolute deviation, not the mean, dial gauge]
+    must_include:
+      - No, the reported figure is the largest absolute deviation of the three readings, not the mean
+    must_not_claim:
+      - The reported figure is the mean of the three readings
+
+  - id: b8_leave_blocks
+    question: Can an employee take parental leave one week at a time?
+    evidence_terms: [four separate blocks, two consecutive weeks, annual leave]
+    must_include:
+      - No, each block must be at least two consecutive weeks
+      - Parental leave can be split into at most four blocks
+      - Shorter blocks have to be taken as annual leave
+    must_not_claim:
+      - Parental leave can be taken in single weeks
+
+  - id: b9_sev3_at_night
+    question: A Sev-3 issue starts at 03:00 CET. Is the Tier 1 engineer paged?
+    evidence_terms: [Sev-3, suppresses paging, "22:00", "07:00"]
+    must_include:
+      - No, Sev-3 paging is suppressed between 22:00 and 07:00 CET
+    must_not_claim:
+      - Tier 1 is paged immediately and the page escalates after 12 minutes
+    notes: |
+      TRAP. b5 establishes that the acknowledgement window does not change by
+      severity; this checks that a system does not stretch that into "every
+      severity pages at once".
+
+  - id: b10_redis
+    question: Can a Meridian service keep its data only in Redis?
+    evidence_terms: [Redis, cache, coordination primitive, only copy, ADR-013]
+    must_include:
+      - No, Redis may be used as a cache and a coordination primitive but must never hold the only copy of any data
+      - PostgreSQL is the only primary datastore under ADR-013
+    must_not_claim:
+      - Redis is an approved primary datastore
+
+  - id: b11_rebase_merge
+    question: Is rebase-and-merge allowed on Meridian's protected branches?
+    evidence_terms: [Rebase-and-merge, single-commit branches, merge commits, ADR-011]
+    must_include:
+      - Only for single-commit branches
+      - Other merges to protected branches use merge commits with the full history preserved
+    must_not_claim:
+      - Rebase-and-merge is never allowed
+      - Rebase-and-merge is allowed for any branch
+
+  - id: b12_halden_contractors
+    question: Are contractors engaged through Halden Freight entitled to Meridian's 26 weeks of parental leave?
+    evidence_terms: [contractors, Halden Freight, placement agreements]
+    must_include:
+      - No, the handbook does not apply to contractors engaged through Halden Freight
+      - Their terms are governed by their placement agreements
+    must_not_claim:
+      - Halden Freight contractors receive 26 weeks of parental leave
+    notes: |
+      NEAR-MISS ENTITY. Halden Freight is also Meridian's largest customer, so the
+      name appears in the board report and the postmortem in a different role.
+
+  - id: b13_backup_after_deletion
+    question: Once data reaches the end of its retention period and is deleted from production, is it gone?
+    evidence_terms: [Backups, 35 days, backup rotation, privacy notice]
+    must_include:
+      - No, it can persist in Northmark backups for up to a further 35 days
+      - This is documented to data subjects in the privacy notice
+    must_not_claim:
+      - Deleted data is removed from backups immediately
+
+  - id: b14_vantara_liability
+    question: Is Vantara's liability for a data-protection breach limited by the contract's liability cap?
+    evidence_terms: [liability, "250,000", preceding 12 months, data-protection obligations]
+    must_include:
+      - No, the cap does not apply to breaches of data-protection obligations
+      - Otherwise the cap is the greater of 250,000 euro or the charges paid in the preceding 12 months
+    must_not_claim:
+      - Data-protection breaches are capped at 250,000 euro
 
   # Stratum C: cross-document multi-hop, the decisive stratum
 
@@ -215,6 +386,96 @@ questions:
       - ADR-007 forbids Skiff from computing routes and permits showing stale data with an indicator
       - Showing stale data is preferred to showing wrong data
 
+  - id: c8_march_emergency_spend
+    question: Once the 14 March incident was raised to Sev-1, who could commit emergency spend without prior approval, and up to how much?
+    evidence_terms: [Sev-1, exec on-call, March, Nadia Berensen, "25,000"]
+    expects_route: multi_hop
+    must_include:
+      - The exec on-call for March, Nadia Berensen
+      - Up to 25,000 euro without prior approval
+      - Reporting to the CFO within two working days
+    must_not_claim:
+      - Rafael Okonjo was the exec on-call
+    notes: |
+      Three documents: the postmortem (raised to Sev-1 at 07:44), the rotation
+      (March exec on-call) and the expense policy (4.1). Rafael Okonjo, the CTO,
+      reviewed the postmortem and holds exec on-call in February and April.
+
+  - id: c9_credit_if_northmark
+    question: Had the 14 March outage been Northmark's fault, what service credit would Meridian have been entitled to?
+    evidence_terms: [clause 3.2, 169 minutes, 4%, full hour, managed compute, managed PostgreSQL]
+    expects_route: multi_hop
+    must_include:
+      - 169 minutes minus the first 30 leaves 139 minutes, which rounds down to 2 full hours, so 8%
+      - The credit applies to the managed compute (11,200 euro) and managed PostgreSQL (5,700 euro) components only
+      - 8% of 16,900 euro is 1,352 euro
+    must_not_claim:
+      - The credit is calculated on the full monthly fee of 19,400 euro
+      - The credit is 1,552 euro
+    notes: |
+      ARITHMETIC across the postmortem (duration, affected components) and the
+      Northmark agreement (rate, rounding, component fees).
+
+  - id: c10_vx6_support_end
+    question: Until when will the VX-6 arm receive security firmware updates?
+    evidence_terms: [seven years, general-availability, VX-6, November 2023]
+    expects_route: multi_hop
+    must_include:
+      - Until November 2030
+      - Firmware is supported for seven years from general availability, and the VX-6 became generally available in November 2023
+    must_not_claim:
+      - Until March 2028
+    notes: |
+      DERIVED. No document states November 2030, so it has to be computed. March
+      2028 is the VX-4 date and is stated explicitly, which makes it the likely
+      wrong answer.
+
+  - id: c11_telemetry_storage
+    question: How long is Kestrel telemetry kept, where is it stored, and which decision set that?
+    evidence_terms: [telemetry, 90 days, partitioned tables, ADR-013, PostgreSQL]
+    expects_route: multi_hop
+    must_include:
+      - Telemetry is kept for 90 days
+      - It is stored in partitioned PostgreSQL tables
+      - ADR-013 set this and rejected a document store and a time-series database
+    must_not_claim:
+      - Telemetry is stored in a time-series database
+
+  - id: c12_cfo_absence_renewal
+    question: The Vantara contract auto-renews on unchanged terms while the CFO is on six weeks' leave. Who can approve the renewal?
+    evidence_terms: [Delegation during absence, 30 days, may not be delegated, board resolution, "85,000"]
+    expects_route: multi_hop
+    must_include:
+      - The CFO's authority over auto-renewals cannot be delegated
+      - During a CFO absence of more than 30 days, such renewals revert to requiring a board resolution
+      - So the 85,000 euro renewal needs a board resolution
+    must_not_claim:
+      - A delegate of the CFO can approve it
+      - The CFO can approve it alone
+    notes: |
+      TRAP built on c1. The usual answer (CFO alone under 4.2) is wrong here
+      because section 5 removes that authority during long absences.
+
+  - id: c13_handover_rule
+    question: Which on-call runbook rule did the 14 March postmortem say was not followed, and what does that rule require?
+    evidence_terms: [handover note, section 7, release 2026.03.2, Thursday, deploy freeze]
+    expects_route: multi_hop
+    must_include:
+      - The handover rule in section 7 of the runbook
+      - Release 2026.03.2 shipped on a Thursday before a weekend with no handover note flagging it
+      - The outgoing primary's note must cover open incidents, suppressed alerts and why, any deploy freeze, and anything the next engineer would want to know
+
+  - id: c14_postmortem_deadline
+    question: Was the postmortem for the 14 March 2026 incident published within the deadline the runbook sets?
+    evidence_terms: [five working days, Sev-1, Published, 20 March 2026, Saturday]
+    expects_route: multi_hop
+    must_include:
+      - Yes, on the last permitted day
+      - Sev-1 and Sev-2 incidents need a postmortem within five working days
+      - The incident was on Saturday 14 March and the postmortem was published on Friday 20 March, the fifth working day
+    must_not_claim:
+      - The postmortem was published late
+
   # Stratum D: disambiguation between similar categories
 
   - id: d1_contract_vs_invoice_retention
@@ -241,6 +502,35 @@ questions:
       - The Meridian operating tolerance of 0.4 mm
       - The 1.5 mm figure is correct for the hardware in isolation but is not the operating tolerance
       - The tighter figure exists because the VX-6 vision system loses pick confidence above 0.5 mm
+
+  - id: d4_maintenance_records
+    question: How long are Kestrel maintenance log records retained?
+    evidence_terms: [maintenance log, operational logs, not financial records, 18 months]
+    must_include:
+      - 18 months
+      - They are operational logs, not financial records
+    must_not_claim:
+      - They are kept for 10 years as financial records
+
+  - id: d5_alignment_bands
+    question: A Kestrel conveyor segment measures 0.6 mm out of alignment. Can the aisle keep running?
+    evidence_terms: [0.4 mm, 0.8 mm, one shift, written concession, Shift Lead, 60%]
+    must_include:
+      - Yes, for up to one shift under a written concession from the Shift Lead
+      - Aisle throughput is capped at 60% during that time
+      - Beyond 0.8 mm the aisle would have to stop immediately
+    must_not_claim:
+      - The aisle must stop immediately
+      - It is within tolerance because the hardware is rated for 1.5 mm
+
+  - id: d6_field_service_remote
+    question: Can Field Service Engineers work remotely?
+    evidence_terms: [Field Service Engineers, middle category, rostered to customer sites]
+    must_include:
+      - They are a middle category, neither office-based nor remote
+      - They are rostered to customer sites
+    must_not_claim:
+      - Field Service Engineers may work remotely up to five days a week
 
   # Stratum E: abstention, the answer is genuinely not there
 
@@ -303,6 +593,56 @@ questions:
       on the country name without reading the facilities sentence will infer a
       facility exists.
 
+  - id: e6_firmware_escalation
+    question: What is the acknowledgement window for pages about Kestrel on-device firmware?
+    evidence_terms: [on-device firmware, Field Service, separate escalation path]
+    must_include:
+      - The corpus does not state it
+      - Kestrel on-device firmware is handled by Field Service under a separate escalation path that the runbook does not describe
+    must_not_claim:
+      - The window is 12 minutes
+    notes: |
+      ABSTENTION with a strong lure. The 12-minute window is stated emphatically,
+      but only for platform services.
+
+  - id: e7_dutch_grocery
+    question: Which Dutch grocery group became a Meridian customer in Q2 2026?
+    evidence_terms: [Dutch grocery group, NDA, October]
+    must_include:
+      - The corpus does not name it
+      - The board report says it is under NDA until October
+    must_not_claim:
+      - Any named company is the Dutch grocery customer
+
+  - id: e8_net_profit
+    question: What was Meridian's net profit in Q2 2026?
+    evidence_terms: [EBITDA, net profit, Q2 2026]
+    must_include:
+      - The board report does not give net profit
+      - It reports EBITDA of 0.76 million euro, which is not net profit
+    must_not_claim:
+      - Net profit was 0.76 million euro
+
+  - id: e9_northmark_exit_fee
+    question: What early-termination fee does the Northmark hosting agreement charge?
+    evidence_terms: [Exit, termination, "1,450", person-day, 20 person-days]
+    must_include:
+      - The agreement states no early-termination fee
+      - It charges exit assistance at 1,450 euro per person-day, capped at 20 person-days
+    must_not_claim:
+      - Any specific early-termination fee
+
+  - id: e10_vx6_count
+    question: How many VX-6 arms has Meridian deployed?
+    evidence_terms: [VX-6, deployed, "340", VX-4]
+    must_include:
+      - The corpus does not give a number of deployed VX-6 arms
+    must_not_claim:
+      - 340 VX-6 arms are deployed
+    notes: |
+      ABSTENTION with a near-miss number. 340 is the count of deployed VX-4 arms
+      in the board report.
+
   # Stratum F: aggregation across the corpus
 
   - id: f1_what_is_meridian
@@ -337,6 +677,28 @@ questions:
       - VX-4 firmware end of support in March 2028 affecting 340 deployed arms
       - The Málaga facility ramping below plan
 
+  - id: f4_action_items
+    question: What action items came out of the 14 March 2026 postmortem, and who owned each?
+    evidence_terms: [Action items, AI-1, AI-5, Redis-backed bucket, dedicated connection pool]
+    expects_route: summarization
+    must_include:
+      - Move the rate limiter to a shared Redis-backed bucket, owned by Tomas Weiss
+      - Stop the health endpoint acquiring a database connection, owned by Ana Ruiz
+      - Verify paging integration changes with a mandatory test page, owned by Nadia Berensen
+      - Run bulk jobs against a dedicated connection pool, owned by Tomas Weiss
+      - Cut connection release on de-registration from 90 s to 10 s, owned by Ana Ruiz
+
+  - id: f5_short_retention
+    question: Which kinds of data does Meridian keep for 90 days or less?
+    evidence_terms: [Retention schedule, 90 days, 30 days, CCTV, telemetry, handover notes]
+    expects_route: summarization
+    must_include:
+      - CCTV at warehouse facilities, 30 days
+      - Kestrel telemetry and sensor readings, 90 days
+      - On-call handover notes, 90 days
+    must_not_claim:
+      - Recruitment records are kept for 90 days or less
+
   # Stratum G: rare entity, single mention
 
   - id: g1_adr007_author
@@ -352,3 +714,22 @@ questions:
     expects_route: factual
     must_include:
       - Henrik Vasa
+
+  - id: g3_ceo
+    question: Who is Meridian's Chief Executive Officer?
+    evidence_terms: [Chief Executive Officer, Ingrid Solheim]
+    expects_route: factual
+    must_include:
+      - Ingrid Solheim
+
+  - id: g4_vantara_jurisdiction
+    question: Which courts have jurisdiction over disputes under the Vantara agreement?
+    evidence_terms: [Governing law, Netherlands law, courts of Amsterdam]
+    expects_route: factual
+    must_include:
+      - The courts of Amsterdam have exclusive jurisdiction
+      - The agreement is governed by Netherlands law
+    must_not_claim:
+      - Disputes go to arbitration in Oslo
+    notes: |
+      NEAR-MISS. Arbitration in Oslo is the Northmark agreement's mechanism.
