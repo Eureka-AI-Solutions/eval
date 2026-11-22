@@ -1,0 +1,98 @@
+[names]
+# people
+Weiss
+Ruiz
+Raghunathan
+Dobrowolski
+Virtanen
+Almeida
+Berensen
+Okonjo
+Lindqvist
+Solheim
+Vasa
+
+# vendors, customers, partners
+Vantara
+Northmark
+Halden
+Sagres
+Nordvest
+Bräuer
+Rinnehalt
+Iberia
+Oslo Chamber
+
+# teams and products
+Customer Portal
+Platform Engineering
+People Operations
+Data Engineering
+Field Service
+Meridian Platform
+
+# systems
+Kestrel
+Tallow
+Skiff
+Control Plane
+PostgreSQL
+
+# document and record identifiers
+ADR-
+INC-
+VNT-
+NMK-
+FY2027
+
+# places
+Hamburg
+Poznań
+Málaga
+Trondheim
+Stavanger
+Oslo
+Norway
+Portugal
+Spain
+Netherlands
+
+# roles and bodies that answer questions
+Tier
+Chief Financial Officer
+Chief Technology Officer
+Chief Executive Officer
+Data Protection Officer
+Supervisory Board
+Audit Committee
+Shift Lead
+
+[topics]
+on-call
+on call
+rotation
+squash
+retention
+deletion
+hosting
+parental
+medical certificate
+stock option
+expense
+reimbursement
+per diem
+revenue
+maintenance
+technician
+tolerance
+conveyor
+limiter
+rate limit
+installation
+benefits
+handbook
+board report
+CFO
+CTO
+CEO
+DPO

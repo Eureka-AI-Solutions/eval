@@ -1,0 +1,116 @@
+{
+  "corpus": "meridian-10k",
+  "generator": "corpusgen/1",
+  "seed": 20261122,
+  "tokenizer": "o200k_base",
+  "target_tokens": 10000,
+  "total_tokens": 10580,
+  "core_tokens": 10580,
+  "filler_tokens": 0,
+  "core_docs": 11,
+  "filler_docs": 0,
+  "filler_by_kind": {},
+  "rejected_drafts": 0,
+  "corpus_sha256": "76fab9c7642444f714aa9bb3641015cfa8eae7bb1baa7fabdd24d48de1cc8514",
+  "files": [
+    {
+      "order": 1,
+      "name": "runbook-oncall.md",
+      "role": "core",
+      "tokens": 867,
+      "start_token": 0,
+      "depth": 0,
+      "sha256": "42be1125ee905f88f8516a7433b52aa75bff9ef54b3ae909928ae9b28bf0f1e8"
+    },
+    {
+      "order": 2,
+      "name": "handbook-benefits.md",
+      "role": "core",
+      "tokens": 962,
+      "start_token": 867,
+      "depth": 0.0819,
+      "sha256": "aca17bed53b5d9ee9bba6c0bbb692f22a733b5b80e20b0039dd9cfb2ae3e75e3"
+    },
+    {
+      "order": 3,
+      "name": "vendor-vantara-contract.md",
+      "role": "core",
+      "tokens": 743,
+      "start_token": 1829,
+      "depth": 0.1729,
+      "sha256": "a7864f22eedf7b901aec1d58a59ccf1a5858e6a6ea762e344dd36fd16ce5a1a2"
+    },
+    {
+      "order": 4,
+      "name": "postmortem-2026-03-14.md",
+      "role": "core",
+      "tokens": 1257,
+      "start_token": 2572,
+      "depth": 0.2431,
+      "sha256": "922899027fcce6fa4bc2fa791b43e7401a7e7d5fda2cd5385d558974f93d67ab"
+    },
+    {
+      "order": 5,
+      "name": "board-report-q2-2026.md",
+      "role": "core",
+      "tokens": 1116,
+      "start_token": 3829,
+      "depth": 0.3619,
+      "sha256": "1be6c7cb3491636f9f24458822ab791bf7a78cf40c0d9a37acba27044306a035"
+    },
+    {
+      "order": 6,
+      "name": "adr-catalogue.md",
+      "role": "core",
+      "tokens": 1038,
+      "start_token": 4945,
+      "depth": 0.4674,
+      "sha256": "50648d435da416c7efe2c86e60acd09f270ceb468e4cac5aad1be0ddf045730c"
+    },
+    {
+      "order": 7,
+      "name": "oncall-rotation-2026.md",
+      "role": "core",
+      "tokens": 1282,
+      "start_token": 5983,
+      "depth": 0.5655,
+      "sha256": "6199ed26418ad62a8b70a9c545a7b69e1b87c64816b4087dd4c6492d6462c838"
+    },
+    {
+      "order": 8,
+      "name": "data-retention-policy.md",
+      "role": "core",
+      "tokens": 856,
+      "start_token": 7265,
+      "depth": 0.6867,
+      "sha256": "f2d98e7b3830f314b65db82b412a1edb2f947d667b4fa398d8bd6165f8bd1e65"
+    },
+    {
+      "order": 9,
+      "name": "expense-policy.md",
+      "role": "core",
+      "tokens": 802,
+      "start_token": 8121,
+      "depth": 0.7676,
+      "sha256": "ea1e0a2f5e78c972df6f45fa7d52087f66c2f4697f91e13a63ac5758ae5b3f23"
+    },
+    {
+      "order": 10,
+      "name": "vendor-northmark-contract.md",
+      "role": "core",
+      "tokens": 720,
+      "start_token": 8923,
+      "depth": 0.8434,
+      "sha256": "3b626593f154ed79346bd8d3a20fd95eda4d34c35a377d433da553876650a446"
+    },
+    {
+      "order": 11,
+      "name": "kestrel-maintenance.md",
+      "role": "core",
+      "tokens": 937,
+      "start_token": 9643,
+      "depth": 0.9114,
+      "sha256": "47a8be9e0628c34756ea410a8d0a696a1c4d07c9f6ff74f7732f1612c553e645"
+    }
+  ]
+}

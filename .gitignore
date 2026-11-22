@@ -1,0 +1,4 @@
+# generated corpus files
+/corpora/*/docs/
+
+/.idea/

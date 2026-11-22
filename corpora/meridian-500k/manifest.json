@@ -1,0 +1,5297 @@
+{
+  "corpus": "meridian-500k",
+  "generator": "corpusgen/1",
+  "seed": 20261122,
+  "tokenizer": "o200k_base",
+  "target_tokens": 500000,
+  "total_tokens": 500815,
+  "core_tokens": 10580,
+  "filler_tokens": 490235,
+  "core_docs": 11,
+  "filler_docs": 517,
+  "filler_by_kind": {
+    "design-note": 52,
+    "incident-reviews": 53,
+    "meeting-minutes": 56,
+    "project-status": 44,
+    "service-runbook": 60,
+    "site-newsletter": 52,
+    "sprint-reports": 49,
+    "ticket-export": 44,
+    "training-records": 59,
+    "vendor-reviews": 48
+  },
+  "rejected_drafts": 0,
+  "corpus_sha256": "e1fdbc474be7651dbba8b1aeed0d3077c2695c0b0ba0da6bd56fb34c17745246",
+  "files": [
+    {
+      "order": 1,
+      "name": "vendor-reviews-ostwind-fuel-cards-0001.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 908,
+      "start_token": 0,
+      "depth": 0,
+      "sha256": "7d773511907152853a5cfd148add9428e2b31fafd8900f8f06c6903727a5ae75"
+    },
+    {
+      "order": 2,
+      "name": "training-records-leipzig-0002.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1017,
+      "start_token": 908,
+      "depth": 0.0018,
+      "sha256": "6ed3f0db97ca4f1cec0b440d8692acdd0645538517a7fb4d5cf78b75b6b6ced0"
+    },
+    {
+      "order": 3,
+      "name": "training-records-brno-0003.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1229,
+      "start_token": 1925,
+      "depth": 0.0038,
+      "sha256": "eca34167c6c558416aadd065b78c68039c14e19fdcf3e26723071e1f8e1f28de"
+    },
+    {
+      "order": 4,
+      "name": "site-news-linz-2025-10-0004.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 248,
+      "start_token": 3154,
+      "depth": 0.0063,
+      "sha256": "efa34b6a0205a2ac16e3efd0ef98b3a866e1cd9df4455ae90e65922f243cbef3"
+    },
+    {
+      "order": 5,
+      "name": "minutes-capacity-review-0005.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1198,
+      "start_token": 3402,
+      "depth": 0.0068,
+      "sha256": "06961bcbdc739845ce3f0a111a36424e591b01cea6eef7f374769fb8501c6dde"
+    },
+    {
+      "order": 6,
+      "name": "sprint-reports-fleet-systems-0006.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 821,
+      "start_token": 4600,
+      "depth": 0.0092,
+      "sha256": "e9d687271749250fb092f3dbfbb02e70d416d6da5394764eb6b661c32cf8d1e9"
+    },
+    {
+      "order": 7,
+      "name": "site-news-leipzig-2026-06-0007.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 226,
+      "start_token": 5421,
+      "depth": 0.0108,
+      "sha256": "98b4bd8acba6b46b4e35bbf42f3c1cd9b9a55c895e6ae58acbd93b257d2e4abc"
+    },
+    {
+      "order": 8,
+      "name": "training-records-antwerp-0008.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 834,
+      "start_token": 5647,
+      "depth": 0.0113,
+      "sha256": "9ae8ef153563026ec00795057ffdd4e3bb8987535da9227b9aa3730ec2c8eba1"
+    },
+    {
+      "order": 9,
+      "name": "site-news-antwerp-2026-06-0009.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 271,
+      "start_token": 6481,
+      "depth": 0.0129,
+      "sha256": "b89b500efac81b9b12efc36e59545864d2b1a7b1cc5bde9948cf966edee932b8"
+    },
+    {
+      "order": 10,
+      "name": "incident-reviews-june-2026-0010.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 966,
+      "start_token": 6752,
+      "depth": 0.0135,
+      "sha256": "96b6579fbe6f70e423498a6da6b7c1dc567d1cfc111c0b3eb47df021c20547ab"
+    },
+    {
+      "order": 11,
+      "name": "sprint-reports-mobile-apps-0011.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1247,
+      "start_token": 7718,
+      "depth": 0.0154,
+      "sha256": "43903a518a709a6d7870ce86cf074d4acc6764cddf8b31548100764eefa585a8"
+    },
+    {
+      "order": 12,
+      "name": "minutes-capacity-review-0012.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 853,
+      "start_token": 8965,
+      "depth": 0.0179,
+      "sha256": "3ae5c5d1f6ff52d7d304ea87146e55bacbbd385c36c88072fc90da1673f047fa"
+    },
+    {
+      "order": 13,
+      "name": "runbook-marlin-0013.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 454,
+      "start_token": 9818,
+      "depth": 0.0196,
+      "sha256": "4ec4ef3595d2b1bf1abd9d62b938c6547fda002c910036c9bcfdfa1d881c3b3e"
+    },
+    {
+      "order": 14,
+      "name": "site-news-bologna-2025-05-0014.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 247,
+      "start_token": 10272,
+      "depth": 0.0205,
+      "sha256": "61810e4089de6180548d63340dd6f123655645b5cdd6340b27b591b584b4be1a"
+    },
+    {
+      "order": 15,
+      "name": "minutes-architecture-guild-0015.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1026,
+      "start_token": 10519,
+      "depth": 0.021,
+      "sha256": "1b7de5ecedadef5d86f8b51c8ce985272efc9aa4253117b97715a1825a26d41d"
+    },
+    {
+      "order": 16,
+      "name": "runbook-wren-0016.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 429,
+      "start_token": 11545,
+      "depth": 0.0231,
+      "sha256": "0a94a51137604544769f2c17e1ead450949772f17b9fa83d90ab50cf84213d87"
+    },
+    {
+      "order": 17,
+      "name": "incident-reviews-april-2026-0017.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1332,
+      "start_token": 11974,
+      "depth": 0.0239,
+      "sha256": "bb0cfff34f3b88c7330e8b898933537d9083e719d3ebb6a43c3b801701dc4363"
+    },
+    {
+      "order": 18,
+      "name": "support-tickets-batch-0018.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1078,
+      "start_token": 13306,
+      "depth": 0.0266,
+      "sha256": "113a6391de19c5e6eb59acdc2b025a780c6797b1644369c12f82c7086003915a"
+    },
+    {
+      "order": 19,
+      "name": "runbook-wren-0019.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 426,
+      "start_token": 14384,
+      "depth": 0.0287,
+      "sha256": "7a4b9ef1abba410776d2f777cef4cb7b00788b56d8154cf859c3237e861e4ba4"
+    },
+    {
+      "order": 20,
+      "name": "runbook-bellwether-0020.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 409,
+      "start_token": 14810,
+      "depth": 0.0296,
+      "sha256": "8379ae396af0e91d2a8ea6b952f95ef5c96f97c3a14bc4c37d45bfb5e386d2a2"
+    },
+    {
+      "order": 21,
+      "name": "training-records-lyon-0021.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1032,
+      "start_token": 15219,
+      "depth": 0.0304,
+      "sha256": "e7137ee4ae2f1b48782fa39afe7acf1f96b7af52958752737ba4ac797ff2b179"
+    },
+    {
+      "order": 22,
+      "name": "incident-reviews-april-2026-0022.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1155,
+      "start_token": 16251,
+      "depth": 0.0324,
+      "sha256": "ee001779905c95206ef7311e20b99e9c529e5f2d2544ddaf88d5640d80caf6a0"
+    },
+    {
+      "order": 23,
+      "name": "incident-reviews-july-2026-0023.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1540,
+      "start_token": 17406,
+      "depth": 0.0348,
+      "sha256": "80ed56a68307dd6818dfdb164fb339da06f964d4d9a74fdd31598795b89a3faf"
+    },
+    {
+      "order": 24,
+      "name": "runbook-marlin-0024.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 427,
+      "start_token": 18946,
+      "depth": 0.0378,
+      "sha256": "72ab5ba2dcecb02d881680a18a14fc672a601783be6bb08b5ed9317e5163ef82"
+    },
+    {
+      "order": 25,
+      "name": "vendor-reviews-ferrous-rail-partners-0025.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1157,
+      "start_token": 19373,
+      "depth": 0.0387,
+      "sha256": "0c1e67e75acdf544090ce52fa52fd571b6e46bd91702005b656c39050d6d51f3"
+    },
+    {
+      "order": 26,
+      "name": "status-shipment-tracking-search-0026.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1711,
+      "start_token": 20530,
+      "depth": 0.041,
+      "sha256": "7b76fae59305a4cc413953062b4c16a587759d9f4e59c769c73cd2e8fd92dd0d"
+    },
+    {
+      "order": 27,
+      "name": "support-tickets-batch-0027.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1443,
+      "start_token": 22241,
+      "depth": 0.0444,
+      "sha256": "870007ad6e0160a635bf83b5ade2c1f12219b139f7210c3392dbef3de9a74c6b"
+    },
+    {
+      "order": 28,
+      "name": "runbook-oncall.md",
+      "role": "core",
+      "tokens": 867,
+      "start_token": 23684,
+      "depth": 0.0473,
+      "sha256": "42be1125ee905f88f8516a7433b52aa75bff9ef54b3ae909928ae9b28bf0f1e8"
+    },
+    {
+      "order": 29,
+      "name": "runbook-granary-0028.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 396,
+      "start_token": 24551,
+      "depth": 0.049,
+      "sha256": "e93b0a53d1dd81fd32841b54eabb72b8aa743734627d18ee97ebd8b8eba58d8e"
+    },
+    {
+      "order": 30,
+      "name": "site-news-graz-2025-03-0029.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 295,
+      "start_token": 24947,
+      "depth": 0.0498,
+      "sha256": "bc12b364bea318bf53a78dcaa61f11bfd4456cb04f644448071a0ff9dee7cf21"
+    },
+    {
+      "order": 31,
+      "name": "training-records-linz-0030.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1216,
+      "start_token": 25242,
+      "depth": 0.0504,
+      "sha256": "b5f1387d78a38b4401104cde94da25038122989c90da9b43ed5bd13148633349"
+    },
+    {
+      "order": 32,
+      "name": "vendor-reviews-quayside-staffing-0031.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1405,
+      "start_token": 26458,
+      "depth": 0.0528,
+      "sha256": "25c916389bca93db1090e6445416513ecce1a4824f945ba610e2f2f718361f1b"
+    },
+    {
+      "order": 33,
+      "name": "sprint-reports-partner-integrations-0032.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1245,
+      "start_token": 27863,
+      "depth": 0.0556,
+      "sha256": "fd2e78176eb031be3f6766a7069cc9daa4e046134ef85df0b5cc57e4b2f4ff34"
+    },
+    {
+      "order": 34,
+      "name": "site-news-wroc-aw-2025-10-0033.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 212,
+      "start_token": 29108,
+      "depth": 0.0581,
+      "sha256": "3045670198bd14e49f1beff4795ce4be4c31ba36b2c9c1935c411b5af8b5e673"
+    },
+    {
+      "order": 35,
+      "name": "incident-reviews-november-2025-0034.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1154,
+      "start_token": 29320,
+      "depth": 0.0585,
+      "sha256": "a6c447af0d6051defd9f8c30abc969f97982e8bbb496c52d5b28da0b3b1106f4"
+    },
+    {
+      "order": 36,
+      "name": "training-records-lyon-0035.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1476,
+      "start_token": 30474,
+      "depth": 0.0608,
+      "sha256": "75abd3dfe09da3b27ccbea6e530651de360e65c34f3e207c85fcb271df4c5053"
+    },
+    {
+      "order": 37,
+      "name": "vendor-reviews-redfern-pallet-co-0036.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1006,
+      "start_token": 31950,
+      "depth": 0.0638,
+      "sha256": "0d12d8e04c21834f375cda21b12f1bcee2bd00e33db040878308cca6a7cc0048"
+    },
+    {
+      "order": 38,
+      "name": "incident-reviews-april-2026-0037.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1180,
+      "start_token": 32956,
+      "depth": 0.0658,
+      "sha256": "dc57b0a48b6c964e2408652e07a469f2cab7e68673466bdee15d700e141d2aa8"
+    },
+    {
+      "order": 39,
+      "name": "support-tickets-batch-0038.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 994,
+      "start_token": 34136,
+      "depth": 0.0682,
+      "sha256": "f980918dedeb441ddcb976c8b1711c33821cb7a0fdc071cb40846dd3f1b9c6fd"
+    },
+    {
+      "order": 40,
+      "name": "incident-reviews-september-2025-0039.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 963,
+      "start_token": 35130,
+      "depth": 0.0701,
+      "sha256": "cbf5493c883acedad779e08fcbdd56d929b8513eb93551890866a51dd67d9584"
+    },
+    {
+      "order": 41,
+      "name": "training-records-lyon-0040.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1213,
+      "start_token": 36093,
+      "depth": 0.0721,
+      "sha256": "e2190c428e3c82010a6650af5f81a24efa18916aafaf14c2f6128539d92b32f8"
+    },
+    {
+      "order": 42,
+      "name": "runbook-granary-0041.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 452,
+      "start_token": 37306,
+      "depth": 0.0745,
+      "sha256": "e3ddaf83837738804efac0182557d2eb874d24a7b51f78f5229d1631f93e9059"
+    },
+    {
+      "order": 43,
+      "name": "dn-0042-proof-of-delivery-images.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 397,
+      "start_token": 37758,
+      "depth": 0.0754,
+      "sha256": "836bbace493601a076f8d543eb9f6ad252e2e12668ece70836eb509954fc1255"
+    },
+    {
+      "order": 44,
+      "name": "runbook-wren-0043.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 405,
+      "start_token": 38155,
+      "depth": 0.0762,
+      "sha256": "c3b4a9b43d545c6b1d022bd8b51fdf9aa36e2aaa5925507bd1a409f312a6beec"
+    },
+    {
+      "order": 45,
+      "name": "incident-reviews-june-2025-0044.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1332,
+      "start_token": 38560,
+      "depth": 0.077,
+      "sha256": "b88ebfab3434447d933892b8efbdf01485ce6cb9eb2e9f599e469cdd5b6f872b"
+    },
+    {
+      "order": 46,
+      "name": "status-northern-corridor-rail-pilot-0045.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1212,
+      "start_token": 39892,
+      "depth": 0.0797,
+      "sha256": "aae001725ad92b89f4e8052f27704c51c7ef80d02afb5e9126c61e7604d68cfe"
+    },
+    {
+      "order": 47,
+      "name": "training-records-brno-0046.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1476,
+      "start_token": 41104,
+      "depth": 0.0821,
+      "sha256": "b3072c756e94bb8e4dd9c6c489dfa32f81a37ea4425f1f9242c33de6ff52196c"
+    },
+    {
+      "order": 48,
+      "name": "vendor-reviews-sundial-insurance-brokers-0047.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 883,
+      "start_token": 42580,
+      "depth": 0.085,
+      "sha256": "86b3b8df6cee0347964fa8a578aa8fe6ea5a50e113c30ea21f3a6cf43da8bf28"
+    },
+    {
+      "order": 49,
+      "name": "training-records-lyon-0048.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1120,
+      "start_token": 43463,
+      "depth": 0.0868,
+      "sha256": "accacbd98cad246db1e44292fc3aa881efcaa51a822b0a27dde736105094a74a"
+    },
+    {
+      "order": 50,
+      "name": "sprint-reports-shipper-tools-0049.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1228,
+      "start_token": 44583,
+      "depth": 0.089,
+      "sha256": "91915076706d58db8f4d1b341bb0e2fcbb3809bec2bc38b4cc5e6f3b62d7e59a"
+    },
+    {
+      "order": 51,
+      "name": "training-records-antwerp-0050.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1155,
+      "start_token": 45811,
+      "depth": 0.0915,
+      "sha256": "f76b7c730888ed94cded0fc176be141292c12635b23bb82384cfa1cf5c3d03ce"
+    },
+    {
+      "order": 52,
+      "name": "training-records-antwerp-0051.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 925,
+      "start_token": 46966,
+      "depth": 0.0938,
+      "sha256": "9ec1baa9ab6d83efa3abba878628042d945be5730ec7fba3f5f3c90f8ec743aa"
+    },
+    {
+      "order": 53,
+      "name": "runbook-bellwether-0052.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 411,
+      "start_token": 47891,
+      "depth": 0.0956,
+      "sha256": "b70e25529f0408e32b166a6308d7b713195f64eb3cb55e254276487937a52dff"
+    },
+    {
+      "order": 54,
+      "name": "sprint-reports-fleet-systems-0053.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 814,
+      "start_token": 48302,
+      "depth": 0.0964,
+      "sha256": "34f1b756a0200a7c99a568ddaacab45e780b7966eb771956077d24eb47063528"
+    },
+    {
+      "order": 55,
+      "name": "site-news-wroc-aw-2026-03-0054.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 296,
+      "start_token": 49116,
+      "depth": 0.0981,
+      "sha256": "8961c71c5e70fcadb5d5279db79705ee5ef9f86ec728bf66ae1dfc4f90c9183d"
+    },
+    {
+      "order": 56,
+      "name": "site-news-bologna-2025-02-0055.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 286,
+      "start_token": 49412,
+      "depth": 0.0987,
+      "sha256": "434fa2be4e54c5800efcaa557341cd5f86d3eab6e6527f72b2195154da970441"
+    },
+    {
+      "order": 57,
+      "name": "incident-reviews-june-2026-0056.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1357,
+      "start_token": 49698,
+      "depth": 0.0992,
+      "sha256": "75c6e2749a33923bc5b2d03bedae5f07d241cf3aedcb301294dfb2c1c14b7e9b"
+    },
+    {
+      "order": 58,
+      "name": "training-records-linz-0057.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1169,
+      "start_token": 51055,
+      "depth": 0.1019,
+      "sha256": "a0cf848ed2759e29c736b0367f1531e34242fe53c69d44fc1e81560972e73570"
+    },
+    {
+      "order": 59,
+      "name": "incident-reviews-may-2026-0058.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1349,
+      "start_token": 52224,
+      "depth": 0.1043,
+      "sha256": "a1f77d059ea8b804a1f57ee784f485b023e4ec3f412710907fb47ed921dd8c7e"
+    },
+    {
+      "order": 60,
+      "name": "runbook-marlin-0059.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 379,
+      "start_token": 53573,
+      "depth": 0.107,
+      "sha256": "10be758c86329d03614263182cbc76980113a5b5c5c3e90f973dc0dd9a2fad14"
+    },
+    {
+      "order": 61,
+      "name": "site-news-leipzig-2025-12-0060.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 301,
+      "start_token": 53952,
+      "depth": 0.1077,
+      "sha256": "b4287d661639457041a5ac0745dce51124d9cf0af4b62d00a235025e17a1f137"
+    },
+    {
+      "order": 62,
+      "name": "site-news-lyon-2025-04-0061.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 266,
+      "start_token": 54253,
+      "depth": 0.1083,
+      "sha256": "4548bafc449aeae1287f8931677709594d74f4fdecd027ba26042f555af16166"
+    },
+    {
+      "order": 63,
+      "name": "training-records-wroc-aw-0062.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 852,
+      "start_token": 54519,
+      "depth": 0.1089,
+      "sha256": "84656777e7d16278cdb6e75d0463c680145f4dd433493090f00931e64adea362"
+    },
+    {
+      "order": 64,
+      "name": "training-records-lyon-0063.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 956,
+      "start_token": 55371,
+      "depth": 0.1106,
+      "sha256": "015e6ddc4992148bb276f652a25cd0de576086b2dbddc4227c9b1fed957e5bc4"
+    },
+    {
+      "order": 65,
+      "name": "minutes-site-throughput-review-0064.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 785,
+      "start_token": 56327,
+      "depth": 0.1125,
+      "sha256": "31d2c39c3bb541005d165ee07540947aa8b7796dd352f73c3e437da22577845a"
+    },
+    {
+      "order": 66,
+      "name": "minutes-architecture-guild-0065.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1173,
+      "start_token": 57112,
+      "depth": 0.114,
+      "sha256": "d3d39936603eb74d75f58907a0f6989a2b1df09c0b0a2cb3e526e7f659fa3d81"
+    },
+    {
+      "order": 67,
+      "name": "minutes-release-readiness-0066.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1287,
+      "start_token": 58285,
+      "depth": 0.1164,
+      "sha256": "c63fd6ac7d5cadc4de771bdff7aa56d7be4d317911a17ae376082ce555b4cb65"
+    },
+    {
+      "order": 68,
+      "name": "runbook-lodestar-0067.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 402,
+      "start_token": 59572,
+      "depth": 0.119,
+      "sha256": "be2d3eedda3e077d786ff8e849721bff1a164b35bf1c9a33a6f2fc4bd52d20a4"
+    },
+    {
+      "order": 69,
+      "name": "site-news-bologna-2025-11-0068.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 294,
+      "start_token": 59974,
+      "depth": 0.1198,
+      "sha256": "3502d182fca8195c46f1beec723003cc8fac7a841ec9c2a60e799fb6640434e0"
+    },
+    {
+      "order": 70,
+      "name": "incident-reviews-march-2026-0069.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1350,
+      "start_token": 60268,
+      "depth": 0.1203,
+      "sha256": "8b6fd318c67959086f7de4b178083db0dd113146bbd30d2f557a13a640eb4eec"
+    },
+    {
+      "order": 71,
+      "name": "runbook-larkspur-0070.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 441,
+      "start_token": 61618,
+      "depth": 0.123,
+      "sha256": "9a0eb7763eccfa41be58b69bef9057318264f0d713b5b3fe7ad08c3d9e43202f"
+    },
+    {
+      "order": 72,
+      "name": "minutes-site-throughput-review-0071.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1296,
+      "start_token": 62059,
+      "depth": 0.1239,
+      "sha256": "e06e218838aac1ba0438ac142c6ce69f102368515cb3e8dad632cc4ac6335e15"
+    },
+    {
+      "order": 73,
+      "name": "minutes-capacity-review-0072.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1319,
+      "start_token": 63355,
+      "depth": 0.1265,
+      "sha256": "73049b6bcad6da005dc6828a6371ec20f784671a75fab90df6eda43017b748df"
+    },
+    {
+      "order": 74,
+      "name": "incident-reviews-june-2025-0073.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1343,
+      "start_token": 64674,
+      "depth": 0.1291,
+      "sha256": "245aca118056ecc81141b3f051fea3370b64b7c4afd986d3600d79b74d9b77cb"
+    },
+    {
+      "order": 75,
+      "name": "dn-0074-telemetry-partitioning.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 395,
+      "start_token": 66017,
+      "depth": 0.1318,
+      "sha256": "488b9ade1728cae55808ae2eae09d16e107b765382ce19f88fe180318de1d4e2"
+    },
+    {
+      "order": 76,
+      "name": "vendor-reviews-quayside-staffing-0075.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1369,
+      "start_token": 66412,
+      "depth": 0.1326,
+      "sha256": "d274cdfdad578580906137808d326edea724aa3d1bb56af599449bc031ce26c6"
+    },
+    {
+      "order": 77,
+      "name": "minutes-release-readiness-0076.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 928,
+      "start_token": 67781,
+      "depth": 0.1353,
+      "sha256": "4c7d7cafefa559151014a9170b0b253cc97f9e1aeb37942a9dae87afe2137971"
+    },
+    {
+      "order": 78,
+      "name": "handbook-benefits.md",
+      "role": "core",
+      "tokens": 962,
+      "start_token": 68709,
+      "depth": 0.1372,
+      "sha256": "aca17bed53b5d9ee9bba6c0bbb692f22a733b5b80e20b0039dd9cfb2ae3e75e3"
+    },
+    {
+      "order": 79,
+      "name": "training-records-bologna-0077.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1389,
+      "start_token": 69671,
+      "depth": 0.1391,
+      "sha256": "3045e2051b97abe97169bd62ca21558cf3edc871d94787d32fb9bf46487457d7"
+    },
+    {
+      "order": 80,
+      "name": "runbook-granary-0078.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 365,
+      "start_token": 71060,
+      "depth": 0.1419,
+      "sha256": "ca00450c9a489612480119ee17f80df4a741fb59513b47b9f957e934970855df"
+    },
+    {
+      "order": 81,
+      "name": "runbook-lodestar-0079.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 422,
+      "start_token": 71425,
+      "depth": 0.1426,
+      "sha256": "2c17ddd9faabfbeeaeb92c68f932db1eda38aee4c1cfd677d2f3a07ac422b0c1"
+    },
+    {
+      "order": 82,
+      "name": "training-records-linz-0080.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1169,
+      "start_token": 71847,
+      "depth": 0.1435,
+      "sha256": "de9302c797f1e86b6e4c9a11dd932deb5d4fd894a4a567e918fc43c643bf1bc6"
+    },
+    {
+      "order": 83,
+      "name": "support-tickets-batch-0081.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1561,
+      "start_token": 73016,
+      "depth": 0.1458,
+      "sha256": "a4482fb61473966d4c4cc1e6670965f69d7849d885f40532aad4d26019f407db"
+    },
+    {
+      "order": 84,
+      "name": "dn-0082-label-printer-fallback.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 408,
+      "start_token": 74577,
+      "depth": 0.1489,
+      "sha256": "61949bc21426e652f0d0747db1af6453332d8dca614f54cee91cb7ed915717d5"
+    },
+    {
+      "order": 85,
+      "name": "incident-reviews-march-2026-0083.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1350,
+      "start_token": 74985,
+      "depth": 0.1497,
+      "sha256": "2d7c71863a70c850d414b062dc29e11774503aaaaf33e38ea77ddb9ce3ea0e7c"
+    },
+    {
+      "order": 86,
+      "name": "minutes-capacity-review-0084.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1375,
+      "start_token": 76335,
+      "depth": 0.1524,
+      "sha256": "36a82f82a471c3a5124b3ff2bb6e7d46260e9b67a7ac40ea006187de7271d07e"
+    },
+    {
+      "order": 87,
+      "name": "sprint-reports-warehouse-software-0085.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1190,
+      "start_token": 77710,
+      "depth": 0.1552,
+      "sha256": "f3958e9beb7863ab809893708bdaf0da527c49208f9a2df04dc77559aae7c18f"
+    },
+    {
+      "order": 88,
+      "name": "minutes-safety-committee-0086.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1334,
+      "start_token": 78900,
+      "depth": 0.1575,
+      "sha256": "163c726431bcd28e2b53f2de9cacd3391c20445db23e619a069e13e64d1e1031"
+    },
+    {
+      "order": 89,
+      "name": "minutes-safety-committee-0087.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1075,
+      "start_token": 80234,
+      "depth": 0.1602,
+      "sha256": "9318385fbc79c929618f9d6ef682929061479a9c1dc5c5fedb8d3effc082e2d3"
+    },
+    {
+      "order": 90,
+      "name": "site-news-antwerp-2025-07-0088.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 227,
+      "start_token": 81309,
+      "depth": 0.1624,
+      "sha256": "feb36685f699ee42e3998bd6e15df6e718544cde165dbb650ae3c24f671420d7"
+    },
+    {
+      "order": 91,
+      "name": "runbook-granary-0089.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 405,
+      "start_token": 81536,
+      "depth": 0.1628,
+      "sha256": "e73f2feba9130a27fce2bebcc5d1edcd7b4eb66b4de81292e7f229c839ac432b"
+    },
+    {
+      "order": 92,
+      "name": "vendor-reviews-redfern-pallet-co-0090.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1109,
+      "start_token": 81941,
+      "depth": 0.1636,
+      "sha256": "7ab2086b83b32737ff69fb6ef75cfbcbb64289133d403950e5413eb4386ad1b5"
+    },
+    {
+      "order": 93,
+      "name": "dn-0091-label-printer-fallback.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 399,
+      "start_token": 83050,
+      "depth": 0.1658,
+      "sha256": "f9ed9a910953cfc9d1e7d95d65623180c569b6024ab5b1f2d38b82cc7fdb1036"
+    },
+    {
+      "order": 94,
+      "name": "status-customs-pre-clearance-0092.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1206,
+      "start_token": 83449,
+      "depth": 0.1666,
+      "sha256": "70c967c6bbcd819ee95c5db5531776014926599d27d2cd58aa2597420d266a49"
+    },
+    {
+      "order": 95,
+      "name": "status-returns-hub-consolidation-0093.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1880,
+      "start_token": 84655,
+      "depth": 0.169,
+      "sha256": "85ac0a64aab3acad75d07272b7ed25b34596d2dac0c289c690fbbb81aaf14a2b"
+    },
+    {
+      "order": 96,
+      "name": "training-records-brno-0094.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1020,
+      "start_token": 86535,
+      "depth": 0.1728,
+      "sha256": "8f18f3366be9a76a54a5bc81558d9fc94002026e7817c53fee248d78db52d532"
+    },
+    {
+      "order": 97,
+      "name": "minutes-vendor-performance-review-0095.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1025,
+      "start_token": 87555,
+      "depth": 0.1748,
+      "sha256": "12b08061dd57b5c62a477ed2eb5b01dc575e8a4c4663a0cd7e2b3bc4502a1ecc"
+    },
+    {
+      "order": 98,
+      "name": "runbook-larkspur-0096.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 458,
+      "start_token": 88580,
+      "depth": 0.1769,
+      "sha256": "ba7bcc092009bf272f9d5f71f570ca0967e4b7cdec77fb92dac3b097003a751c"
+    },
+    {
+      "order": 99,
+      "name": "minutes-safety-committee-0097.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1390,
+      "start_token": 89038,
+      "depth": 0.1778,
+      "sha256": "ac6dcf7f287de349a5a5d88263ee25bbb4b5977ab1ad61bda56326eb9f363874"
+    },
+    {
+      "order": 100,
+      "name": "vendor-reviews-brightwater-telematics-0098.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1132,
+      "start_token": 90428,
+      "depth": 0.1806,
+      "sha256": "f3961f0c0d169ba961dd53ad6551e6d360370fe7f692cc9e7a95e4eca3166d5f"
+    },
+    {
+      "order": 101,
+      "name": "training-records-antwerp-0099.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1149,
+      "start_token": 91560,
+      "depth": 0.1828,
+      "sha256": "9e02a8b66f7913a86ffa90a6e2b2b8bc53cdc68c116e0e777d6d7e7197d6fac3"
+    },
+    {
+      "order": 102,
+      "name": "vendor-reviews-quayside-staffing-0100.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1465,
+      "start_token": 92709,
+      "depth": 0.1851,
+      "sha256": "8229d41ae36f3025dc550c3f2b1f38542648a7af706dec61159b2b44b452f0cc"
+    },
+    {
+      "order": 103,
+      "name": "minutes-safety-committee-0101.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 902,
+      "start_token": 94174,
+      "depth": 0.188,
+      "sha256": "94f7f5bfc25d294c38d9f6fe788e865c1b0a1f43d28e50e51ce66602fa7c3235"
+    },
+    {
+      "order": 104,
+      "name": "status-fleet-electrification-study-0102.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1377,
+      "start_token": 95076,
+      "depth": 0.1898,
+      "sha256": "af3e547c5ee459357d9977c1d9156b50ab9823c51eac214b8ccb3f1f67d2c45f"
+    },
+    {
+      "order": 105,
+      "name": "support-tickets-batch-0103.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1065,
+      "start_token": 96453,
+      "depth": 0.1926,
+      "sha256": "ed9a735a9188520c625f06e3f2de700916c1adeccc15bc2c033451a4504747ef"
+    },
+    {
+      "order": 106,
+      "name": "dn-0104-address-cache-eviction.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 396,
+      "start_token": 97518,
+      "depth": 0.1947,
+      "sha256": "af541e5dcd473980a2ab6b4c8e72cc65f0d0d8fd626d9c545e01331ed6bbd866"
+    },
+    {
+      "order": 107,
+      "name": "runbook-granary-0105.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 419,
+      "start_token": 97914,
+      "depth": 0.1955,
+      "sha256": "465087f89a79db30ab6d05bb4f9dd623580eb21832a7bd48916fd2879c9d20a4"
+    },
+    {
+      "order": 108,
+      "name": "support-tickets-batch-0106.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1494,
+      "start_token": 98333,
+      "depth": 0.1963,
+      "sha256": "8640eda301c887c529b4a5c1ecd63853a51d181007b63c8d5f44cde88210f97f"
+    },
+    {
+      "order": 109,
+      "name": "support-tickets-batch-0107.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 992,
+      "start_token": 99827,
+      "depth": 0.1993,
+      "sha256": "5ed1d69eb50610e5238e65fe5f77c8e193530d21ce6f92bb5d0288f12af5bca7"
+    },
+    {
+      "order": 110,
+      "name": "support-tickets-batch-0108.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1277,
+      "start_token": 100819,
+      "depth": 0.2013,
+      "sha256": "fdbb8fc05cffe7f445e12460eeacce5a8bd75c03a94480f58a415214c89936ce"
+    },
+    {
+      "order": 111,
+      "name": "vendor-reviews-coldharbour-packaging-0109.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1461,
+      "start_token": 102096,
+      "depth": 0.2039,
+      "sha256": "2ab72793580a7414fd1513408f9e7528b53070c92d620ef60c231a1e1fa8adc8"
+    },
+    {
+      "order": 112,
+      "name": "vendor-reviews-redfern-pallet-co-0110.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1277,
+      "start_token": 103557,
+      "depth": 0.2068,
+      "sha256": "07295e6a8bfbd9da188ab210a98d21a7cd042e0da07e71ea5d24fa8507a5f972"
+    },
+    {
+      "order": 113,
+      "name": "incident-reviews-september-2025-0111.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1356,
+      "start_token": 104834,
+      "depth": 0.2093,
+      "sha256": "618727644a8320da9561086aff81f4750a6e12010476c7d8b22ab0c37d1ed980"
+    },
+    {
+      "order": 114,
+      "name": "status-driver-app-redesign-0112.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1714,
+      "start_token": 106190,
+      "depth": 0.212,
+      "sha256": "1b1a0aeb8d0e4500008e023133843599e5394e27c39762c0e5d5d6eb4f29dca4"
+    },
+    {
+      "order": 115,
+      "name": "site-news-bologna-2026-04-0113.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 279,
+      "start_token": 107904,
+      "depth": 0.2155,
+      "sha256": "989954aaafae87e6b3feb9d5bfcc715b42e238fd18be32aec82d551d6000efbe"
+    },
+    {
+      "order": 116,
+      "name": "support-tickets-batch-0114.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1049,
+      "start_token": 108183,
+      "depth": 0.216,
+      "sha256": "984a69a751da6ad49de966168f02e5afb233515208a3a58346effb2ea0c1b7a4"
+    },
+    {
+      "order": 117,
+      "name": "support-tickets-batch-0115.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1346,
+      "start_token": 109232,
+      "depth": 0.2181,
+      "sha256": "457ce5ea1ebd36557d67ba6b7bb4d23bf55a5576a9d540e34b2ba2bf6cbaef46"
+    },
+    {
+      "order": 118,
+      "name": "incident-reviews-may-2026-0116.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1355,
+      "start_token": 110578,
+      "depth": 0.2208,
+      "sha256": "b49c6e53526e8e41f57df8757aa9a35d77ba64af694fce20e15c193c6f9135fa"
+    },
+    {
+      "order": 119,
+      "name": "vendor-reviews-ostwind-fuel-cards-0117.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1187,
+      "start_token": 111933,
+      "depth": 0.2235,
+      "sha256": "5652d5d84f16e50afecbd593c72671aa085c64e889c9fc1d0e729ce1c607d723"
+    },
+    {
+      "order": 120,
+      "name": "runbook-wren-0118.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 440,
+      "start_token": 113120,
+      "depth": 0.2259,
+      "sha256": "ab3d3fb2a6e88bcff2798adfce61f1d2eb8c91b3a56e2b04a5c000c7a361b293"
+    },
+    {
+      "order": 121,
+      "name": "vendor-vantara-contract.md",
+      "role": "core",
+      "tokens": 743,
+      "start_token": 113560,
+      "depth": 0.2268,
+      "sha256": "a7864f22eedf7b901aec1d58a59ccf1a5858e6a6ea762e344dd36fd16ce5a1a2"
+    },
+    {
+      "order": 122,
+      "name": "site-news-lyon-2025-07-0119.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 276,
+      "start_token": 114303,
+      "depth": 0.2282,
+      "sha256": "302dad3471fe4a53c7bd15c181b5179522b51d46954e49efefde421d9dc89d08"
+    },
+    {
+      "order": 123,
+      "name": "dn-0120-label-printer-fallback.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 404,
+      "start_token": 114579,
+      "depth": 0.2288,
+      "sha256": "9e62f9ec16f17688b3a58600c1cb6213653f6be8c3640ba9d6d747d7ba259f19"
+    },
+    {
+      "order": 124,
+      "name": "incident-reviews-june-2026-0121.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 952,
+      "start_token": 114983,
+      "depth": 0.2296,
+      "sha256": "21c02fd04338162410f66cdccca846aac7ed4111a75bfc114368519a0d57611c"
+    },
+    {
+      "order": 125,
+      "name": "dn-0122-telemetry-partitioning.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 396,
+      "start_token": 115935,
+      "depth": 0.2315,
+      "sha256": "81c5f7514ddaab1593036173673e3cfcd11b6ac9145e5930a143caf30ffa86c7"
+    },
+    {
+      "order": 126,
+      "name": "sprint-reports-partner-integrations-0123.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1358,
+      "start_token": 116331,
+      "depth": 0.2323,
+      "sha256": "45cbfb7c8dd6eb02ff76694ee9b55f324404a7573eb872e829fdcb36e0cb3980"
+    },
+    {
+      "order": 127,
+      "name": "training-records-brno-0124.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 919,
+      "start_token": 117689,
+      "depth": 0.235,
+      "sha256": "4cb82c4aa903257d8a59a7cd93c509bc04f8da1b48793a15172b495d1ef8e6d9"
+    },
+    {
+      "order": 128,
+      "name": "support-tickets-batch-0125.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1690,
+      "start_token": 118608,
+      "depth": 0.2368,
+      "sha256": "fe2f7c35650a379c26390a6384abb4ae6836e0ee4385250cec256a88d1b0a999"
+    },
+    {
+      "order": 129,
+      "name": "incident-reviews-january-2026-0126.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 974,
+      "start_token": 120298,
+      "depth": 0.2402,
+      "sha256": "aa68d0afddbbb27f5be4cd4a48ca7d8ee98303660b1db2bc6894f0d4906c0644"
+    },
+    {
+      "order": 130,
+      "name": "status-shipment-tracking-search-0127.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1877,
+      "start_token": 121272,
+      "depth": 0.2421,
+      "sha256": "1aafd6473ed991214c31a56a399ce2646322f54e7b2e29f97d5f1b67db4b065f"
+    },
+    {
+      "order": 131,
+      "name": "status-shipment-tracking-search-0128.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1546,
+      "start_token": 123149,
+      "depth": 0.2459,
+      "sha256": "3abe1d6f9e97f90eaf9cb4ae37e9ca3f0addffdb491534c974fda1358db2acc4"
+    },
+    {
+      "order": 132,
+      "name": "incident-reviews-february-2026-0129.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 968,
+      "start_token": 124695,
+      "depth": 0.249,
+      "sha256": "fab89070c97978948cb592c9340ea26091e251233b198759529fde9469212039"
+    },
+    {
+      "order": 133,
+      "name": "site-news-lyon-2025-10-0130.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 266,
+      "start_token": 125663,
+      "depth": 0.2509,
+      "sha256": "05720eb4fdab7b09e34146020e6a380a46661160d385c8aa9f4157f629bd4abd"
+    },
+    {
+      "order": 134,
+      "name": "sprint-reports-partner-integrations-0131.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1061,
+      "start_token": 125929,
+      "depth": 0.2514,
+      "sha256": "db48e4287d62d4ca968bbe5c842aa1ed762fa6705f0bff33ca648604b5242e8e"
+    },
+    {
+      "order": 135,
+      "name": "runbook-halyard-0132.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 453,
+      "start_token": 126990,
+      "depth": 0.2536,
+      "sha256": "efd92fedd65f9eadd4d80309ae641da43ca1dad8e3251e5ac6dc7c9eb363088d"
+    },
+    {
+      "order": 136,
+      "name": "incident-reviews-july-2025-0133.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1382,
+      "start_token": 127443,
+      "depth": 0.2545,
+      "sha256": "927cc0bc012bc3c2f487c578b4642ed243bbf8b1313b7c963d5dfff1f98b0456"
+    },
+    {
+      "order": 137,
+      "name": "training-records-antwerp-0134.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1275,
+      "start_token": 128825,
+      "depth": 0.2572,
+      "sha256": "a66195afbcf858e132a8dbbe0648ee01aa09b668a08f883cd282045c3e8c2537"
+    },
+    {
+      "order": 138,
+      "name": "minutes-safety-committee-0135.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1216,
+      "start_token": 130100,
+      "depth": 0.2598,
+      "sha256": "97dd3c20b23aced7a3a8872ba2d231a35e2018c6519c2e4224cbfe3b2d5f031d"
+    },
+    {
+      "order": 139,
+      "name": "vendor-reviews-quayside-staffing-0136.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1183,
+      "start_token": 131316,
+      "depth": 0.2622,
+      "sha256": "48b6cb99a5635167c24cb56d1c3d264c8f906d49fbb85b4a62c18e5d3aec49a5"
+    },
+    {
+      "order": 140,
+      "name": "vendor-reviews-quayside-staffing-0137.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 966,
+      "start_token": 132499,
+      "depth": 0.2646,
+      "sha256": "333070f39d0de069f96d76f471d488d4ef78ed20403cd2ca35f6901abc914b4c"
+    },
+    {
+      "order": 141,
+      "name": "runbook-halyard-0138.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 418,
+      "start_token": 133465,
+      "depth": 0.2665,
+      "sha256": "aff083214e8f67a70a2cfbddd77e4da4552eb2fac1ebf23419b5df083454c287"
+    },
+    {
+      "order": 142,
+      "name": "dn-0139-label-printer-fallback.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 401,
+      "start_token": 133883,
+      "depth": 0.2673,
+      "sha256": "b1ac81b10d3228342ddfb277807f14f0734d5b4d5b6e3b50c04c3ef21a9a6189"
+    },
+    {
+      "order": 143,
+      "name": "status-returns-hub-consolidation-0140.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1545,
+      "start_token": 134284,
+      "depth": 0.2681,
+      "sha256": "92c4dd9bf80c411f46c0a282addd7dd4f00c45c29a98b615d3b480fc380ba2b3"
+    },
+    {
+      "order": 144,
+      "name": "site-news-wroc-aw-2026-03-0141.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 241,
+      "start_token": 135829,
+      "depth": 0.2712,
+      "sha256": "8947f9e17ed2d92725ab53fe7f8d90e37f126d67bbaddfbfe8f9cb96d0279eb4"
+    },
+    {
+      "order": 145,
+      "name": "runbook-larkspur-0142.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 437,
+      "start_token": 136070,
+      "depth": 0.2717,
+      "sha256": "0fc52d6838bff4d2ca913a64d5e9b45405dd4ab2599f1b601f2dbc3a4d33ca44"
+    },
+    {
+      "order": 146,
+      "name": "runbook-sextant-0143.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 426,
+      "start_token": 136507,
+      "depth": 0.2726,
+      "sha256": "9cb2d87af1547ffd3c49779d62a20a8fabb88e16c9c0f92b9d6ae3ae6316745b"
+    },
+    {
+      "order": 147,
+      "name": "status-returns-hub-consolidation-0144.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1224,
+      "start_token": 136933,
+      "depth": 0.2734,
+      "sha256": "b7ffad9e008b2883aa030c2b5e8de17337701fbbe0fc82d715ccd8d2adb9db44"
+    },
+    {
+      "order": 148,
+      "name": "training-records-antwerp-0145.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1309,
+      "start_token": 138157,
+      "depth": 0.2759,
+      "sha256": "19c9bd08861295c41dba03753712fd3d3d094b233de79379019014837ba1457f"
+    },
+    {
+      "order": 149,
+      "name": "sprint-reports-fleet-systems-0146.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 913,
+      "start_token": 139466,
+      "depth": 0.2785,
+      "sha256": "f1348be405c83039842957b1f8b5fe8be6d6453abc2c40c51383771592a89057"
+    },
+    {
+      "order": 150,
+      "name": "minutes-safety-committee-0147.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1233,
+      "start_token": 140379,
+      "depth": 0.2803,
+      "sha256": "d88635918ad417aecc167dc5c9c69efa401040469c7eb8de0a2e90e5a2c55d28"
+    },
+    {
+      "order": 151,
+      "name": "training-records-linz-0148.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1003,
+      "start_token": 141612,
+      "depth": 0.2828,
+      "sha256": "b715766deab2a3cce976f8e651ca14b0166fc9adf43b6a07ec6926cd657e7013"
+    },
+    {
+      "order": 152,
+      "name": "training-records-graz-0149.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 933,
+      "start_token": 142615,
+      "depth": 0.2848,
+      "sha256": "aaa4f652a5626700f473b0f968bb276107c562383b1ea5239cd95edf2a86d1d6"
+    },
+    {
+      "order": 153,
+      "name": "dn-0150-carrier-rate-imports.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 396,
+      "start_token": 143548,
+      "depth": 0.2866,
+      "sha256": "37d9671c3fb0df015effd56dfd2e5977fac9d994ff50a794c07ea7a9bbc56609"
+    },
+    {
+      "order": 154,
+      "name": "incident-reviews-february-2026-0151.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1374,
+      "start_token": 143944,
+      "depth": 0.2874,
+      "sha256": "c59f3020499f7bbafd21cbbc37033e41898a4a57141ca390186e86d55fa6c8f7"
+    },
+    {
+      "order": 155,
+      "name": "incident-reviews-august-2026-0152.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1149,
+      "start_token": 145318,
+      "depth": 0.2902,
+      "sha256": "30d599d5cca414f8409729bd6a69efaf7c5392df98b2f30c73a60b6cc17ccc04"
+    },
+    {
+      "order": 156,
+      "name": "site-news-lyon-2025-01-0153.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 225,
+      "start_token": 146467,
+      "depth": 0.2925,
+      "sha256": "4dcca3bff1f2bf311ce2a834ca598fb81e961dc476bc10cda127ed1f97743930"
+    },
+    {
+      "order": 157,
+      "name": "vendor-reviews-ostwind-fuel-cards-0154.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1499,
+      "start_token": 146692,
+      "depth": 0.2929,
+      "sha256": "5d2e982770810bf86c2f960d1673bf25ef7a74a16fc842c877c5dea9cc4a34ce"
+    },
+    {
+      "order": 158,
+      "name": "dn-0155-proof-of-delivery-images.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 397,
+      "start_token": 148191,
+      "depth": 0.2959,
+      "sha256": "98f5f813404ec20779e6fa8bfbd8d65200d257c5f74d79efe61554f05f4b1dda"
+    },
+    {
+      "order": 159,
+      "name": "runbook-wren-0156.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 463,
+      "start_token": 148588,
+      "depth": 0.2967,
+      "sha256": "72543d7c9938e1792db331e5b330608ad1aa8927b8650ce5bf293835fb66301a"
+    },
+    {
+      "order": 160,
+      "name": "support-tickets-batch-0157.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1291,
+      "start_token": 149051,
+      "depth": 0.2976,
+      "sha256": "9c872df1c88c2055371a86071f60ed613e25a09c06ec533d2a0131e1dca384ff"
+    },
+    {
+      "order": 161,
+      "name": "dn-0158-shipment-search.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 407,
+      "start_token": 150342,
+      "depth": 0.3002,
+      "sha256": "3a59df817fce576b8cff993287056c52cafab5914e2228931074ed9e28f92854"
+    },
+    {
+      "order": 162,
+      "name": "minutes-customer-escalation-review-0159.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 828,
+      "start_token": 150749,
+      "depth": 0.301,
+      "sha256": "6ea55d6bc9e1192659b285b964ffff1ea01f4c446d36f61675c6efe3e4ce5f00"
+    },
+    {
+      "order": 163,
+      "name": "site-news-antwerp-2025-09-0160.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 275,
+      "start_token": 151577,
+      "depth": 0.3027,
+      "sha256": "2f1c35899e2ed42dd3c7bf726eaadf26cc0a2dfefe17f1afd6e94def842bba58"
+    },
+    {
+      "order": 164,
+      "name": "site-news-leipzig-2025-05-0161.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 270,
+      "start_token": 151852,
+      "depth": 0.3032,
+      "sha256": "f7d8ada467b175a3252d927e01063d651e094f57c77e8b324044511476b4744a"
+    },
+    {
+      "order": 165,
+      "name": "support-tickets-batch-0162.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1013,
+      "start_token": 152122,
+      "depth": 0.3037,
+      "sha256": "985795f0b8411895d770a40bff67342570f256169e16727501671f9fd14f9fd1"
+    },
+    {
+      "order": 166,
+      "name": "status-returns-hub-consolidation-0163.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1882,
+      "start_token": 153135,
+      "depth": 0.3058,
+      "sha256": "8dffa05d09df6f771fef0a1086e60d764fb6074fe9e82b4eafaf5e1948e4ba91"
+    },
+    {
+      "order": 167,
+      "name": "training-records-graz-0164.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1097,
+      "start_token": 155017,
+      "depth": 0.3095,
+      "sha256": "cd796ca71c1466a51ad46a92cc08e516dc194afe5d628c31ce773c61f29d8541"
+    },
+    {
+      "order": 168,
+      "name": "status-shipment-tracking-search-0165.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1207,
+      "start_token": 156114,
+      "depth": 0.3117,
+      "sha256": "e81b3f9b7a85de441fdc724368bf4a3610fa3b1e4fedb1a45e6d07131cd174e0"
+    },
+    {
+      "order": 169,
+      "name": "dn-0166-telemetry-partitioning.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 400,
+      "start_token": 157321,
+      "depth": 0.3141,
+      "sha256": "335438ba098d5fbf770a0791cc2b7301db7c8286dbf50769b5022723cf1cb275"
+    },
+    {
+      "order": 170,
+      "name": "vendor-reviews-quayside-staffing-0167.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1410,
+      "start_token": 157721,
+      "depth": 0.3149,
+      "sha256": "e4546dfe75f05233c3630b5de9a69a64a81fb7d3b99f5db5dc4952006fec334a"
+    },
+    {
+      "order": 171,
+      "name": "postmortem-2026-03-14.md",
+      "role": "core",
+      "tokens": 1257,
+      "start_token": 159131,
+      "depth": 0.3177,
+      "sha256": "922899027fcce6fa4bc2fa791b43e7401a7e7d5fda2cd5385d558974f93d67ab"
+    },
+    {
+      "order": 172,
+      "name": "runbook-lodestar-0168.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 402,
+      "start_token": 160388,
+      "depth": 0.3203,
+      "sha256": "ad719efa89498d518899d7657ff56d245110b134b481525f34164fa3593e5ece"
+    },
+    {
+      "order": 173,
+      "name": "dn-0169-address-cache-eviction.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 408,
+      "start_token": 160790,
+      "depth": 0.3211,
+      "sha256": "15931961764966439dabaf75ba21e0a14dea20508bcf67c73621b196d77a3efb"
+    },
+    {
+      "order": 174,
+      "name": "minutes-architecture-guild-0170.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1086,
+      "start_token": 161198,
+      "depth": 0.3219,
+      "sha256": "f3fd5514881028fbd386b5b18013218817b3a27734fe6e1dd24206f697d286d5"
+    },
+    {
+      "order": 175,
+      "name": "site-news-wroc-aw-2026-03-0171.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 298,
+      "start_token": 162284,
+      "depth": 0.324,
+      "sha256": "6226c8821f4a68f0aab6c29c2cfc0e236732edc9bd13791b976acb4796b02fb4"
+    },
+    {
+      "order": 176,
+      "name": "dn-0172-address-cache-eviction.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 404,
+      "start_token": 162582,
+      "depth": 0.3246,
+      "sha256": "3df3dcd8b284ccc99acfdb9ff34ed4ab5df553db3e7f58772cd62bb377d050dd"
+    },
+    {
+      "order": 177,
+      "name": "sprint-reports-partner-integrations-0173.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1004,
+      "start_token": 162986,
+      "depth": 0.3254,
+      "sha256": "13e20ff40789bbf23ff97400a7aeb3f4e0c7044201c22529db9663997738a98b"
+    },
+    {
+      "order": 178,
+      "name": "dn-0174-shipment-search.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 407,
+      "start_token": 163990,
+      "depth": 0.3274,
+      "sha256": "20f59760c2add26dfc6d6bec7aa6cdd8e3776c3fcac3e9315814840190c8cc9a"
+    },
+    {
+      "order": 179,
+      "name": "training-records-brno-0175.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 984,
+      "start_token": 164397,
+      "depth": 0.3283,
+      "sha256": "e5588d5eae4bc7f06b33677be39d7679209c4285730a2ea45998d7873370ea0e"
+    },
+    {
+      "order": 180,
+      "name": "site-news-brno-2025-07-0176.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 242,
+      "start_token": 165381,
+      "depth": 0.3302,
+      "sha256": "eb0e9eb064df874454a039331bac58a87c69674ffb2e85f7eb975f4a39282e53"
+    },
+    {
+      "order": 181,
+      "name": "dn-0177-carrier-rate-imports.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 394,
+      "start_token": 165623,
+      "depth": 0.3307,
+      "sha256": "41e2b05caad3155bcf3ef219df59e796288032199a9c49710bd6a092dd5ae0a7"
+    },
+    {
+      "order": 182,
+      "name": "training-records-linz-0178.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1135,
+      "start_token": 166017,
+      "depth": 0.3315,
+      "sha256": "a7340584d3225fae758c86f6c1cad0224d0a1125f1a4b448a40aeafa7af9dfeb"
+    },
+    {
+      "order": 183,
+      "name": "dn-0179-label-printer-fallback.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 404,
+      "start_token": 167152,
+      "depth": 0.3338,
+      "sha256": "39ab4256331f86c16dcf9e8abc0356172bbec262488059453afb4a1844c8518b"
+    },
+    {
+      "order": 184,
+      "name": "sprint-reports-analytics-0180.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1064,
+      "start_token": 167556,
+      "depth": 0.3346,
+      "sha256": "6e8a5a7b42fbaf4a8c96f9eecc4c92b230b4a8b34d6b80f6aaed511e9c3d9cbf"
+    },
+    {
+      "order": 185,
+      "name": "dn-0181-proof-of-delivery-images.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 395,
+      "start_token": 168620,
+      "depth": 0.3367,
+      "sha256": "abe7db9cda99bc821cf7d0ebcd98d02808ec155aa19fe6512b2574ba51f5dc5c"
+    },
+    {
+      "order": 186,
+      "name": "training-records-leipzig-0182.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 866,
+      "start_token": 169015,
+      "depth": 0.3375,
+      "sha256": "923553b9346b46c2f0ef5ca09a57264ba7d946864ecb5b2a06c29c2175da0af4"
+    },
+    {
+      "order": 187,
+      "name": "runbook-sextant-0183.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 386,
+      "start_token": 169881,
+      "depth": 0.3392,
+      "sha256": "f0e7907b617ef41d1e5e1dbbcbd4a002eff7b80bcbd3de1adc221f041cbd7016"
+    },
+    {
+      "order": 188,
+      "name": "incident-reviews-april-2026-0184.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 964,
+      "start_token": 170267,
+      "depth": 0.34,
+      "sha256": "c14fa5970e30a45bbdb9ddca7da223ab9dfb98a59767847b673993d8410f6348"
+    },
+    {
+      "order": 189,
+      "name": "status-customs-pre-clearance-0185.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1881,
+      "start_token": 171231,
+      "depth": 0.3419,
+      "sha256": "9a7467666fe17c12c24725bf33cc8c2fa86cd8d3c3716b9b44dca33ace1c72c2"
+    },
+    {
+      "order": 190,
+      "name": "runbook-bellwether-0186.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 466,
+      "start_token": 173112,
+      "depth": 0.3457,
+      "sha256": "7400e0a25721ff90c045297e7ed0e7ce15f56ed56ea0926675911c9cad7777c9"
+    },
+    {
+      "order": 191,
+      "name": "vendor-reviews-brightwater-telematics-0187.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1563,
+      "start_token": 173578,
+      "depth": 0.3466,
+      "sha256": "9a43c284aaf999a5197e5c8cb1cecad01c449e18bc27c8948b17c19e833a4815"
+    },
+    {
+      "order": 192,
+      "name": "training-records-bologna-0188.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1385,
+      "start_token": 175141,
+      "depth": 0.3497,
+      "sha256": "a23e4ab5dd4208ff366316b9d785e8f62f3abfca72a4baeb405562f1291d5442"
+    },
+    {
+      "order": 193,
+      "name": "dn-0189-carrier-rate-imports.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 399,
+      "start_token": 176526,
+      "depth": 0.3525,
+      "sha256": "ee0f71149c40238105426ee8738e4f95bb9aa7ea6d783c6587d52b39732e211b"
+    },
+    {
+      "order": 194,
+      "name": "runbook-bellwether-0190.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 444,
+      "start_token": 176925,
+      "depth": 0.3533,
+      "sha256": "5b1c953bddfad5a65d65909d40519b8adedbcbc0f8701a81a305df407a737362"
+    },
+    {
+      "order": 195,
+      "name": "minutes-architecture-guild-0191.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 854,
+      "start_token": 177369,
+      "depth": 0.3542,
+      "sha256": "e23f373a4c5cdbe567cf821221f03bc2cff844b3de25579c042896db27e8906b"
+    },
+    {
+      "order": 196,
+      "name": "runbook-marlin-0192.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 371,
+      "start_token": 178223,
+      "depth": 0.3559,
+      "sha256": "f298d3fdf77981c0927f8cf91b6fb51dafba25d1281b101f7be4f067a4f63e57"
+    },
+    {
+      "order": 197,
+      "name": "incident-reviews-june-2025-0193.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1161,
+      "start_token": 178594,
+      "depth": 0.3566,
+      "sha256": "247b85a8f05cdda863b0932d7ea80b0a93ddcde3acb844a9d47ed19667c5d445"
+    },
+    {
+      "order": 198,
+      "name": "sprint-reports-partner-integrations-0194.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1392,
+      "start_token": 179755,
+      "depth": 0.3589,
+      "sha256": "42a8bed7579b477f98b3b8f34589e99d3c019ea38cad510acfbbeb1d12dfaf80"
+    },
+    {
+      "order": 199,
+      "name": "incident-reviews-january-2026-0195.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1173,
+      "start_token": 181147,
+      "depth": 0.3617,
+      "sha256": "ae457f15175e44e82e8594d4d13b13709eed0b870488c60f1171646d628cfaad"
+    },
+    {
+      "order": 200,
+      "name": "vendor-reviews-brightwater-telematics-0196.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1103,
+      "start_token": 182320,
+      "depth": 0.364,
+      "sha256": "06d545dc7b4655ea61bc4a79d2f3ed42500312eadc9887ba0b8aba356f30e014"
+    },
+    {
+      "order": 201,
+      "name": "incident-reviews-july-2025-0197.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 956,
+      "start_token": 183423,
+      "depth": 0.3662,
+      "sha256": "52821ec1acd1901f852d6b1f3378c605d04c96e26aaec3c4089b478c824ef525"
+    },
+    {
+      "order": 202,
+      "name": "vendor-reviews-coldharbour-packaging-0198.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1593,
+      "start_token": 184379,
+      "depth": 0.3682,
+      "sha256": "2fb75e4fb712827d40170c11c1f97b1b570122f55600ca64aa93221e79ca7c08"
+    },
+    {
+      "order": 203,
+      "name": "minutes-customer-escalation-review-0199.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1320,
+      "start_token": 185972,
+      "depth": 0.3713,
+      "sha256": "fcb87c833ba8afeda38951d6124749cbbf4fdc11ff614936f0c3f8f7cbc7e0be"
+    },
+    {
+      "order": 204,
+      "name": "dn-0200-dock-scheduling-conflicts.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 406,
+      "start_token": 187292,
+      "depth": 0.374,
+      "sha256": "5c032773e2343d65f96890545e23b54fdae194539da610fa67994453f578e223"
+    },
+    {
+      "order": 205,
+      "name": "sprint-reports-mobile-apps-0201.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1039,
+      "start_token": 187698,
+      "depth": 0.3748,
+      "sha256": "a1842f6c43af005655b8285e89aa759e8fe55c71da0648edd8b648941153729e"
+    },
+    {
+      "order": 206,
+      "name": "status-northern-corridor-rail-pilot-0202.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1543,
+      "start_token": 188737,
+      "depth": 0.3769,
+      "sha256": "134f53eca2b6174f897ce6d35884b59ff0ab8aaa0fc895317deb25584e165b7a"
+    },
+    {
+      "order": 207,
+      "name": "runbook-wren-0203.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 460,
+      "start_token": 190280,
+      "depth": 0.3799,
+      "sha256": "a773b178dced51d338585fe7f575bd01eb725fa4f2e588977f27502d72acb504"
+    },
+    {
+      "order": 208,
+      "name": "runbook-halyard-0204.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 413,
+      "start_token": 190740,
+      "depth": 0.3809,
+      "sha256": "1b1333010e787166f10054b178f570176c8a335a3a9e6bbd248499df1d94794e"
+    },
+    {
+      "order": 209,
+      "name": "vendor-reviews-pellucid-analytics-0205.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 903,
+      "start_token": 191153,
+      "depth": 0.3817,
+      "sha256": "2f8762fbe4789034d535c102b4f6988832f9e801053207e759c1ece58c6074ec"
+    },
+    {
+      "order": 210,
+      "name": "minutes-safety-committee-0206.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1236,
+      "start_token": 192056,
+      "depth": 0.3835,
+      "sha256": "037c3698ae729f15281acbd023321d9415c082d344920799621fded93a1a3c0c"
+    },
+    {
+      "order": 211,
+      "name": "training-records-graz-0207.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1281,
+      "start_token": 193292,
+      "depth": 0.386,
+      "sha256": "7f3232f6e53298493afeff7f24ac8b991dbaa9caabd20f5f08650b1360ffdbdc"
+    },
+    {
+      "order": 212,
+      "name": "sprint-reports-billing-systems-0208.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1120,
+      "start_token": 194573,
+      "depth": 0.3885,
+      "sha256": "bc2fef8fec406d663f8375dd70c5d4d61a6fd25f51418de15d9a1cf22e854050"
+    },
+    {
+      "order": 213,
+      "name": "training-records-brno-0209.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 934,
+      "start_token": 195693,
+      "depth": 0.3907,
+      "sha256": "3873ffe7e21398bebcd844abe4549d2a15ad99f5b368d20c9cc61fb1726f6048"
+    },
+    {
+      "order": 214,
+      "name": "minutes-architecture-guild-0210.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1199,
+      "start_token": 196627,
+      "depth": 0.3926,
+      "sha256": "35eb1a980a0edd2b79211efbbb65583c536f1e1f9284009e0f3a2dca7b604080"
+    },
+    {
+      "order": 215,
+      "name": "incident-reviews-july-2026-0211.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1179,
+      "start_token": 197826,
+      "depth": 0.395,
+      "sha256": "62a3c35ded6f8da1576d252e66b740b1a9b02ce26341c73ae70a18cea1afb30e"
+    },
+    {
+      "order": 216,
+      "name": "status-returns-hub-consolidation-0212.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1709,
+      "start_token": 199005,
+      "depth": 0.3974,
+      "sha256": "bf3bcada8e8f7b26d0ea093fe8c7aa4060bc576a229b4b717f885b91008550cd"
+    },
+    {
+      "order": 217,
+      "name": "sprint-reports-shipper-tools-0213.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1260,
+      "start_token": 200714,
+      "depth": 0.4008,
+      "sha256": "57ad9a46ac520dbbfe29c858aa89d4876df5fc4c3df1f6fd83c8e37cd3371217"
+    },
+    {
+      "order": 218,
+      "name": "incident-reviews-may-2026-0214.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 784,
+      "start_token": 201974,
+      "depth": 0.4033,
+      "sha256": "12edd8913674abd13a30aa038adae206bb1e6b4954155aa9d8c89ff0aaef17a1"
+    },
+    {
+      "order": 219,
+      "name": "minutes-safety-committee-0215.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1270,
+      "start_token": 202758,
+      "depth": 0.4049,
+      "sha256": "255f457facba83ba47d0806f525eb1aec062064758efaba64445793d98960648"
+    },
+    {
+      "order": 220,
+      "name": "vendor-reviews-ostwind-fuel-cards-0216.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 932,
+      "start_token": 204028,
+      "depth": 0.4074,
+      "sha256": "3730635d20387586ff66fdd3ffb0da23549165e28739221683bcb2f185f23cf5"
+    },
+    {
+      "order": 221,
+      "name": "board-report-q2-2026.md",
+      "role": "core",
+      "tokens": 1116,
+      "start_token": 204960,
+      "depth": 0.4093,
+      "sha256": "1be6c7cb3491636f9f24458822ab791bf7a78cf40c0d9a37acba27044306a035"
+    },
+    {
+      "order": 222,
+      "name": "support-tickets-batch-0217.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1579,
+      "start_token": 206076,
+      "depth": 0.4115,
+      "sha256": "78322c9ecf01bacb06f25506cf1ae0c064c3300925c8b38bd64c9c9191101620"
+    },
+    {
+      "order": 223,
+      "name": "site-news-leipzig-2025-09-0218.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 295,
+      "start_token": 207655,
+      "depth": 0.4146,
+      "sha256": "38f35f799a1918708ab0c80107b76f515089c5ba53140154982663b67b279028"
+    },
+    {
+      "order": 224,
+      "name": "runbook-larkspur-0219.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 457,
+      "start_token": 207950,
+      "depth": 0.4152,
+      "sha256": "2992cf95d73494fe2470e40b7a3b49631bd914eaf251e0666563b1cfe1beb7b9"
+    },
+    {
+      "order": 225,
+      "name": "dn-0220-carrier-rate-imports.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 393,
+      "start_token": 208407,
+      "depth": 0.4161,
+      "sha256": "0dca6e956390512d66a25a7a264247029561d58c4a4544deaf7587f1c55cd45d"
+    },
+    {
+      "order": 226,
+      "name": "status-fleet-electrification-study-0221.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1570,
+      "start_token": 208800,
+      "depth": 0.4169,
+      "sha256": "611b3f12b041c473a90343c284d99e89ce92634c1b5a98b0e7b0d21469ace83e"
+    },
+    {
+      "order": 227,
+      "name": "runbook-larkspur-0222.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 381,
+      "start_token": 210370,
+      "depth": 0.4201,
+      "sha256": "c3964cee13004f8336a87a96d769382ad1cd6d45f32797e77977c608c85662e0"
+    },
+    {
+      "order": 228,
+      "name": "sprint-reports-warehouse-software-0223.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 977,
+      "start_token": 210751,
+      "depth": 0.4208,
+      "sha256": "5c7f84d080cd1848efcef2d1bb623b44340134df33a4683e4b162870373bc00a"
+    },
+    {
+      "order": 229,
+      "name": "support-tickets-batch-0224.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1153,
+      "start_token": 211728,
+      "depth": 0.4228,
+      "sha256": "7c0dd5b3fa00d285391a36e57ac07fcf3157a4df0f5bc13384c640c3d867e7b6"
+    },
+    {
+      "order": 230,
+      "name": "incident-reviews-february-2026-0225.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 983,
+      "start_token": 212881,
+      "depth": 0.4251,
+      "sha256": "7fb79223db81854545e07e18b59cb701e6321870ecdb435c8a112b7c41a1c7e1"
+    },
+    {
+      "order": 231,
+      "name": "status-customs-pre-clearance-0226.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 2071,
+      "start_token": 213864,
+      "depth": 0.427,
+      "sha256": "98e5af7ce1012388ab05ddd6d73d4d0fc33160df19e3ec3f4c8a05f1c5664e0f"
+    },
+    {
+      "order": 232,
+      "name": "minutes-peak-season-planning-0227.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1163,
+      "start_token": 215935,
+      "depth": 0.4312,
+      "sha256": "849667dac48e5e14b9225e60bb34fc0b133d42853938d5fec6349c14496712ee"
+    },
+    {
+      "order": 233,
+      "name": "sprint-reports-partner-integrations-0228.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1305,
+      "start_token": 217098,
+      "depth": 0.4335,
+      "sha256": "67ca42a9a70cef4048e26772cfc995312a40b73149ef3f95cd931217d5df8e37"
+    },
+    {
+      "order": 234,
+      "name": "runbook-wren-0229.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 428,
+      "start_token": 218403,
+      "depth": 0.4361,
+      "sha256": "c0b0ea2b22ef013e7011a9743c697373124990917098a60b82ebb03dbf8a84fb"
+    },
+    {
+      "order": 235,
+      "name": "incident-reviews-january-2025-0230.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1365,
+      "start_token": 218831,
+      "depth": 0.4369,
+      "sha256": "eb8eafe4b418e06a24d31ad33dcde0b47fbe5d9c732ca2317eb8cb942deea001"
+    },
+    {
+      "order": 236,
+      "name": "runbook-granary-0231.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 386,
+      "start_token": 220196,
+      "depth": 0.4397,
+      "sha256": "bbcd19f47ccdb6fd07382627ee479181d234274a8a559256032ffc05374476f5"
+    },
+    {
+      "order": 237,
+      "name": "site-news-antwerp-2026-07-0232.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 318,
+      "start_token": 220582,
+      "depth": 0.4404,
+      "sha256": "a49bb37d9d7a1d22b426e6a8d64e7b1919e7c8536c6d79ac007efddb82dcd8de"
+    },
+    {
+      "order": 238,
+      "name": "sprint-reports-mobile-apps-0233.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 857,
+      "start_token": 220900,
+      "depth": 0.4411,
+      "sha256": "d0b6da90620ef3d1211b901beef3860f506bf517050bf843a8ea12019aec86cc"
+    },
+    {
+      "order": 239,
+      "name": "sprint-reports-warehouse-software-0234.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 846,
+      "start_token": 221757,
+      "depth": 0.4428,
+      "sha256": "09017ac0d7a028289e241d75a8e86c97f88148b459211421775733e5b08cf9b3"
+    },
+    {
+      "order": 240,
+      "name": "sprint-reports-warehouse-software-0235.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 989,
+      "start_token": 222603,
+      "depth": 0.4445,
+      "sha256": "741ed5ee155ea7065593674e685aedb09d729f453614c69ec05dd8686fadcb47"
+    },
+    {
+      "order": 241,
+      "name": "minutes-customer-escalation-review-0236.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1151,
+      "start_token": 223592,
+      "depth": 0.4465,
+      "sha256": "fed43c870e9f424ecd33ea26ac261094d70bd0c475e900459c9cfca20c99f341"
+    },
+    {
+      "order": 242,
+      "name": "incident-reviews-september-2025-0237.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1153,
+      "start_token": 224743,
+      "depth": 0.4488,
+      "sha256": "14bf7bc00c8cf36af8038246882c23a4fd78ce71f7d92110e5e21d5af2d7f3e5"
+    },
+    {
+      "order": 243,
+      "name": "site-news-wroc-aw-2026-07-0238.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 227,
+      "start_token": 225896,
+      "depth": 0.4511,
+      "sha256": "a74793a3de22c3fdf3251601a5a00d3858f090c05858065e74cc56236dc5e360"
+    },
+    {
+      "order": 244,
+      "name": "support-tickets-batch-0239.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1471,
+      "start_token": 226123,
+      "depth": 0.4515,
+      "sha256": "f92be63b4a55397e64020849174cdbe027f14e7a6bc4311b6d9cf1df62240435"
+    },
+    {
+      "order": 245,
+      "name": "vendor-reviews-sundial-insurance-brokers-0240.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1142,
+      "start_token": 227594,
+      "depth": 0.4544,
+      "sha256": "853bd618394fd319c43d6d990ee4a0565a7a0f157b6ed70b577ae6c88381296a"
+    },
+    {
+      "order": 246,
+      "name": "site-news-antwerp-2026-08-0241.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 318,
+      "start_token": 228736,
+      "depth": 0.4567,
+      "sha256": "f9a8f76a019dfda9eb453d69451b8ed9b226af429bf8d74338a0d3819ce964e0"
+    },
+    {
+      "order": 247,
+      "name": "site-news-graz-2026-01-0242.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 293,
+      "start_token": 229054,
+      "depth": 0.4574,
+      "sha256": "ec3f4d21a611be633d7989fcf092869be7e9e0e1a864492d63bbcffc6b77ee18"
+    },
+    {
+      "order": 248,
+      "name": "vendor-reviews-redfern-pallet-co-0243.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1094,
+      "start_token": 229347,
+      "depth": 0.4579,
+      "sha256": "c14045b98db5a748b1e15183addc0b51cc90aa33d7a7dd1a238fb225cf0e6e30"
+    },
+    {
+      "order": 249,
+      "name": "site-news-bologna-2025-08-0244.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 313,
+      "start_token": 230441,
+      "depth": 0.4601,
+      "sha256": "823777b072dafb088dbbd20a9fd69c1b53f23410deddd1d342908a5ca70c9759"
+    },
+    {
+      "order": 250,
+      "name": "status-returns-hub-consolidation-0245.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1214,
+      "start_token": 230754,
+      "depth": 0.4608,
+      "sha256": "c2c33cd8fdf982ec8b21e500909fefcae1d549506a51c880c88368f47fe1a7ca"
+    },
+    {
+      "order": 251,
+      "name": "support-tickets-batch-0246.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1327,
+      "start_token": 231968,
+      "depth": 0.4632,
+      "sha256": "7cea96d6921d61d0a3c37990d9de3b15e473b9be78b99659b62a09835a33409c"
+    },
+    {
+      "order": 252,
+      "name": "incident-reviews-august-2026-0247.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1367,
+      "start_token": 233295,
+      "depth": 0.4658,
+      "sha256": "77fefe50061762a7a3004383d20dc92e2cad8d0a4b48f600a1ed84b89172e71e"
+    },
+    {
+      "order": 253,
+      "name": "site-news-bologna-2025-10-0248.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 251,
+      "start_token": 234662,
+      "depth": 0.4686,
+      "sha256": "82c9fb563c8578c93525c628e83ab8563a4ce0242d67a6343ab3aa79083bd088"
+    },
+    {
+      "order": 254,
+      "name": "runbook-wren-0249.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 429,
+      "start_token": 234913,
+      "depth": 0.4691,
+      "sha256": "76aad57ef088b9a602ce4d58fdaa251bb62d69d342d3c7ce05303be25865ab19"
+    },
+    {
+      "order": 255,
+      "name": "runbook-lodestar-0250.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 395,
+      "start_token": 235342,
+      "depth": 0.4699,
+      "sha256": "429505451311014bf09dfb79fb2530fd19ab07c0f2a8ec541bfb621c1f6bf31f"
+    },
+    {
+      "order": 256,
+      "name": "sprint-reports-shipper-tools-0251.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1085,
+      "start_token": 235737,
+      "depth": 0.4707,
+      "sha256": "77da17f7b9f5d20bf303f206cd792a9a9a4df541db8b87c00326cc0114464174"
+    },
+    {
+      "order": 257,
+      "name": "minutes-customer-escalation-review-0252.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 908,
+      "start_token": 236822,
+      "depth": 0.4729,
+      "sha256": "2a5fca1a55023419d151964f15182e814769894a28aa5bf219253be362160704"
+    },
+    {
+      "order": 258,
+      "name": "dn-0253-proof-of-delivery-images.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 401,
+      "start_token": 237730,
+      "depth": 0.4747,
+      "sha256": "56546fcdc2512987faeb4ac00129f3f203b2355bcef9803aa21abe3eb212d27d"
+    },
+    {
+      "order": 259,
+      "name": "runbook-larkspur-0254.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 378,
+      "start_token": 238131,
+      "depth": 0.4755,
+      "sha256": "19f1edd8d7ed31e2e434b6d459d98786a6f635f437ff5d81200cadb846e7f263"
+    },
+    {
+      "order": 260,
+      "name": "vendor-reviews-brightwater-telematics-0255.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1474,
+      "start_token": 238509,
+      "depth": 0.4762,
+      "sha256": "754ae6a02dfa25ec0efabec5ddbaf2d35c4d1b4bbe99d9d7376a92c65892ef31"
+    },
+    {
+      "order": 261,
+      "name": "training-records-graz-0256.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 925,
+      "start_token": 239983,
+      "depth": 0.4792,
+      "sha256": "b1a9fd0543baea12ddd790878f18e397ae5405d541cf66e6874899c6de66b7aa"
+    },
+    {
+      "order": 262,
+      "name": "site-news-wroc-aw-2025-05-0257.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 215,
+      "start_token": 240908,
+      "depth": 0.481,
+      "sha256": "dff3b104dc4f29d0d968e6bfa201f5100e99fdf000dd002e521ed3e837542e9a"
+    },
+    {
+      "order": 263,
+      "name": "minutes-release-readiness-0258.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 913,
+      "start_token": 241123,
+      "depth": 0.4815,
+      "sha256": "9ee7ac6b6d2221ff315ed9ae08fda1d4bd238dc6926946e10a10e2b46a81b47a"
+    },
+    {
+      "order": 264,
+      "name": "training-records-bologna-0259.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 838,
+      "start_token": 242036,
+      "depth": 0.4833,
+      "sha256": "e484b85e2a628f537d0ad6b1bd310f2caece2f4364578530dff97c7f578e69fb"
+    },
+    {
+      "order": 265,
+      "name": "training-records-antwerp-0260.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1117,
+      "start_token": 242874,
+      "depth": 0.485,
+      "sha256": "1fd887f4dbe45e4dfd14d9f6b2c4bfb0bd0cf276c0cab739542e9a224406fbd6"
+    },
+    {
+      "order": 266,
+      "name": "incident-reviews-march-2026-0261.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 957,
+      "start_token": 243991,
+      "depth": 0.4872,
+      "sha256": "e9bdf5c80d9a433b6f8152f7798ee27d933b7f7c08e15c0366406470bbf43e4c"
+    },
+    {
+      "order": 267,
+      "name": "sprint-reports-warehouse-software-0262.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 860,
+      "start_token": 244948,
+      "depth": 0.4891,
+      "sha256": "0ebb797701a13a42b852fcaa42b37e68f5cddc33c5035f3dd011ef2798564e74"
+    },
+    {
+      "order": 268,
+      "name": "incident-reviews-august-2025-0263.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1353,
+      "start_token": 245808,
+      "depth": 0.4908,
+      "sha256": "c8420ba8286fe276ba69e31356cf6b55a598563122a1169064a4c39b4e83b671"
+    },
+    {
+      "order": 269,
+      "name": "minutes-peak-season-planning-0264.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1259,
+      "start_token": 247161,
+      "depth": 0.4935,
+      "sha256": "565340d7f4174d63efc83f38c02b208aa5bcd8360d8d5fa535cdec2e6253eeb3"
+    },
+    {
+      "order": 270,
+      "name": "vendor-reviews-redfern-pallet-co-0265.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 946,
+      "start_token": 248420,
+      "depth": 0.496,
+      "sha256": "10ff08f6a6343f029d37da5c8b31a00d6217a5b4e7ae506a2a1d465db65b98dc"
+    },
+    {
+      "order": 271,
+      "name": "support-tickets-batch-0266.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1630,
+      "start_token": 249366,
+      "depth": 0.4979,
+      "sha256": "55d2c87955c066475e0fe0c998fb75a4ff2895eea34eeb81c34672b651f9e5f7"
+    },
+    {
+      "order": 272,
+      "name": "adr-catalogue.md",
+      "role": "core",
+      "tokens": 1038,
+      "start_token": 250996,
+      "depth": 0.5012,
+      "sha256": "50648d435da416c7efe2c86e60acd09f270ceb468e4cac5aad1be0ddf045730c"
+    },
+    {
+      "order": 273,
+      "name": "site-news-leipzig-2025-06-0267.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 237,
+      "start_token": 252034,
+      "depth": 0.5032,
+      "sha256": "9b473df837a131e84d5665d710e1f944b9192752194054f127496db6e309130d"
+    },
+    {
+      "order": 274,
+      "name": "incident-reviews-january-2025-0268.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1354,
+      "start_token": 252271,
+      "depth": 0.5037,
+      "sha256": "a602d4d426b05245acba9e4dc4ee699cac89626ffdc115dc1a3f852f523642fa"
+    },
+    {
+      "order": 275,
+      "name": "dn-0269-telemetry-partitioning.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 399,
+      "start_token": 253625,
+      "depth": 0.5064,
+      "sha256": "62c17fcd88a1dfe2bb828b325a8bda7a468d9040d65129b82a62066f79ac46a1"
+    },
+    {
+      "order": 276,
+      "name": "training-records-leipzig-0270.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 922,
+      "start_token": 254024,
+      "depth": 0.5072,
+      "sha256": "1ac3543dca0a4045e0707c74276d836569600dc7ca05a056e2fad4fda1bbe77e"
+    },
+    {
+      "order": 277,
+      "name": "incident-reviews-june-2025-0271.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1527,
+      "start_token": 254946,
+      "depth": 0.5091,
+      "sha256": "3c20c134cedfaa3dd6ef1ecf5aec343b61fefb934cf7ba92e1d819238217b563"
+    },
+    {
+      "order": 278,
+      "name": "site-news-bologna-2025-07-0272.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 293,
+      "start_token": 256473,
+      "depth": 0.5121,
+      "sha256": "e4865661a3d758aa0403310aa75700477d74a26851b406841a038d165c98e9af"
+    },
+    {
+      "order": 279,
+      "name": "training-records-lyon-0273.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1294,
+      "start_token": 256766,
+      "depth": 0.5127,
+      "sha256": "ee9d0c5760b80fb5b094c97248fd897db6d06d7cf2d29728c56315b2bc6749d2"
+    },
+    {
+      "order": 280,
+      "name": "dn-0274-label-printer-fallback.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 401,
+      "start_token": 258060,
+      "depth": 0.5153,
+      "sha256": "aa2b5d27fd1b6be82b021a61eeddd89edfb01436d1898e9393371244fa7ad1f0"
+    },
+    {
+      "order": 281,
+      "name": "status-packaging-waste-reduction-0275.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1894,
+      "start_token": 258461,
+      "depth": 0.5161,
+      "sha256": "f224ee005c94174c3c4920e46254e0de856aac74d989032d54acf6d9cbc65c4a"
+    },
+    {
+      "order": 282,
+      "name": "status-warehouse-scanner-replacement-0276.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1207,
+      "start_token": 260355,
+      "depth": 0.5199,
+      "sha256": "aad8ace467a6ac83336aad5ca651059b9e81c45e16aac35921d71beeb62e8f76"
+    },
+    {
+      "order": 283,
+      "name": "sprint-reports-network-operations-0277.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 840,
+      "start_token": 261562,
+      "depth": 0.5223,
+      "sha256": "b4e74ebb0b9e1ad762b38e0a02c41bb305a8c872c79e04e1c5a8536c5e1af598"
+    },
+    {
+      "order": 284,
+      "name": "runbook-sextant-0278.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 406,
+      "start_token": 262402,
+      "depth": 0.5239,
+      "sha256": "3d53bfbe22dfda454f8d0900d7720e11dd5222db7e996d6bf49ac9f6ad022a04"
+    },
+    {
+      "order": 285,
+      "name": "site-news-wroc-aw-2026-05-0279.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 254,
+      "start_token": 262808,
+      "depth": 0.5248,
+      "sha256": "46d1e8156a3682f1046d3a44d8f46f8315438cfa7bf205eeb72dac002cb60eb2"
+    },
+    {
+      "order": 286,
+      "name": "vendor-reviews-ostwind-fuel-cards-0280.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1029,
+      "start_token": 263062,
+      "depth": 0.5253,
+      "sha256": "19666187eb1bb86e53dd72d7eb201a2d9a042576a018630198354c83223e2e94"
+    },
+    {
+      "order": 287,
+      "name": "runbook-halyard-0281.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 434,
+      "start_token": 264091,
+      "depth": 0.5273,
+      "sha256": "48b0358c0ab4a5ac41e2d616afd7ba2f1c570816fbb2b2acf55fc222ff89b386"
+    },
+    {
+      "order": 288,
+      "name": "dn-0282-telemetry-partitioning.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 389,
+      "start_token": 264525,
+      "depth": 0.5282,
+      "sha256": "7a8baf83aac4227213f6ba40ce04ed79c6bbe818b0c2cc5176cd41bd93e1578f"
+    },
+    {
+      "order": 289,
+      "name": "site-news-linz-2025-07-0283.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 316,
+      "start_token": 264914,
+      "depth": 0.529,
+      "sha256": "7793ab941f8c27fe33295d103ebb2ee04065dae4babb07b3e1eb87d0bea0ea6e"
+    },
+    {
+      "order": 290,
+      "name": "site-news-bologna-2026-03-0284.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 222,
+      "start_token": 265230,
+      "depth": 0.5296,
+      "sha256": "317dc003994406c3c4661fb943f360647d4a092f519195c0fef682a5d1d0c574"
+    },
+    {
+      "order": 291,
+      "name": "dn-0285-address-cache-eviction.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 414,
+      "start_token": 265452,
+      "depth": 0.53,
+      "sha256": "54da7ec4f59f4954d36dcb6fb2eda877295dcda769b1140d77d27116b16ba965"
+    },
+    {
+      "order": 292,
+      "name": "sprint-reports-partner-integrations-0286.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1358,
+      "start_token": 265866,
+      "depth": 0.5309,
+      "sha256": "72f0e38375606b324dbb7b558ae69cd79c10c4f3d6aac6510f619a545a19ff18"
+    },
+    {
+      "order": 293,
+      "name": "status-northern-corridor-rail-pilot-0287.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1399,
+      "start_token": 267224,
+      "depth": 0.5336,
+      "sha256": "68105e9954e0ca01861ec43fc979e2f03546e431d48b3d895b6fcf8a10fe8885"
+    },
+    {
+      "order": 294,
+      "name": "minutes-safety-committee-0288.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1392,
+      "start_token": 268623,
+      "depth": 0.5364,
+      "sha256": "ce2eaf1426e80595247ba0f7a165fe47c20b924c7f114350cbd495df5348ae8b"
+    },
+    {
+      "order": 295,
+      "name": "incident-reviews-june-2025-0289.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 794,
+      "start_token": 270015,
+      "depth": 0.5392,
+      "sha256": "06b9bc4da3f97febd850da1df75789f6ae6679b4d249fe9dbf22356e2c954de1"
+    },
+    {
+      "order": 296,
+      "name": "sprint-reports-network-operations-0290.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 824,
+      "start_token": 270809,
+      "depth": 0.5407,
+      "sha256": "02e8c90f28ecd067dbfa65736e0b8afaa88cb2b9c80ba4ec453958a7a1e1de2a"
+    },
+    {
+      "order": 297,
+      "name": "support-tickets-batch-0291.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1343,
+      "start_token": 271633,
+      "depth": 0.5424,
+      "sha256": "f085e65331ccc1d78d3972a42c1cda4b93d090e294137f4d050b9cf31e578889"
+    },
+    {
+      "order": 298,
+      "name": "training-records-graz-0292.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 971,
+      "start_token": 272976,
+      "depth": 0.5451,
+      "sha256": "1e332720ddc86e8d4fe3114aa554ca90d2349372de2dadc494c87a509fba2f40"
+    },
+    {
+      "order": 299,
+      "name": "sprint-reports-partner-integrations-0293.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1249,
+      "start_token": 273947,
+      "depth": 0.547,
+      "sha256": "8b08ec89a7ed9d02623c236e69efe5e39d8956fc8243f75ed8289c88c59da997"
+    },
+    {
+      "order": 300,
+      "name": "vendor-reviews-redfern-pallet-co-0294.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1117,
+      "start_token": 275196,
+      "depth": 0.5495,
+      "sha256": "ca892bb944fc629ff1c5e13cbe6a3f2b07382092a6d7576600c1178aa5718c17"
+    },
+    {
+      "order": 301,
+      "name": "minutes-vendor-performance-review-0295.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 882,
+      "start_token": 276313,
+      "depth": 0.5517,
+      "sha256": "491dae12c36671627edfbcb85b5f1a81eeee19dcc10b30c4a65b51aa67b70d33"
+    },
+    {
+      "order": 302,
+      "name": "minutes-release-readiness-0296.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1049,
+      "start_token": 277195,
+      "depth": 0.5535,
+      "sha256": "f61dc922f0b9af5d23e38e3a6032f0811b2b36c96ef2a7aacdd9277653e74d80"
+    },
+    {
+      "order": 303,
+      "name": "incident-reviews-august-2026-0297.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 958,
+      "start_token": 278244,
+      "depth": 0.5556,
+      "sha256": "8f8ddb07dfffdeca3f49de9e0eb3284a4ceafde97a86ce75c3979a5341b42a24"
+    },
+    {
+      "order": 304,
+      "name": "dn-0298-label-printer-fallback.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 399,
+      "start_token": 279202,
+      "depth": 0.5575,
+      "sha256": "857cdf7d6a423897b27b74d35b9957fb31e6f4fc1d4e37b36f794dc494444fd2"
+    },
+    {
+      "order": 305,
+      "name": "vendor-reviews-ferrous-rail-partners-0299.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1403,
+      "start_token": 279601,
+      "depth": 0.5583,
+      "sha256": "e2b39eb3eef3703e68faeba82f80e1664677db4058ba1e19b5cb9cce99254fb5"
+    },
+    {
+      "order": 306,
+      "name": "training-records-wroc-aw-0300.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1448,
+      "start_token": 281004,
+      "depth": 0.5611,
+      "sha256": "6b3351826a4adb76f547494772fd127ae32ff5a35e3a57be50f86d1ee6460559"
+    },
+    {
+      "order": 307,
+      "name": "support-tickets-batch-0301.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 922,
+      "start_token": 282452,
+      "depth": 0.564,
+      "sha256": "fac8383e6c1be1c94f8d3b5fa657a344c070623bc73cbb9dd08f79dc0cd39217"
+    },
+    {
+      "order": 308,
+      "name": "vendor-reviews-redfern-pallet-co-0302.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1350,
+      "start_token": 283374,
+      "depth": 0.5658,
+      "sha256": "a6a4486d118902812f91ce2bd810f5f1ad2a197a87b99831f5c66e5bcfc7aa96"
+    },
+    {
+      "order": 309,
+      "name": "vendor-reviews-redfern-pallet-co-0303.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1426,
+      "start_token": 284724,
+      "depth": 0.5685,
+      "sha256": "8eb1667081f22a1847beafeaa0b7cdcb7e9ca82dc7be658622da9293363c8533"
+    },
+    {
+      "order": 310,
+      "name": "status-customs-pre-clearance-0304.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1903,
+      "start_token": 286150,
+      "depth": 0.5714,
+      "sha256": "93a1d2ad2f8d365302997ee05b715b3ce3fd7efcf2e1e4022c0b37867a282ee9"
+    },
+    {
+      "order": 311,
+      "name": "site-news-wroc-aw-2025-04-0305.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 232,
+      "start_token": 288053,
+      "depth": 0.5752,
+      "sha256": "7ed686b6f5e80e59f1513388f29806c7ffe3006c89ffff17c94159ccc2cc12ab"
+    },
+    {
+      "order": 312,
+      "name": "site-news-brno-2025-07-0306.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 246,
+      "start_token": 288285,
+      "depth": 0.5756,
+      "sha256": "1ea935d8ad75ed3c0afc24b9d9c07877315dadd96589b3515b290e7519679333"
+    },
+    {
+      "order": 313,
+      "name": "sprint-reports-analytics-0307.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1184,
+      "start_token": 288531,
+      "depth": 0.5761,
+      "sha256": "504eb4c0960dc738763729734f29acb4a8974917c922c9c46947dbb020005f24"
+    },
+    {
+      "order": 314,
+      "name": "dn-0308-dock-scheduling-conflicts.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 402,
+      "start_token": 289715,
+      "depth": 0.5785,
+      "sha256": "529ed1e4bd2b680aafbd2fd96d276f5e28715588f6a3a8c6384189e322edb6c7"
+    },
+    {
+      "order": 315,
+      "name": "support-tickets-batch-0309.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1629,
+      "start_token": 290117,
+      "depth": 0.5793,
+      "sha256": "5cf011760da64efc710b00c6a5fc051f5a271f6196509ffc368123141b32e174"
+    },
+    {
+      "order": 316,
+      "name": "support-tickets-batch-0310.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1456,
+      "start_token": 291746,
+      "depth": 0.5825,
+      "sha256": "d9de7a36f3f6eca717e6bf76c8e1362257bf327b6dce317b8da020ba329e3d3f"
+    },
+    {
+      "order": 317,
+      "name": "runbook-sextant-0311.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 397,
+      "start_token": 293202,
+      "depth": 0.5854,
+      "sha256": "e98c98a28774ecfaba8e999bb06fefba1c56c7edaf6f00de2bd8ef4714649384"
+    },
+    {
+      "order": 318,
+      "name": "minutes-peak-season-planning-0312.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1201,
+      "start_token": 293599,
+      "depth": 0.5862,
+      "sha256": "3efd3ec6b1f47d9030db0f80f5ff137c18887cb101a2e3d891bc53b1c7759b89"
+    },
+    {
+      "order": 319,
+      "name": "vendor-reviews-sundial-insurance-brokers-0313.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 887,
+      "start_token": 294800,
+      "depth": 0.5886,
+      "sha256": "1e2de708929846c6a04ca1d7fef06a0c6bae5bf915de9f2b9e6d805c829c3c4a"
+    },
+    {
+      "order": 320,
+      "name": "oncall-rotation-2026.md",
+      "role": "core",
+      "tokens": 1282,
+      "start_token": 295687,
+      "depth": 0.5904,
+      "sha256": "6199ed26418ad62a8b70a9c545a7b69e1b87c64816b4087dd4c6492d6462c838"
+    },
+    {
+      "order": 321,
+      "name": "sprint-reports-billing-systems-0314.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1195,
+      "start_token": 296969,
+      "depth": 0.593,
+      "sha256": "999b608acf57a0f6b01fdd2f0d6870be1ed0b3783333f6676865c19485cffbb3"
+    },
+    {
+      "order": 322,
+      "name": "support-tickets-batch-0315.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1701,
+      "start_token": 298164,
+      "depth": 0.5954,
+      "sha256": "66db0c9224df49d5b92090a4fb9cefbe7690c3a3cc3d76e8047d232e52a61a29"
+    },
+    {
+      "order": 323,
+      "name": "site-news-leipzig-2025-07-0316.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 286,
+      "start_token": 299865,
+      "depth": 0.5988,
+      "sha256": "a8d8a1e12ee2ee58e453df0b4495e9049defced520b68fdc98b560bbbfe915f5"
+    },
+    {
+      "order": 324,
+      "name": "dn-0317-label-printer-fallback.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 405,
+      "start_token": 300151,
+      "depth": 0.5993,
+      "sha256": "1e9e57df58292ac88e2e5f24d1cebba7f5e3206a9ae50b60a81a9da52b8b8a7e"
+    },
+    {
+      "order": 325,
+      "name": "minutes-peak-season-planning-0318.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1417,
+      "start_token": 300556,
+      "depth": 0.6001,
+      "sha256": "7e5614c1eb2a57f81bf2d5d435e4f2f64b1163dba83b7c8ed400652619427b5d"
+    },
+    {
+      "order": 326,
+      "name": "status-warehouse-scanner-replacement-0319.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1208,
+      "start_token": 301973,
+      "depth": 0.603,
+      "sha256": "c0bc5c3aa6afd35ef3ed4fa23410db7b3872475c494ee1873ec6fc6cda0ffeef"
+    },
+    {
+      "order": 327,
+      "name": "support-tickets-batch-0320.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1311,
+      "start_token": 303181,
+      "depth": 0.6054,
+      "sha256": "169a064126bfe5f10e0fd1c81cb6ea28e37c8062232b83be888a0687dbad48ae"
+    },
+    {
+      "order": 328,
+      "name": "sprint-reports-warehouse-software-0321.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1040,
+      "start_token": 304492,
+      "depth": 0.608,
+      "sha256": "80bbc8e9374936c2b91dcd1a0eae0f6dc71d99d06160f37b3353d84a42be0630"
+    },
+    {
+      "order": 329,
+      "name": "site-news-leipzig-2026-08-0322.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 288,
+      "start_token": 305532,
+      "depth": 0.6101,
+      "sha256": "4a2e32c94decda79508c3d111d46b497312d5b33ad471efed476b8f2636a040e"
+    },
+    {
+      "order": 330,
+      "name": "vendor-reviews-redfern-pallet-co-0323.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1251,
+      "start_token": 305820,
+      "depth": 0.6106,
+      "sha256": "34aa35c2f1953df62c56875500361b7be774c6e49e69031515245e23521fef79"
+    },
+    {
+      "order": 331,
+      "name": "status-packaging-waste-reduction-0324.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1394,
+      "start_token": 307071,
+      "depth": 0.6131,
+      "sha256": "36dc6068895c2ca028c5e7def4d9b410d0607a4008ed5ca6c17d031f23b228f5"
+    },
+    {
+      "order": 332,
+      "name": "sprint-reports-partner-integrations-0325.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1335,
+      "start_token": 308465,
+      "depth": 0.6159,
+      "sha256": "c65f3743e786ee4ee4b1ee0a9b24339c646c6481f3a88f8fb90e7a38b89ed56b"
+    },
+    {
+      "order": 333,
+      "name": "training-records-bologna-0326.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1011,
+      "start_token": 309800,
+      "depth": 0.6186,
+      "sha256": "5833b91f62e8eca31adda3f1916018cfb01b2c260d7aa479f4a0238dc29ef3c4"
+    },
+    {
+      "order": 334,
+      "name": "status-packaging-waste-reduction-0327.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1209,
+      "start_token": 310811,
+      "depth": 0.6206,
+      "sha256": "a1b8f2c82a247879aef742366084078f0438cc8993457c3bb37cb0506ec41808"
+    },
+    {
+      "order": 335,
+      "name": "incident-reviews-february-2026-0328.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1341,
+      "start_token": 312020,
+      "depth": 0.623,
+      "sha256": "c5201216a620bb3e728667e92ecfbf8cad9ebdd8c0526a07339be0f68aead50f"
+    },
+    {
+      "order": 336,
+      "name": "dn-0329-carrier-rate-imports.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 391,
+      "start_token": 313361,
+      "depth": 0.6257,
+      "sha256": "5fda3e7cde35cc1b05b0d5596d37893e37bf8e081fe1457c41ee3694a138ba1e"
+    },
+    {
+      "order": 337,
+      "name": "minutes-release-readiness-0330.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1210,
+      "start_token": 313752,
+      "depth": 0.6265,
+      "sha256": "8aa58905a32e5c5f1a3892db004a1a3258f009b6499c0f92c9d1435bbf67aaea"
+    },
+    {
+      "order": 338,
+      "name": "sprint-reports-network-operations-0331.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1437,
+      "start_token": 314962,
+      "depth": 0.6289,
+      "sha256": "a5ddbd28196cbb424de6dd9152eb935d0388c44e96b2ff3306fa4078b84dfbc1"
+    },
+    {
+      "order": 339,
+      "name": "sprint-reports-analytics-0332.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1050,
+      "start_token": 316399,
+      "depth": 0.6318,
+      "sha256": "6c943986876fdc045f70d45a75f454910cc50a1e33ea5563d6dc2529cf66ebf0"
+    },
+    {
+      "order": 340,
+      "name": "sprint-reports-analytics-0333.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1025,
+      "start_token": 317449,
+      "depth": 0.6339,
+      "sha256": "00040ca6e4aad39a814e4e0583976fd2434d39c9ed53cb55d2e476e835f1d70f"
+    },
+    {
+      "order": 341,
+      "name": "incident-reviews-april-2026-0334.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1344,
+      "start_token": 318474,
+      "depth": 0.6359,
+      "sha256": "2645c8819f8fcfc8df60d1ae75aca426f4cc33af88bbb85480712c37a8277d64"
+    },
+    {
+      "order": 342,
+      "name": "site-news-linz-2026-08-0335.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 272,
+      "start_token": 319818,
+      "depth": 0.6386,
+      "sha256": "741a6e870b1026fbe6b181c63b671be005eb5787bb8840033c29504183619a9f"
+    },
+    {
+      "order": 343,
+      "name": "sprint-reports-billing-systems-0336.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 869,
+      "start_token": 320090,
+      "depth": 0.6391,
+      "sha256": "5cd4609449e05813771e62c706f3d5c6f90f4e1639d2d45181f58c0374208ca2"
+    },
+    {
+      "order": 344,
+      "name": "minutes-vendor-performance-review-0337.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1444,
+      "start_token": 320959,
+      "depth": 0.6409,
+      "sha256": "fe4b3ff7023d53c6bfe8a419fc67009ad7824554afba313501de3e9093de46c1"
+    },
+    {
+      "order": 345,
+      "name": "status-driver-app-redesign-0338.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 2071,
+      "start_token": 322403,
+      "depth": 0.6438,
+      "sha256": "c50ce5a0d3035026580a69618925488e0ea0a98249b9dada5f2981543900035f"
+    },
+    {
+      "order": 346,
+      "name": "support-tickets-batch-0339.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1275,
+      "start_token": 324474,
+      "depth": 0.6479,
+      "sha256": "a0f295908e2d2a1475dd90671dfb00316c7005802b662798f1214626d696b3cf"
+    },
+    {
+      "order": 347,
+      "name": "minutes-customer-escalation-review-0340.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1407,
+      "start_token": 325749,
+      "depth": 0.6504,
+      "sha256": "3e6ad47603a091ad5473c9e36cb31ec76a41cfdbf52146bcc255c783934f7e12"
+    },
+    {
+      "order": 348,
+      "name": "support-tickets-batch-0341.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 902,
+      "start_token": 327156,
+      "depth": 0.6532,
+      "sha256": "bdf376db1717a8bc8c1fdb4a468a923f2abd2e6f6c6721d0f9a0f7a878675a62"
+    },
+    {
+      "order": 349,
+      "name": "support-tickets-batch-0342.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 921,
+      "start_token": 328058,
+      "depth": 0.655,
+      "sha256": "482ae32f46f75f4d74cab7876db002a7d9ee29354cf2910699b6d1bcd5915a2c"
+    },
+    {
+      "order": 350,
+      "name": "runbook-bellwether-0343.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 404,
+      "start_token": 328979,
+      "depth": 0.6569,
+      "sha256": "d511ce0e8ff3583ef72bddee140df2e180fc72085364118fefaaee25e753015f"
+    },
+    {
+      "order": 351,
+      "name": "training-records-graz-0344.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1415,
+      "start_token": 329383,
+      "depth": 0.6577,
+      "sha256": "bd3bf48922fb7010bbbb820189bb5e821d4989504178ade8dd74cb1c7b863859"
+    },
+    {
+      "order": 352,
+      "name": "vendor-reviews-coldharbour-packaging-0345.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 995,
+      "start_token": 330798,
+      "depth": 0.6605,
+      "sha256": "ef51f25e16db5c9c9aeae0b95db5c4feb860edb6842e1904a8dc8f8faf09bd98"
+    },
+    {
+      "order": 353,
+      "name": "sprint-reports-billing-systems-0346.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1065,
+      "start_token": 331793,
+      "depth": 0.6625,
+      "sha256": "2ddb1634566a21435a77451ecbb981accb2ee54f0b0b3fbcab091008c38967da"
+    },
+    {
+      "order": 354,
+      "name": "runbook-wren-0347.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 438,
+      "start_token": 332858,
+      "depth": 0.6646,
+      "sha256": "59577b591662e932b081572d44d641232d41e3cc5b0794b5a80d781af6efb9ce"
+    },
+    {
+      "order": 355,
+      "name": "support-tickets-batch-0348.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1458,
+      "start_token": 333296,
+      "depth": 0.6655,
+      "sha256": "dfe76f740cf9d623d8dde40ea02f5ee4ab7ecbcd8eefa15301e66dbe4e0124b0"
+    },
+    {
+      "order": 356,
+      "name": "sprint-reports-partner-integrations-0349.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1244,
+      "start_token": 334754,
+      "depth": 0.6684,
+      "sha256": "9fa3889eee261571af03c34e7f031ef6bd2d94cec1707af264135623bcbce61a"
+    },
+    {
+      "order": 357,
+      "name": "site-news-linz-2026-07-0350.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 289,
+      "start_token": 335998,
+      "depth": 0.6709,
+      "sha256": "afa33110cd7776e16f4ee99796c7da35e2e5ff57ed7866c0ea571e923ee88114"
+    },
+    {
+      "order": 358,
+      "name": "dn-0351-shipment-search.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 396,
+      "start_token": 336287,
+      "depth": 0.6715,
+      "sha256": "2d58d271001f3822314d463467178499fae27cb09653e45565625af3f9e08952"
+    },
+    {
+      "order": 359,
+      "name": "dn-0352-notification-batching.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 397,
+      "start_token": 336683,
+      "depth": 0.6723,
+      "sha256": "e7ab469de20358c4a3fb27737e6358093d09aa610448133491925c2a6ed89c00"
+    },
+    {
+      "order": 360,
+      "name": "dn-0353-label-printer-fallback.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 399,
+      "start_token": 337080,
+      "depth": 0.6731,
+      "sha256": "7e658f904e8723c214986fdca1f20a1596be796280bcb050c1e2cdcf6918cef6"
+    },
+    {
+      "order": 361,
+      "name": "site-news-graz-2026-04-0354.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 272,
+      "start_token": 337479,
+      "depth": 0.6739,
+      "sha256": "b1b0df40b9a35a461894fb151ede34a859d87a24dfa57f15c8b8cc4cf3b5b7d0"
+    },
+    {
+      "order": 362,
+      "name": "runbook-wren-0355.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 430,
+      "start_token": 337751,
+      "depth": 0.6744,
+      "sha256": "43b91fdfce44753a54bc9eee7db517096e4fb41dd8bdd7b1265034aefa8bfe86"
+    },
+    {
+      "order": 363,
+      "name": "minutes-safety-committee-0356.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 831,
+      "start_token": 338181,
+      "depth": 0.6753,
+      "sha256": "d0f2b0cec3dea0bc1476870aae066b181ed9bcb3047c64d0eb0ae5412b1c553c"
+    },
+    {
+      "order": 364,
+      "name": "status-returns-hub-consolidation-0357.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1214,
+      "start_token": 339012,
+      "depth": 0.6769,
+      "sha256": "820380cc5b4bc52b603a287a832e37b2244f97e150f6c97f78c24cebfc7afa76"
+    },
+    {
+      "order": 365,
+      "name": "site-news-bologna-2025-01-0358.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 239,
+      "start_token": 340226,
+      "depth": 0.6793,
+      "sha256": "c294d17800d7f455fba6991967f9dc9baf5d07da352c5ae9e5afcec533fe061d"
+    },
+    {
+      "order": 366,
+      "name": "incident-reviews-april-2025-0359.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1544,
+      "start_token": 340465,
+      "depth": 0.6798,
+      "sha256": "483bc047f8aaa63b70de3a22c0a4c9ef24a6e51442b5439395cc4ed63051d441"
+    },
+    {
+      "order": 367,
+      "name": "data-retention-policy.md",
+      "role": "core",
+      "tokens": 856,
+      "start_token": 342009,
+      "depth": 0.6829,
+      "sha256": "f2d98e7b3830f314b65db82b412a1edb2f947d667b4fa398d8bd6165f8bd1e65"
+    },
+    {
+      "order": 368,
+      "name": "support-tickets-batch-0360.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1467,
+      "start_token": 342865,
+      "depth": 0.6846,
+      "sha256": "1d1c28a1fff2656b5c8cd4c5076853f259f3afa811eedc96d96b39d4694b46d2"
+    },
+    {
+      "order": 369,
+      "name": "status-fleet-electrification-study-0361.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1390,
+      "start_token": 344332,
+      "depth": 0.6875,
+      "sha256": "93ef987da531534ea695e48b744624b55e0f25bfcbbeb40031a90c264c36e36c"
+    },
+    {
+      "order": 370,
+      "name": "vendor-reviews-ferrous-rail-partners-0362.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1200,
+      "start_token": 345722,
+      "depth": 0.6903,
+      "sha256": "8f7ea3c8c3fa5766935d523b3484fa7226e2ddd2fa7541d33ce17653a16b8294"
+    },
+    {
+      "order": 371,
+      "name": "status-customs-pre-clearance-0363.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1569,
+      "start_token": 346922,
+      "depth": 0.6927,
+      "sha256": "179f9cd07716d7d208e3acce5fd64ee25ae58bf7b137912bafb168c46f4126a5"
+    },
+    {
+      "order": 372,
+      "name": "site-news-leipzig-2026-07-0364.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 318,
+      "start_token": 348491,
+      "depth": 0.6958,
+      "sha256": "903b88d5ef18e93f4fddb3e694313f2ed3c3f99466fdfe410be8b841ffec87e4"
+    },
+    {
+      "order": 373,
+      "name": "minutes-safety-committee-0365.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1215,
+      "start_token": 348809,
+      "depth": 0.6965,
+      "sha256": "1af4859461c1c997bb15d86ba01a67cb1dfcad3387c1462896086a7698f477e2"
+    },
+    {
+      "order": 374,
+      "name": "site-news-brno-2025-09-0366.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 311,
+      "start_token": 350024,
+      "depth": 0.6989,
+      "sha256": "3edd8ecd4c9ae449fe68120f35cae433b25ba9d1b7668598d449cbb19c170c0e"
+    },
+    {
+      "order": 375,
+      "name": "dn-0367-proof-of-delivery-images.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 404,
+      "start_token": 350335,
+      "depth": 0.6995,
+      "sha256": "29f17b8cec18b76a7c39ad6b85e24a5b0a22058ac3034ef8430f33ed3088f0b2"
+    },
+    {
+      "order": 376,
+      "name": "minutes-site-throughput-review-0368.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 829,
+      "start_token": 350739,
+      "depth": 0.7003,
+      "sha256": "d1d1dafc9a3bd1db9c2cbfb6c2e239932bdf6528e32146f1fe28b8120d702b39"
+    },
+    {
+      "order": 377,
+      "name": "runbook-sextant-0369.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 379,
+      "start_token": 351568,
+      "depth": 0.702,
+      "sha256": "f8d90f7acddb855ba6e93e4431ba02e3fe60c144c8f9899e5afc5b287227ab58"
+    },
+    {
+      "order": 378,
+      "name": "dn-0370-shipment-search.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 397,
+      "start_token": 351947,
+      "depth": 0.7027,
+      "sha256": "62d0ca010e5168d778a35633f7e71fa1ffe7f61c9594bedfd9793bd7794d2e1a"
+    },
+    {
+      "order": 379,
+      "name": "minutes-safety-committee-0371.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1327,
+      "start_token": 352344,
+      "depth": 0.7035,
+      "sha256": "c31b97fc2ea9b13b0ad21775e46e4ae2dd1e788c580c9a56f77f564a677dba63"
+    },
+    {
+      "order": 380,
+      "name": "vendor-reviews-coldharbour-packaging-0372.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 894,
+      "start_token": 353671,
+      "depth": 0.7062,
+      "sha256": "aa82c57b86d38a41386b7c1f928683fe98adeff3954b59f776be76c102debaab"
+    },
+    {
+      "order": 381,
+      "name": "sprint-reports-mobile-apps-0373.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1106,
+      "start_token": 354565,
+      "depth": 0.708,
+      "sha256": "c8980d24bbf8ee243b2b208eaed1a2ca36fdb7c3208b37f39460752e664e03e0"
+    },
+    {
+      "order": 382,
+      "name": "status-northern-corridor-rail-pilot-0374.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1042,
+      "start_token": 355671,
+      "depth": 0.7102,
+      "sha256": "c78ba9d65d406643eb84ea54bd6e3db2dc9eb9f00036f5245325190271f566ce"
+    },
+    {
+      "order": 383,
+      "name": "status-fleet-electrification-study-0375.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1376,
+      "start_token": 356713,
+      "depth": 0.7123,
+      "sha256": "bebf26f487405ffd54699aa43679fe1039ca3de5dc1e8b0077ede6541fe87eac"
+    },
+    {
+      "order": 384,
+      "name": "sprint-reports-mobile-apps-0376.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 903,
+      "start_token": 358089,
+      "depth": 0.715,
+      "sha256": "4e1e44f52caf6ed91d97e2645d9ff4573b49dc545041143b6255b298c707d9b8"
+    },
+    {
+      "order": 385,
+      "name": "minutes-site-throughput-review-0377.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1362,
+      "start_token": 358992,
+      "depth": 0.7168,
+      "sha256": "afa8a8cc0db0641a4e2f1be295dfa5a089009edb5cc2fa3561188b5781a5b668"
+    },
+    {
+      "order": 386,
+      "name": "training-records-lyon-0378.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1198,
+      "start_token": 360354,
+      "depth": 0.7195,
+      "sha256": "847691686906766649d2a5167c6e05df3d290e7def237105e8b8e3c20f1dd961"
+    },
+    {
+      "order": 387,
+      "name": "support-tickets-batch-0379.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1318,
+      "start_token": 361552,
+      "depth": 0.7219,
+      "sha256": "6d43ea9065885d21cf266e3ad060174b967e6573dfbc77fe8dbf3971f9de6c79"
+    },
+    {
+      "order": 388,
+      "name": "support-tickets-batch-0380.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1689,
+      "start_token": 362870,
+      "depth": 0.7246,
+      "sha256": "843f25f7e82cc8ae10c8315e5ae77e823cd2380479f2073234376331805d96e5"
+    },
+    {
+      "order": 389,
+      "name": "training-records-leipzig-0381.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1173,
+      "start_token": 364559,
+      "depth": 0.7279,
+      "sha256": "7a83ab9956bb7ee0d3837e1df19e4c9f8fff29df85fafacc8eeb9ca0d7013e6f"
+    },
+    {
+      "order": 390,
+      "name": "incident-reviews-november-2025-0382.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1354,
+      "start_token": 365732,
+      "depth": 0.7303,
+      "sha256": "8b3451dc22fcea99ba58e780f0e50e8d1388e3ccd21294410cde5d376097c3c7"
+    },
+    {
+      "order": 391,
+      "name": "dn-0383-notification-batching.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 397,
+      "start_token": 367086,
+      "depth": 0.733,
+      "sha256": "7634eb05d9ea0192162601f731ff731b1d240529c532300fcf6999f8dc2b7f7c"
+    },
+    {
+      "order": 392,
+      "name": "runbook-marlin-0384.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 430,
+      "start_token": 367483,
+      "depth": 0.7338,
+      "sha256": "55fa8f65c2f74365586280e50fa7bc279d508096fae5037b4fcb9eba1cfec338"
+    },
+    {
+      "order": 393,
+      "name": "site-news-bologna-2025-08-0385.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 215,
+      "start_token": 367913,
+      "depth": 0.7346,
+      "sha256": "899d14364fb1fc39438a84bbb82e2d897cbb45765533838e9063cff5d8c2fd0b"
+    },
+    {
+      "order": 394,
+      "name": "support-tickets-batch-0386.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1361,
+      "start_token": 368128,
+      "depth": 0.7351,
+      "sha256": "2873b97201e7092519edc6f17407dd0668a520f91cfd59251279a9f6103394c8"
+    },
+    {
+      "order": 395,
+      "name": "training-records-bologna-0387.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1264,
+      "start_token": 369489,
+      "depth": 0.7378,
+      "sha256": "0755b4fa652012499911e1544d4e95c160fee626b398b008efb14f2d4c899853"
+    },
+    {
+      "order": 396,
+      "name": "runbook-wren-0388.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 378,
+      "start_token": 370753,
+      "depth": 0.7403,
+      "sha256": "5960b294bb03a8d7d576810931514a753aae815560796f4574752c507d3de0dc"
+    },
+    {
+      "order": 397,
+      "name": "training-records-linz-0389.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1058,
+      "start_token": 371131,
+      "depth": 0.7411,
+      "sha256": "96c1fc54272a7c3071fb4bfb2acc66d64a1ac1e687a304c73a9fb09a02364060"
+    },
+    {
+      "order": 398,
+      "name": "status-customs-pre-clearance-0390.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1712,
+      "start_token": 372189,
+      "depth": 0.7432,
+      "sha256": "c410923dae3ebc19024cd4d29d6d57118410a3fcb23d8470f970ed5541347141"
+    },
+    {
+      "order": 399,
+      "name": "minutes-site-throughput-review-0391.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 946,
+      "start_token": 373901,
+      "depth": 0.7466,
+      "sha256": "ea650602ab6fbcb02de374b040118b9945a1e7495ab05713d1ec4dc909770bcf"
+    },
+    {
+      "order": 400,
+      "name": "training-records-graz-0392.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 938,
+      "start_token": 374847,
+      "depth": 0.7485,
+      "sha256": "9ea52d8aa7c56256028a2ec2aaaf47fdb1d53862bcb3ed44e376bc9bec81fe4f"
+    },
+    {
+      "order": 401,
+      "name": "training-records-antwerp-0393.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1212,
+      "start_token": 375785,
+      "depth": 0.7503,
+      "sha256": "c68908c3213f8561c2a9fd3ccbba64a89cc3a6cccbd8be59ac9105bbed5fafd4"
+    },
+    {
+      "order": 402,
+      "name": "runbook-bellwether-0394.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 435,
+      "start_token": 376997,
+      "depth": 0.7528,
+      "sha256": "86d296b2109f393c34be468ce4f92ec5dcffb2ce8fda4120ae1b144d17647bda"
+    },
+    {
+      "order": 403,
+      "name": "incident-reviews-february-2026-0395.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1152,
+      "start_token": 377432,
+      "depth": 0.7536,
+      "sha256": "c578f058167d715fc4d1e99a0af211756588f517687ac86a8817aca3b34e050b"
+    },
+    {
+      "order": 404,
+      "name": "dn-0396-notification-batching.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 396,
+      "start_token": 378584,
+      "depth": 0.7559,
+      "sha256": "faeb04e47f08a221061a6dd30b00e386260c65b59ff9304e321f38fc3baad524"
+    },
+    {
+      "order": 405,
+      "name": "dn-0397-carrier-rate-imports.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 393,
+      "start_token": 378980,
+      "depth": 0.7567,
+      "sha256": "3bc539b1f9501a6949658505082c12955f93a5ec0be30566eb99d844a4aa8ceb"
+    },
+    {
+      "order": 406,
+      "name": "minutes-architecture-guild-0398.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1145,
+      "start_token": 379373,
+      "depth": 0.7575,
+      "sha256": "45a32067bc8e52073a2eeeefe63230d838e8babb3e8f49866a339e8c29e43c11"
+    },
+    {
+      "order": 407,
+      "name": "dn-0399-notification-batching.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 396,
+      "start_token": 380518,
+      "depth": 0.7598,
+      "sha256": "1a6a5a8811e2c00b471b4c950764938abc7baf7d289fcf333b2e025827e3fa12"
+    },
+    {
+      "order": 408,
+      "name": "sprint-reports-warehouse-software-0400.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 945,
+      "start_token": 380914,
+      "depth": 0.7606,
+      "sha256": "06713a91287c034aee9028c54e0399b9c2b3e88716131686d772047211373bcb"
+    },
+    {
+      "order": 409,
+      "name": "vendor-reviews-brightwater-telematics-0401.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1082,
+      "start_token": 381859,
+      "depth": 0.7625,
+      "sha256": "e8e3d7d2384df67065c53c2138bae0faecae07f5ab55111b5e2779eca120b127"
+    },
+    {
+      "order": 410,
+      "name": "runbook-halyard-0402.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 410,
+      "start_token": 382941,
+      "depth": 0.7646,
+      "sha256": "c71be971aa86187dc868419a75c6c9512dcdf4636a73f6b006ebe52da059a8d1"
+    },
+    {
+      "order": 411,
+      "name": "dn-0403-dock-scheduling-conflicts.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 400,
+      "start_token": 383351,
+      "depth": 0.7655,
+      "sha256": "2252f96dc6d8cccc6f50e0d729ec23238e2658561f1260a70b7e48667891560e"
+    },
+    {
+      "order": 412,
+      "name": "site-news-lyon-2025-11-0404.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 308,
+      "start_token": 383751,
+      "depth": 0.7663,
+      "sha256": "133e8f288c36564ee51de81451834d1b8970311de501afed976dc1699f422a73"
+    },
+    {
+      "order": 413,
+      "name": "runbook-bellwether-0405.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 410,
+      "start_token": 384059,
+      "depth": 0.7669,
+      "sha256": "4d349ac625f5d67834a0d5be06399557dc305e80be6aaea1ccfd4c5395267a26"
+    },
+    {
+      "order": 414,
+      "name": "runbook-marlin-0406.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 433,
+      "start_token": 384469,
+      "depth": 0.7677,
+      "sha256": "dda05396256ea1f835e63c2f94e04be5c412b9dc66ffbe9d878b212350e5e22c"
+    },
+    {
+      "order": 415,
+      "name": "support-tickets-batch-0407.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1035,
+      "start_token": 384902,
+      "depth": 0.7686,
+      "sha256": "90ef32c7659194aef22b6c19b85760f697238c8790c8e435d53a3a53c48ac364"
+    },
+    {
+      "order": 416,
+      "name": "dn-0408-address-cache-eviction.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 412,
+      "start_token": 385937,
+      "depth": 0.7706,
+      "sha256": "7363979fa0d7b6c2bbcfb86867899cdceb1e5963aa82f532af592371af3b5d1c"
+    },
+    {
+      "order": 417,
+      "name": "sprint-reports-mobile-apps-0409.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1373,
+      "start_token": 386349,
+      "depth": 0.7714,
+      "sha256": "09eb71cc968101b9d4add46a287a63feef06c877c5deb03f48f7247ced96f8ee"
+    },
+    {
+      "order": 418,
+      "name": "expense-policy.md",
+      "role": "core",
+      "tokens": 802,
+      "start_token": 387722,
+      "depth": 0.7742,
+      "sha256": "ea1e0a2f5e78c972df6f45fa7d52087f66c2f4697f91e13a63ac5758ae5b3f23"
+    },
+    {
+      "order": 419,
+      "name": "sprint-reports-warehouse-software-0410.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 891,
+      "start_token": 388524,
+      "depth": 0.7758,
+      "sha256": "a007ea81c40489311cbead04e0c8c5c01a5ac3c46590905b32e7a435cbf847d3"
+    },
+    {
+      "order": 420,
+      "name": "training-records-linz-0411.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1362,
+      "start_token": 389415,
+      "depth": 0.7776,
+      "sha256": "55d9a1e5bb823acb75ebc33927b871f52e5aa7a6273c80d4c272bdb76eaaf765"
+    },
+    {
+      "order": 421,
+      "name": "vendor-reviews-quayside-staffing-0412.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1457,
+      "start_token": 390777,
+      "depth": 0.7803,
+      "sha256": "336acd4db1f796febcdcd07c38975fe27c84e50b35204de7542a7be23a35c79c"
+    },
+    {
+      "order": 422,
+      "name": "sprint-reports-network-operations-0413.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1218,
+      "start_token": 392234,
+      "depth": 0.7832,
+      "sha256": "5e231a55f29f3bf6b0ee0a34f56b51934a2912680d2afc6702e2db7f2fe8d6ad"
+    },
+    {
+      "order": 423,
+      "name": "runbook-lodestar-0414.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 392,
+      "start_token": 393452,
+      "depth": 0.7856,
+      "sha256": "7b6715e5c0b86a80a2989f640e4f03e76d79bd8168be4ff093c2472736f72a15"
+    },
+    {
+      "order": 424,
+      "name": "support-tickets-batch-0415.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1441,
+      "start_token": 393844,
+      "depth": 0.7864,
+      "sha256": "901e19a70c7c4f48640378e3829e02f32f2cd3f3d88ed163ce6eec74d98a2ac1"
+    },
+    {
+      "order": 425,
+      "name": "status-customs-pre-clearance-0416.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1913,
+      "start_token": 395285,
+      "depth": 0.7893,
+      "sha256": "8f0dc4ccbbcf7d2359aa82140c254911471fab2dc846e154f631734ab0a0940a"
+    },
+    {
+      "order": 426,
+      "name": "support-tickets-batch-0417.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1522,
+      "start_token": 397198,
+      "depth": 0.7931,
+      "sha256": "04cdb3668eedab6b00829c8d8a1c4ad4f6ab24cc9f4321fbc6e205dc39544efd"
+    },
+    {
+      "order": 427,
+      "name": "minutes-customer-escalation-review-0418.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1092,
+      "start_token": 398720,
+      "depth": 0.7961,
+      "sha256": "9076983c3a34cb1efb354926b950a2fbfc329811db7f09e13a501cfff3424f09"
+    },
+    {
+      "order": 428,
+      "name": "site-news-wroc-aw-2025-12-0419.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 210,
+      "start_token": 399812,
+      "depth": 0.7983,
+      "sha256": "8261813fd6011a8bb07cc0b3cf37dc40f5226266f981dc3c3bc13fcca885616d"
+    },
+    {
+      "order": 429,
+      "name": "training-records-wroc-aw-0420.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 937,
+      "start_token": 400022,
+      "depth": 0.7987,
+      "sha256": "08ed64982e00209b9ccf2459b41b283eee6d80f61096aece4ce065fc9d29bf03"
+    },
+    {
+      "order": 430,
+      "name": "minutes-site-throughput-review-0421.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 965,
+      "start_token": 400959,
+      "depth": 0.8006,
+      "sha256": "80db8510e8fa0688250ac4c6602f57717eb26473921ef422d92fc4410be134d2"
+    },
+    {
+      "order": 431,
+      "name": "runbook-lodestar-0422.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 386,
+      "start_token": 401924,
+      "depth": 0.8025,
+      "sha256": "aa20999631177a60376c58d1cd84fa36c9e7cc42bc10cefd9a807014af2ce90d"
+    },
+    {
+      "order": 432,
+      "name": "dn-0423-dock-scheduling-conflicts.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 402,
+      "start_token": 402310,
+      "depth": 0.8033,
+      "sha256": "02350707fc2dfac369f056dbaa74193cc3837a932dac56f43d5b0624f61d814f"
+    },
+    {
+      "order": 433,
+      "name": "dn-0424-notification-batching.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 394,
+      "start_token": 402712,
+      "depth": 0.8041,
+      "sha256": "2bc30914828d674963f40356c0698c6954704c7d6ee4a0699f4ccd195893ac3a"
+    },
+    {
+      "order": 434,
+      "name": "sprint-reports-mobile-apps-0425.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 922,
+      "start_token": 403106,
+      "depth": 0.8049,
+      "sha256": "2a2f3194670c0dc1e84a364991bcefa58c517f62624443a160f8a2ad88ffa67f"
+    },
+    {
+      "order": 435,
+      "name": "minutes-release-readiness-0426.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 790,
+      "start_token": 404028,
+      "depth": 0.8067,
+      "sha256": "4f41ef8bffbc5ac1ca9b98eab0590e88e803691532c81af2956d5eb3abb3f9ea"
+    },
+    {
+      "order": 436,
+      "name": "dn-0427-carrier-rate-imports.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 392,
+      "start_token": 404818,
+      "depth": 0.8083,
+      "sha256": "1642906cf5fc3e05213150c8a5f4e80029f6524578ca8da18bab9977c66b6079"
+    },
+    {
+      "order": 437,
+      "name": "minutes-release-readiness-0428.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 805,
+      "start_token": 405210,
+      "depth": 0.8091,
+      "sha256": "2b3545aacdf57f09a73311cee0153dbe5bd140592bec03c644eba300d9db36aa"
+    },
+    {
+      "order": 438,
+      "name": "status-packaging-waste-reduction-0429.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1887,
+      "start_token": 406015,
+      "depth": 0.8107,
+      "sha256": "2772eb8c089590c52cff1c4d7e0de9c51a861cef5677f5d4176876c6ae10ea5d"
+    },
+    {
+      "order": 439,
+      "name": "status-driver-app-redesign-0430.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1203,
+      "start_token": 407902,
+      "depth": 0.8145,
+      "sha256": "1d7701057893e80b5743ced1a34377545139455b71fab1b40b09c2fda05ddf38"
+    },
+    {
+      "order": 440,
+      "name": "support-tickets-batch-0431.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1290,
+      "start_token": 409105,
+      "depth": 0.8169,
+      "sha256": "936b9b6369ba14c2027b41e8ebc92e6fc673e6945c34be51a1d38f30c0cb5bd2"
+    },
+    {
+      "order": 441,
+      "name": "status-fleet-electrification-study-0432.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1204,
+      "start_token": 410395,
+      "depth": 0.8195,
+      "sha256": "691ad08beb23190c03501a93af1cad5a357c7abc097410e1607f59619a382bc8"
+    },
+    {
+      "order": 442,
+      "name": "runbook-larkspur-0433.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 424,
+      "start_token": 411599,
+      "depth": 0.8219,
+      "sha256": "76e9f5b9427c26cd5171ae81949a548094b6330c413e7e33cd41bdb79a25b847"
+    },
+    {
+      "order": 443,
+      "name": "status-driver-app-redesign-0434.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1574,
+      "start_token": 412023,
+      "depth": 0.8227,
+      "sha256": "f864b282bff93fb03961144616f4cfd55b1fd2641bf7117cdb21f95f2b7f2d26"
+    },
+    {
+      "order": 444,
+      "name": "status-shipment-tracking-search-0435.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1214,
+      "start_token": 413597,
+      "depth": 0.8258,
+      "sha256": "2a87093fe1e09c1bd603efa8a209435de4bf64ef517440b66de24af56ac7aa18"
+    },
+    {
+      "order": 445,
+      "name": "minutes-release-readiness-0436.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1049,
+      "start_token": 414811,
+      "depth": 0.8283,
+      "sha256": "db216fccd2d5b8f0bdc5e7e56bbf7b003f8d74bceff865d7298b622316b8630d"
+    },
+    {
+      "order": 446,
+      "name": "training-records-antwerp-0437.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 847,
+      "start_token": 415860,
+      "depth": 0.8304,
+      "sha256": "563c12a6493c0161cdd77b5087a897367fb3468226655cc2b16eaed23511aed5"
+    },
+    {
+      "order": 447,
+      "name": "incident-reviews-october-2025-0438.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1528,
+      "start_token": 416707,
+      "depth": 0.8321,
+      "sha256": "d0f29235b01e16073de8626b0b456af3fa0ca9a247f30343de4b4cae556c3b7c"
+    },
+    {
+      "order": 448,
+      "name": "vendor-reviews-ostwind-fuel-cards-0439.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1533,
+      "start_token": 418235,
+      "depth": 0.8351,
+      "sha256": "710c930ae9d4c299cb502bdd26b0e860b031773bbc3d4cb5c215ac5846ac73ca"
+    },
+    {
+      "order": 449,
+      "name": "vendor-reviews-brightwater-telematics-0440.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1459,
+      "start_token": 419768,
+      "depth": 0.8382,
+      "sha256": "856ad18298be946ff9c48bc01cf6c4c76867a0ce160bbd6fb223e8391cd50d0f"
+    },
+    {
+      "order": 450,
+      "name": "status-driver-app-redesign-0441.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1217,
+      "start_token": 421227,
+      "depth": 0.8411,
+      "sha256": "c0279c89ae63396ca3f395cc53979f47a369fe1247cd6aa49d73c92737482441"
+    },
+    {
+      "order": 451,
+      "name": "support-tickets-batch-0442.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1209,
+      "start_token": 422444,
+      "depth": 0.8435,
+      "sha256": "5f575fd49f002dc750271db338921130b38b168fea2bba74d1a35064e894f656"
+    },
+    {
+      "order": 452,
+      "name": "runbook-marlin-0443.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 402,
+      "start_token": 423653,
+      "depth": 0.8459,
+      "sha256": "cf89930eba76b16912ec34566fa74cc9d25bacf4e14417c84176ba9f4a9558d8"
+    },
+    {
+      "order": 453,
+      "name": "support-tickets-batch-0444.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1197,
+      "start_token": 424055,
+      "depth": 0.8467,
+      "sha256": "bca85e98d5f0e2557292ed7410ba00e419b9306f38f9d331d50c15e6da3ac259"
+    },
+    {
+      "order": 454,
+      "name": "incident-reviews-may-2025-0445.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 774,
+      "start_token": 425252,
+      "depth": 0.8491,
+      "sha256": "e85be10b9afe3d0fbe878a1ff6ba210e0dfd36c402d8ffa61f064f8446aa7056"
+    },
+    {
+      "order": 455,
+      "name": "vendor-reviews-coldharbour-packaging-0446.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1538,
+      "start_token": 426026,
+      "depth": 0.8507,
+      "sha256": "7ce4050ec1d2f974076b8a2599339fc9c2383e73bb1dabbad376f6e12cedf6e2"
+    },
+    {
+      "order": 456,
+      "name": "runbook-lodestar-0447.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 399,
+      "start_token": 427564,
+      "depth": 0.8537,
+      "sha256": "789bedbd7839963449f8f0504c142d6e0a2f54af171b1721dd5514ec95ff773f"
+    },
+    {
+      "order": 457,
+      "name": "minutes-vendor-performance-review-0448.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1316,
+      "start_token": 427963,
+      "depth": 0.8545,
+      "sha256": "3e1f885ffe98ba318aac7ea133dee9c2177f7d59d4b6c875879d249c5ea7ecde"
+    },
+    {
+      "order": 458,
+      "name": "vendor-reviews-coldharbour-packaging-0449.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1430,
+      "start_token": 429279,
+      "depth": 0.8572,
+      "sha256": "93148b2199101c949469fa63f8a9c55017bfb97cbaa0066d0b66e90b59cfe520"
+    },
+    {
+      "order": 459,
+      "name": "minutes-safety-committee-0450.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1004,
+      "start_token": 430709,
+      "depth": 0.86,
+      "sha256": "aecbf3a8284f74e340bf2799e72b96ebb10dbdef5dddf91a927aaa6a37eaa0a6"
+    },
+    {
+      "order": 460,
+      "name": "runbook-sextant-0451.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 440,
+      "start_token": 431713,
+      "depth": 0.862,
+      "sha256": "ef77a6740c20ebe68cbc73c17defc48b283684991b1c1dc1d12d6755c0105785"
+    },
+    {
+      "order": 461,
+      "name": "status-warehouse-scanner-replacement-0452.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1877,
+      "start_token": 432153,
+      "depth": 0.8629,
+      "sha256": "c106151ef32a8c79779f6a55feb93fb6559a415efc96e2b704970c66a2724cf5"
+    },
+    {
+      "order": 462,
+      "name": "vendor-northmark-contract.md",
+      "role": "core",
+      "tokens": 720,
+      "start_token": 434030,
+      "depth": 0.8666,
+      "sha256": "3b626593f154ed79346bd8d3a20fd95eda4d34c35a377d433da553876650a446"
+    },
+    {
+      "order": 463,
+      "name": "training-records-brno-0453.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1015,
+      "start_token": 434750,
+      "depth": 0.8681,
+      "sha256": "9e4af6ab9a69f25997f975ed61d296a378013cbb1e748cc4c35cd20bf4db1376"
+    },
+    {
+      "order": 464,
+      "name": "incident-reviews-november-2025-0454.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1164,
+      "start_token": 435765,
+      "depth": 0.8701,
+      "sha256": "25cc277acd9561fe0ab55925c2d4899c84f623e3a09d2712e19ad0e53796ce33"
+    },
+    {
+      "order": 465,
+      "name": "site-news-antwerp-2025-10-0455.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 214,
+      "start_token": 436929,
+      "depth": 0.8724,
+      "sha256": "99508f6e9c13974b98118797ba861547aa19b108941996546e56c6fb72384526"
+    },
+    {
+      "order": 466,
+      "name": "runbook-granary-0456.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 373,
+      "start_token": 437143,
+      "depth": 0.8729,
+      "sha256": "3fcca60a9154a1e1fc4ee48de47492951035e214519e47410f2037911a72b61a"
+    },
+    {
+      "order": 467,
+      "name": "site-news-linz-2026-07-0457.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 241,
+      "start_token": 437516,
+      "depth": 0.8736,
+      "sha256": "23a7955b724bd293b2e559f30b4ebe4bedb62118a1d87a4e18702ef59ae9c692"
+    },
+    {
+      "order": 468,
+      "name": "support-tickets-batch-0458.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 913,
+      "start_token": 437757,
+      "depth": 0.8741,
+      "sha256": "a0f0477065d1dc9afb659f4ea903b2b197248389ef8468d3b677394a9c891754"
+    },
+    {
+      "order": 469,
+      "name": "sprint-reports-warehouse-software-0459.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 855,
+      "start_token": 438670,
+      "depth": 0.8759,
+      "sha256": "48ea9b8441698490aea9d1c62f6374a589cc06c51758a66679708bf02d7c2535"
+    },
+    {
+      "order": 470,
+      "name": "training-records-wroc-aw-0460.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 923,
+      "start_token": 439525,
+      "depth": 0.8776,
+      "sha256": "2ee90c693bf1bf495eb34c59881912bb0db2bec25cca95ad367b12538dd9812e"
+    },
+    {
+      "order": 471,
+      "name": "dn-0461-carrier-rate-imports.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 398,
+      "start_token": 440448,
+      "depth": 0.8795,
+      "sha256": "4100811fed970aa0c5bce78ae8a88eac630adb88e6efa19524dd21a64586552f"
+    },
+    {
+      "order": 472,
+      "name": "runbook-lodestar-0462.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 437,
+      "start_token": 440846,
+      "depth": 0.8803,
+      "sha256": "82c1e276afedfc2adc7dd8f70a0c939187b8d6c5c1b85f23d001e0c7e35ddee4"
+    },
+    {
+      "order": 473,
+      "name": "dn-0463-label-printer-fallback.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 398,
+      "start_token": 441283,
+      "depth": 0.8811,
+      "sha256": "4ffd85370459b749f4d7eb8acc0aa25eecb3d8a23c39a0e576a409c20840a3f6"
+    },
+    {
+      "order": 474,
+      "name": "support-tickets-batch-0464.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1692,
+      "start_token": 441681,
+      "depth": 0.8819,
+      "sha256": "feed2c4e124d3854cd0e44c8371f27ddd8136b0310b92e83fd0d8755abd696d7"
+    },
+    {
+      "order": 475,
+      "name": "minutes-vendor-performance-review-0465.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1329,
+      "start_token": 443373,
+      "depth": 0.8853,
+      "sha256": "a563b350ab04b5288e5c06a656ffc441456e9cf81658e663225d8dbf42e24ba9"
+    },
+    {
+      "order": 476,
+      "name": "vendor-reviews-brightwater-telematics-0466.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1402,
+      "start_token": 444702,
+      "depth": 0.888,
+      "sha256": "848a29716fd6501e5b0829ba0200a7e5ef4109d21cd18754ee2fb0ec212aef94"
+    },
+    {
+      "order": 477,
+      "name": "vendor-reviews-quayside-staffing-0467.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1550,
+      "start_token": 446104,
+      "depth": 0.8908,
+      "sha256": "7b2b0905a5b267828b3aac53b8654f62230e264e0b91138c1ebe00659fe802fc"
+    },
+    {
+      "order": 478,
+      "name": "minutes-site-throughput-review-0468.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 972,
+      "start_token": 447654,
+      "depth": 0.8939,
+      "sha256": "71ae24ff50ea7d68a1b3011f8079f91e3821e51943ed1d5bb7379ccbf6b96cec"
+    },
+    {
+      "order": 479,
+      "name": "minutes-architecture-guild-0469.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 843,
+      "start_token": 448626,
+      "depth": 0.8958,
+      "sha256": "9d7f6af3dd3abd46bd3002031c016c8806536cb19236a68db2879e605e089c95"
+    },
+    {
+      "order": 480,
+      "name": "sprint-reports-network-operations-0470.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1378,
+      "start_token": 449469,
+      "depth": 0.8975,
+      "sha256": "00f9643e06a702c8cb491943ceb0f55ebb28adce2d1b7b16930f5abf52e006c4"
+    },
+    {
+      "order": 481,
+      "name": "vendor-reviews-brightwater-telematics-0471.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1017,
+      "start_token": 450847,
+      "depth": 0.9002,
+      "sha256": "4ade8ab3875fbc59c4017c688c3f18945d7685aacf8fd24f2fe0a8ef9cc2b16c"
+    },
+    {
+      "order": 482,
+      "name": "incident-reviews-may-2025-0472.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1149,
+      "start_token": 451864,
+      "depth": 0.9023,
+      "sha256": "125422fe3ab016f8f6c13925b9ffda20c0b6335719b3fdededcef7c3af81be6e"
+    },
+    {
+      "order": 483,
+      "name": "incident-reviews-april-2025-0473.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1164,
+      "start_token": 453013,
+      "depth": 0.9046,
+      "sha256": "406ca4a601fad1f24793a25d3c0c14a55edcbbada99e3822b99ef154f8a81c37"
+    },
+    {
+      "order": 484,
+      "name": "vendor-reviews-ferrous-rail-partners-0474.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 992,
+      "start_token": 454177,
+      "depth": 0.9069,
+      "sha256": "a518206cad279ac0cc26fb1d596240369026520c3d365860cf42bae76088b37e"
+    },
+    {
+      "order": 485,
+      "name": "status-shipment-tracking-search-0475.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1877,
+      "start_token": 455169,
+      "depth": 0.9089,
+      "sha256": "69e70cef7760f34d0065a3362dff21378846adbf9c2e331ca020f52b2c35dd63"
+    },
+    {
+      "order": 486,
+      "name": "sprint-reports-shipper-tools-0476.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1223,
+      "start_token": 457046,
+      "depth": 0.9126,
+      "sha256": "d813385be235a676ebaf72b3a7270d170c099eed958092d37425c38fee70023e"
+    },
+    {
+      "order": 487,
+      "name": "site-news-graz-2025-08-0477.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 266,
+      "start_token": 458269,
+      "depth": 0.915,
+      "sha256": "dbd40a80e7fdc0e69dac54ebe24981d90b58da41b6185a405ef9571beea76494"
+    },
+    {
+      "order": 488,
+      "name": "incident-reviews-august-2026-0478.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 950,
+      "start_token": 458535,
+      "depth": 0.9156,
+      "sha256": "8df6537eaf949dbb337614470934d7613d4b2706e0738f06c79fd6326520e6b6"
+    },
+    {
+      "order": 489,
+      "name": "support-tickets-batch-0479.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 984,
+      "start_token": 459485,
+      "depth": 0.9175,
+      "sha256": "00eac7a039b41daae05cd26ed11e5990f4a600f33db3704002030e7b3d9fe1b6"
+    },
+    {
+      "order": 490,
+      "name": "vendor-reviews-coldharbour-packaging-0480.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1530,
+      "start_token": 460469,
+      "depth": 0.9194,
+      "sha256": "7ff4a0477d84df32c0dd58351e8891ef0658d32a251f28a154a702c76addccfe"
+    },
+    {
+      "order": 491,
+      "name": "site-news-lyon-2025-06-0481.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 306,
+      "start_token": 461999,
+      "depth": 0.9225,
+      "sha256": "f0f2f23999e4e7eb0cae6e743f5980050578bbde1a92d510bfd90fc0a44190c6"
+    },
+    {
+      "order": 492,
+      "name": "minutes-release-readiness-0482.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 1405,
+      "start_token": 462305,
+      "depth": 0.9231,
+      "sha256": "ef9e645512fe110dcdc12b3132bb4f54b20cdd5fe6e14990f6390d9948ec5f88"
+    },
+    {
+      "order": 493,
+      "name": "support-tickets-batch-0483.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1082,
+      "start_token": 463710,
+      "depth": 0.9259,
+      "sha256": "cddebe911435198b7e92d3a054c66a9f33f256f491a15e92333640de005c3350"
+    },
+    {
+      "order": 494,
+      "name": "incident-reviews-december-2025-0484.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 968,
+      "start_token": 464792,
+      "depth": 0.9281,
+      "sha256": "c239fcee967ff9d0669542a2c3987681cb2a4215f3314791e92477f78c44a421"
+    },
+    {
+      "order": 495,
+      "name": "dn-0485-shipment-search.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 402,
+      "start_token": 465760,
+      "depth": 0.93,
+      "sha256": "fc45d9ad7b50c7487e4bfbc1ce59b7e08407d56b9fae1154922c4337b2f5f1d8"
+    },
+    {
+      "order": 496,
+      "name": "runbook-sextant-0486.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 399,
+      "start_token": 466162,
+      "depth": 0.9308,
+      "sha256": "77b9a5dcc926156eb333edda7b3b2251a8698fb879eeb8e4a7710d20dfb7be65"
+    },
+    {
+      "order": 497,
+      "name": "training-records-bologna-0487.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1005,
+      "start_token": 466561,
+      "depth": 0.9316,
+      "sha256": "8ab62d5f38f6cb36d8d48bd0fb97fda0d3fc703ffb9c5c9cd0f87371496dc7a1"
+    },
+    {
+      "order": 498,
+      "name": "support-tickets-batch-0488.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1384,
+      "start_token": 467566,
+      "depth": 0.9336,
+      "sha256": "894262120a948d5201a8ab718ea5198b88a9ecd889ae120316e8c7ae1c0f981a"
+    },
+    {
+      "order": 499,
+      "name": "sprint-reports-mobile-apps-0489.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 976,
+      "start_token": 468950,
+      "depth": 0.9364,
+      "sha256": "7403ac638f354172d5438afd6f0b788fcc4e89c60daf43d7f98b45195808889c"
+    },
+    {
+      "order": 500,
+      "name": "training-records-leipzig-0490.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1391,
+      "start_token": 469926,
+      "depth": 0.9383,
+      "sha256": "34b3f740732de34aaf0c5b4ef3cf3352a6e513d715c8c7d40ad43c6350d41717"
+    },
+    {
+      "order": 501,
+      "name": "training-records-brno-0491.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1469,
+      "start_token": 471317,
+      "depth": 0.9411,
+      "sha256": "e03d14af5c04d06a887bc1797ee096bdfe5f0e53a4bc1dcf1092edbc054b7da1"
+    },
+    {
+      "order": 502,
+      "name": "incident-reviews-june-2026-0492.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 955,
+      "start_token": 472786,
+      "depth": 0.944,
+      "sha256": "54ef7aa9177b5586f987adc6996b6acff4b1ac4a4aaa1bd51d9802296de71776"
+    },
+    {
+      "order": 503,
+      "name": "vendor-reviews-redfern-pallet-co-0493.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 937,
+      "start_token": 473741,
+      "depth": 0.9459,
+      "sha256": "5a0f2045c5ccea18e18aadc539716a4201f79fc9cf86cd15b27090bf36faae3d"
+    },
+    {
+      "order": 504,
+      "name": "status-returns-hub-consolidation-0494.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1881,
+      "start_token": 474678,
+      "depth": 0.9478,
+      "sha256": "7d754de3db9e89b9c610b31925f70d275351ece42972bbcfc5a4f8f1a8395f5f"
+    },
+    {
+      "order": 505,
+      "name": "status-customs-pre-clearance-0495.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1711,
+      "start_token": 476559,
+      "depth": 0.9516,
+      "sha256": "2dfbd7f4718130eedc452bec94a0a184d769d51bae755ccce852f85a6cbdc2b0"
+    },
+    {
+      "order": 506,
+      "name": "kestrel-maintenance.md",
+      "role": "core",
+      "tokens": 937,
+      "start_token": 478270,
+      "depth": 0.955,
+      "sha256": "47a8be9e0628c34756ea410a8d0a696a1c4d07c9f6ff74f7732f1612c553e645"
+    },
+    {
+      "order": 507,
+      "name": "training-records-graz-0496.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1304,
+      "start_token": 479207,
+      "depth": 0.9569,
+      "sha256": "c7f6df550b518c5033872edc0b1a93921c777c2fd395d6fdc8c4189e8ea637f9"
+    },
+    {
+      "order": 508,
+      "name": "site-news-brno-2025-02-0497.md",
+      "role": "filler",
+      "kind": "site-newsletter",
+      "tokens": 221,
+      "start_token": 480511,
+      "depth": 0.9595,
+      "sha256": "f82f2f5150ad6132114e549583ed022ef9e374e1541b2a9f32a0bc9abf649f81"
+    },
+    {
+      "order": 509,
+      "name": "training-records-brno-0498.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1270,
+      "start_token": 480732,
+      "depth": 0.9599,
+      "sha256": "0ae225ca976b4425bca1e04c0d26bcb74ee25a44385c36ad8536de50999b0ce4"
+    },
+    {
+      "order": 510,
+      "name": "vendor-reviews-sundial-insurance-brokers-0499.md",
+      "role": "filler",
+      "kind": "vendor-reviews",
+      "tokens": 1458,
+      "start_token": 482002,
+      "depth": 0.9624,
+      "sha256": "1346fa2bf8fed4969dc284909069a8dd5f85f20b16cab52a8a10407407b1ab5b"
+    },
+    {
+      "order": 511,
+      "name": "dn-0500-label-printer-fallback.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 404,
+      "start_token": 483460,
+      "depth": 0.9653,
+      "sha256": "df7026a9ce3eeac155de232e69bd10eebad1e722e7f381e9821dc3e380486500"
+    },
+    {
+      "order": 512,
+      "name": "status-driver-app-redesign-0501.md",
+      "role": "filler",
+      "kind": "project-status",
+      "tokens": 1713,
+      "start_token": 483864,
+      "depth": 0.9662,
+      "sha256": "f69e4dd4b275ea3a1b0bbf5b23f5ad76e8bd601c16ed6c452162c20d678d5ae5"
+    },
+    {
+      "order": 513,
+      "name": "training-records-linz-0502.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1297,
+      "start_token": 485577,
+      "depth": 0.9696,
+      "sha256": "305a05c0085bd14153a024e34e478120dba0d8fc5c549134eee84505cf33283f"
+    },
+    {
+      "order": 514,
+      "name": "sprint-reports-partner-integrations-0503.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1047,
+      "start_token": 486874,
+      "depth": 0.9722,
+      "sha256": "26fd2025d7e8f5385b646dfbec8e04b8ff65aee2b0e40e78bfaef9fe55f4db4e"
+    },
+    {
+      "order": 515,
+      "name": "dn-0504-address-cache-eviction.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 403,
+      "start_token": 487921,
+      "depth": 0.9743,
+      "sha256": "bd5ce20ee8b4bf4a46e7ece2fee5fc8a49685626a99f85042db61b9c6847ebe9"
+    },
+    {
+      "order": 516,
+      "name": "runbook-halyard-0505.md",
+      "role": "filler",
+      "kind": "service-runbook",
+      "tokens": 440,
+      "start_token": 488324,
+      "depth": 0.9751,
+      "sha256": "1c3142a3f4b6230bd9d4d4c9996ad0211a31a4af51b353cc25ca6ab64c42292e"
+    },
+    {
+      "order": 517,
+      "name": "minutes-safety-committee-0506.md",
+      "role": "filler",
+      "kind": "meeting-minutes",
+      "tokens": 997,
+      "start_token": 488764,
+      "depth": 0.9759,
+      "sha256": "059375393120028c32c5fa63a36de80b0331d7ca9f12ec76284320a18526e0a0"
+    },
+    {
+      "order": 518,
+      "name": "training-records-leipzig-0507.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1483,
+      "start_token": 489761,
+      "depth": 0.9779,
+      "sha256": "8c30623f13e47f9080d6acd4a13dade5603eb966c45cf112e138b6d6edcac43d"
+    },
+    {
+      "order": 519,
+      "name": "incident-reviews-february-2026-0508.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1356,
+      "start_token": 491244,
+      "depth": 0.9809,
+      "sha256": "53e648c8ef06c498fa71ae68808d852fe41ca405c6dc25ea4c756df1ab7a640e"
+    },
+    {
+      "order": 520,
+      "name": "training-records-wroc-aw-0509.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1291,
+      "start_token": 492600,
+      "depth": 0.9836,
+      "sha256": "cf139065e07b0e1616377dee53cccc2004939415d7d168c9d09761d645982513"
+    },
+    {
+      "order": 521,
+      "name": "incident-reviews-april-2026-0510.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 1134,
+      "start_token": 493891,
+      "depth": 0.9862,
+      "sha256": "f058e403d6864884c9d58bc54ea2cd0be5c19ba001dc79681666fb3e9a49da55"
+    },
+    {
+      "order": 522,
+      "name": "sprint-reports-fleet-systems-0511.md",
+      "role": "filler",
+      "kind": "sprint-reports",
+      "tokens": 1130,
+      "start_token": 495025,
+      "depth": 0.9884,
+      "sha256": "edd4049a1bace2cb7296af1e627ea17c52af272d1b0cc6eaeb8accff3c86a1ae"
+    },
+    {
+      "order": 523,
+      "name": "dn-0512-shipment-search.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 395,
+      "start_token": 496155,
+      "depth": 0.9907,
+      "sha256": "76b3850fcda1032429d12c8520276ef151e856936141f7531eca0338021707bc"
+    },
+    {
+      "order": 524,
+      "name": "dn-0513-dock-scheduling-conflicts.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 393,
+      "start_token": 496550,
+      "depth": 0.9915,
+      "sha256": "56e6ccf2769d08fbe6ced3021ee05e10d131f09a36c160c3da089f9b835de13a"
+    },
+    {
+      "order": 525,
+      "name": "support-tickets-batch-0514.md",
+      "role": "filler",
+      "kind": "ticket-export",
+      "tokens": 1085,
+      "start_token": 496943,
+      "depth": 0.9923,
+      "sha256": "809d9332dea8880c230d37788fec6f40453e40f0fa83fc9f2fab7748778da3b7"
+    },
+    {
+      "order": 526,
+      "name": "dn-0515-carrier-rate-imports.md",
+      "role": "filler",
+      "kind": "design-note",
+      "tokens": 399,
+      "start_token": 498028,
+      "depth": 0.9944,
+      "sha256": "6a5f6339abd281462a7cb4f9fa482f83e08b3ccf27ab397d69466c18a2c12dbe"
+    },
+    {
+      "order": 527,
+      "name": "training-records-bologna-0516.md",
+      "role": "filler",
+      "kind": "training-records",
+      "tokens": 1427,
+      "start_token": 498427,
+      "depth": 0.9952,
+      "sha256": "94536708b9cda10c131264b1a1cad12f9eac6f7bcf4084172266d6e4c8023340"
+    },
+    {
+      "order": 528,
+      "name": "incident-reviews-february-2025-0517.md",
+      "role": "filler",
+      "kind": "incident-reviews",
+      "tokens": 961,
+      "start_token": 499854,
+      "depth": 0.9981,
+      "sha256": "0ba7a089bdb5fc27aee243887c1f79a04febc60c5ad117b3c55bbd0292f9129a"
+    }
+  ]
+}
