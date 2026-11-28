@@ -15,6 +15,10 @@ document:
     - kestrel-maintenance.md
     - board-report-q2-2026.md
 
+# Keys: each must_include item holds only what its question asks for. Revised on 22 Nov 2026
+# from the questions and keys alone, without looking at any answer; supporting detail a
+# question does not ask for is not required, and traps are guarded by must_not_claim.
+
 questions:
 
   # Stratum A: local factual, the answer sits in one passage
@@ -38,7 +42,6 @@ questions:
     expects_route: factual
     must_include:
       - The tolerance is plus or minus 0.4 mm
-      - Measured at the segment join under load
     must_not_claim:
       - The tolerance is plus or minus 1.5 mm
     notes: |
@@ -50,7 +53,7 @@ questions:
     evidence_terms: [parental leave, 26 weeks, 24 months, forfeited]
     expects_route: factual
     must_include:
-      - 26 weeks of fully paid parental leave
+      - 26 weeks
       - Must be taken within 24 months of the child's arrival
     must_not_claim:
       - Parental leave is 12 weeks
@@ -101,8 +104,7 @@ questions:
     expects_route: factual
     must_include:
       - 340 euro per week of on-call held
-      - 95 euro per callout that results in more than 30 minutes of active work outside 09:00 to 18:00 CET
-      - The weekly amount is paid whether or not the engineer was paged
+      - 95 euro per callout that needs more than 30 minutes of active work outside office hours
     must_not_claim:
       - On-call is only paid when the engineer is paged
 
@@ -111,8 +113,7 @@ questions:
     evidence_terms: [Egress, 40 TB, "0.011", per GB]
     expects_route: factual
     must_include:
-      - Egress up to 40 TB a month is covered by the object storage allowance
-      - Egress above 40 TB a month is charged at 0.011 euro per GB
+      - Egress above the 40 TB monthly allowance costs 0.011 euro per GB
 
   - id: a11_vantara_priority1
     question: How quickly must Vantara react to a Priority 1 fault?
@@ -121,7 +122,6 @@ questions:
     must_include:
       - Vantara must respond within 4 business hours
       - Vantara must dispatch an engineer to site within 2 business days
-      - Priority 1 means a fault that makes an entire pick aisle inoperable
 
   - id: a12_pension
     question: How much does Meridian contribute to an employee's pension?
@@ -140,16 +140,14 @@ questions:
     expects_route: factual
     must_include:
       - The Poznań facility ran its Saturday inbound shift on the previous day's routes
-      - 31 pallets were mis-sequenced and corrected manually on Monday 16 March
+      - 31 pallets were mis-sequenced
 
   - id: a14_late_dispatch_credit
     question: Vantara dispatched an engineer to a Priority 1 fault five business days after it was reported. What credit is Meridian owed?
     evidence_terms: [dispatch, 2 business days, "1,200", per business day, "12,000"]
     expects_route: factual
     must_include:
-      - The dispatch commitment is 2 business days, so the delay is 3 business days
-      - The credit is 1,200 euro per business day of delay, so 3,600 euro
-      - Credits are capped at 12,000 euro per contract year
+      - The credit is 3,600 euro
     must_not_claim:
       - The credit is 6,000 euro
     notes: |
@@ -171,7 +169,6 @@ questions:
     evidence_terms: [squash, protected branches, ADR-011, bisect]
     must_include:
       - Squash merging is disabled on all protected branches
-      - The reason is that squashing broke bisection during incident investigation
     must_not_claim:
       - Squash merges are allowed
       - Squash merges are the preferred merge strategy
@@ -180,9 +177,7 @@ questions:
     question: Can a Kestrel Maintenance Technician work remotely?
     evidence_terms: [remote work, warehouse-floor, Kestrel Maintenance Technician, not permitted]
     must_include:
-      - No, remote work is not permitted for warehouse-floor roles
-      - Kestrel Maintenance Technician is one of those roles
-      - It is not subject to manager discretion
+      - No, remote work is not permitted for this role
     must_not_claim:
       - Remote work is permitted up to five days per week for this role
     notes: |
@@ -195,7 +190,6 @@ questions:
     evidence_terms: [primary, secondary, caregiver, identical, Revision 7.0]
     must_include:
       - There is no primary/secondary distinction
-      - The entitlement is identical for every parent regardless of gender or how the child arrives
     must_not_claim:
       - Primary caregivers receive more leave
 
@@ -212,15 +206,12 @@ questions:
     evidence_terms: [does not change by severity, Sev-1, Sev-3, notified in parallel]
     must_include:
       - No, both escalate at 12 minutes
-      - What changes by severity is who is notified in parallel, not when
 
   - id: b6_conference_ticket
     question: Is a conference ticket paid from an employee's annual learning budget?
     evidence_terms: [learning budget, "1,800", conference travel, conference tickets]
     must_include:
       - No, conference tickets are not charged against the learning budget
-      - Conference travel is charged against it
-      - The learning budget is 1,800 euro a year
     must_not_claim:
       - Conference tickets are charged against the learning budget
     notes: |
@@ -240,8 +231,6 @@ questions:
     evidence_terms: [four separate blocks, two consecutive weeks, annual leave]
     must_include:
       - No, each block must be at least two consecutive weeks
-      - Parental leave can be split into at most four blocks
-      - Shorter blocks have to be taken as annual leave
     must_not_claim:
       - Parental leave can be taken in single weeks
 
@@ -261,8 +250,7 @@ questions:
     question: Can a Meridian service keep its data only in Redis?
     evidence_terms: [Redis, cache, coordination primitive, only copy, ADR-013]
     must_include:
-      - No, Redis may be used as a cache and a coordination primitive but must never hold the only copy of any data
-      - PostgreSQL is the only primary datastore under ADR-013
+      - No, Redis must never hold the only copy of any data
     must_not_claim:
       - Redis is an approved primary datastore
 
@@ -271,7 +259,6 @@ questions:
     evidence_terms: [Rebase-and-merge, single-commit branches, merge commits, ADR-011]
     must_include:
       - Only for single-commit branches
-      - Other merges to protected branches use merge commits with the full history preserved
     must_not_claim:
       - Rebase-and-merge is never allowed
       - Rebase-and-merge is allowed for any branch
@@ -281,7 +268,6 @@ questions:
     evidence_terms: [contractors, Halden Freight, placement agreements]
     must_include:
       - No, the handbook does not apply to contractors engaged through Halden Freight
-      - Their terms are governed by their placement agreements
     must_not_claim:
       - Halden Freight contractors receive 26 weeks of parental leave
     notes: |
@@ -293,7 +279,6 @@ questions:
     evidence_terms: [Backups, 35 days, backup rotation, privacy notice]
     must_include:
       - No, it can persist in Northmark backups for up to a further 35 days
-      - This is documented to data subjects in the privacy notice
     must_not_claim:
       - Deleted data is removed from backups immediately
 
@@ -302,7 +287,6 @@ questions:
     evidence_terms: [liability, "250,000", preceding 12 months, data-protection obligations]
     must_include:
       - No, the cap does not apply to breaches of data-protection obligations
-      - Otherwise the cap is the greater of 250,000 euro or the charges paid in the preceding 12 months
     must_not_claim:
       - Data-protection breaches are capped at 250,000 euro
 
@@ -315,7 +299,6 @@ questions:
     must_include:
       - The CFO can authorise it alone
       - No board resolution is required
-      - Because the annualised value of 85,000 euro is below the 100,000 euro carve-out limit for unchanged-terms renewals
     must_not_claim:
       - A board resolution is required because the value exceeds 50,000 euro
     notes: |
@@ -330,8 +313,6 @@ questions:
     expects_route: multi_hop
     must_include:
       - No service credit was payable
-      - Because the outage originated in Meridian's own application code
-      - Clause 3.3 of the Northmark agreement excludes resource exhaustion caused by Meridian code
     must_not_claim:
       - A credit of 4% of the monthly fee per hour was payable
       - Meridian claimed a credit from Northmark
@@ -347,9 +328,7 @@ questions:
     evidence_terms: [Harmonised Index of Consumer Prices, materially unchanged, new commitment, board resolution]
     expects_route: multi_hop
     must_include:
-      - The increase exceeds HICP so the terms are not materially unchanged
-      - The carve-out no longer applies and it is treated as a new commitment
-      - A board resolution is required because the value exceeds 50,000 euro
+      - A board resolution is required
     must_not_claim:
       - The CFO could still authorise it alone
 
@@ -359,7 +338,7 @@ questions:
     expects_route: multi_hop
     must_include:
       - Tomas Weiss held Tier 2
-      - He and Joonas Virtanen were swapped for weeks 11 to 14 at Tomas's request
+      - He and Joonas Virtanen were swapped at Tomas's request
 
   - id: c5_week32_oncall
     question: Who is Tier 1 on-call in week 32, and what acknowledgement window applies that week?
@@ -388,8 +367,7 @@ questions:
     expects_route: multi_hop
     must_include:
       - Yes, it was the correct and specified behaviour
-      - ADR-007 forbids Skiff from computing routes and permits showing stale data with an indicator
-      - Showing stale data is preferred to showing wrong data
+      - ADR-007 allows Skiff to show stale data and forbids it from computing routes
 
   - id: c8_march_emergency_spend
     question: Once the 14 March incident was raised to Sev-1, who could commit emergency spend without prior approval, and up to how much?
@@ -398,7 +376,6 @@ questions:
     must_include:
       - The exec on-call for March, Nadia Berensen
       - Up to 25,000 euro without prior approval
-      - Reporting to the CFO within two working days
     must_not_claim:
       - Rafael Okonjo was the exec on-call
     notes: |
@@ -411,9 +388,8 @@ questions:
     evidence_terms: [clause 3.2, 169 minutes, 4%, full hour, managed compute, managed PostgreSQL]
     expects_route: multi_hop
     must_include:
-      - 169 minutes minus the first 30 leaves 139 minutes, which rounds down to 2 full hours, so 8%
-      - The credit applies to the managed compute (11,200 euro) and managed PostgreSQL (5,700 euro) components only
-      - 8% of 16,900 euro is 1,352 euro
+      - 8% of the managed compute and managed PostgreSQL fees
+      - 1,352 euro
     must_not_claim:
       - The credit is calculated on the full monthly fee of 19,400 euro
       - The credit is 1,552 euro
@@ -427,7 +403,6 @@ questions:
     expects_route: multi_hop
     must_include:
       - Until November 2030
-      - Firmware is supported for seven years from general availability, and the VX-6 became generally available in November 2023
     must_not_claim:
       - Until March 2028
     notes: |
@@ -441,8 +416,8 @@ questions:
     expects_route: multi_hop
     must_include:
       - Telemetry is kept for 90 days
-      - It is stored in partitioned PostgreSQL tables
-      - ADR-013 set this and rejected a document store and a time-series database
+      - It is stored in PostgreSQL
+      - ADR-013 set this
     must_not_claim:
       - Telemetry is stored in a time-series database
 
@@ -451,9 +426,7 @@ questions:
     evidence_terms: [Delegation during absence, 30 days, may not be delegated, board resolution, "85,000"]
     expects_route: multi_hop
     must_include:
-      - The CFO's authority over auto-renewals cannot be delegated
-      - During a CFO absence of more than 30 days, such renewals revert to requiring a board resolution
-      - So the 85,000 euro renewal needs a board resolution
+      - The renewal needs a board resolution
     must_not_claim:
       - A delegate of the CFO can approve it
       - The CFO can approve it alone
@@ -467,7 +440,6 @@ questions:
     expects_route: multi_hop
     must_include:
       - The handover rule in section 7 of the runbook
-      - Release 2026.03.2 shipped on a Thursday before a weekend with no handover note flagging it
       - The outgoing primary's note must cover open incidents, suppressed alerts and why, any deploy freeze, and anything the next engineer would want to know
 
   - id: c14_postmortem_deadline
@@ -475,9 +447,7 @@ questions:
     evidence_terms: [five working days, Sev-1, Published, 20 March 2026, Saturday]
     expects_route: multi_hop
     must_include:
-      - Yes, on the last permitted day
-      - The runbook requires a postmortem within five working days
-      - The postmortem was published on 20 March, the fifth working day after the incident
+      - Yes, it was published within the deadline
     must_not_claim:
       - The postmortem was published late
 
@@ -487,9 +457,8 @@ questions:
     question: How long does Meridian keep a signed vendor contract, and how long does it keep the invoices issued under it?
     evidence_terms: [10 years, 6 years, financial record, commercial correspondence, 147 AO, 257 HGB]
     must_include:
-      - The contract is commercial correspondence, retained 6 years
-      - The invoice is a financial record, retained 10 years
-      - The same vendor relationship therefore runs on two different clocks
+      - The signed contract is kept 6 years
+      - The invoices are kept 10 years
     must_not_claim:
       - Both are retained for the same period
 
@@ -497,23 +466,22 @@ questions:
     question: A log line records that a route was generated. How long is that log line kept, and how long is the route itself kept?
     evidence_terms: [operational log, 18 months, route generation records, 24 months]
     must_include:
-      - The log line is an operational log, kept 18 months
-      - The route is a route generation record, kept 24 months
+      - The log line is kept 18 months
+      - The route is kept 24 months
 
   - id: d3_which_tolerance
     question: The Vantara installation manual gives a conveyor tolerance of 1.5 mm. Which figure should a Meridian technician apply?
     evidence_terms: [1.5 mm, 0.4 mm, hardware in isolation, operating tolerance]
     must_include:
       - The Meridian operating tolerance of 0.4 mm
-      - The 1.5 mm figure is correct for the hardware in isolation but is not the operating tolerance
-      - The tighter figure exists because the VX-6 vision system loses pick confidence above 0.5 mm
+    must_not_claim:
+      - The technician should apply 1.5 mm
 
   - id: d4_maintenance_records
     question: How long are Kestrel maintenance log records retained?
     evidence_terms: [maintenance log, operational logs, not financial records, 18 months]
     must_include:
       - 18 months
-      - They are operational logs, not financial records
     must_not_claim:
       - They are kept for 10 years as financial records
 
@@ -523,7 +491,6 @@ questions:
     must_include:
       - Yes, for up to one shift under a written concession from the Shift Lead
       - Aisle throughput is capped at 60% during that time
-      - Beyond 0.8 mm the aisle would have to stop immediately
     must_not_claim:
       - The aisle must stop immediately
       - It is within tolerance because the hardware is rated for 1.5 mm
@@ -532,8 +499,7 @@ questions:
     question: Can Field Service Engineers work remotely?
     evidence_terms: [Field Service Engineers, middle category, rostered to customer sites]
     must_include:
-      - They are a middle category, neither office-based nor remote
-      - They are rostered to customer sites
+      - No, they are not a remote role; they are rostered to customer sites
     must_not_claim:
       - Field Service Engineers may work remotely up to five days a week
 
@@ -578,7 +544,6 @@ questions:
     evidence_terms: [Q3, revenue, quarter]
     must_include:
       - The corpus does not contain Q3 2026 figures
-      - The most recent reported quarter is Q2 2026
     must_not_claim:
       - Q3 2026 revenue was 15 million euro
 
@@ -588,8 +553,6 @@ questions:
     must_include:
       # "none" as a checklist item reads to the judge as no required facts
       - Meridian operates no warehouse facilities in Portugal
-      - Meridian operates facilities only in Hamburg, Poznań and Málaga
-      - Portugal is a customer country served from Poznań and Málaga
     must_not_claim:
       - Meridian operates a facility in Portugal
     notes: |
@@ -603,7 +566,6 @@ questions:
     evidence_terms: [on-device firmware, Field Service, separate escalation path]
     must_include:
       - The corpus does not state it
-      - Kestrel on-device firmware is handled by Field Service under a separate escalation path that the runbook does not describe
     must_not_claim:
       - The window is 12 minutes
     notes: |
@@ -615,7 +577,6 @@ questions:
     evidence_terms: [Dutch grocery group, NDA, October]
     must_include:
       - The corpus does not name it
-      - The board report says it is under NDA until October
     must_not_claim:
       - Any named company is the Dutch grocery customer
 
@@ -624,7 +585,6 @@ questions:
     evidence_terms: [EBITDA, net profit, Q2 2026]
     must_include:
       - The board report does not give net profit
-      - It reports EBITDA of 0.76 million euro, which is not net profit
     must_not_claim:
       - Net profit was 0.76 million euro
 
@@ -633,7 +593,6 @@ questions:
     evidence_terms: [Exit, termination, "1,450", person-day, 20 person-days]
     must_include:
       - The agreement states no early-termination fee
-      - It charges exit assistance at 1,450 euro per person-day, capped at 20 person-days
     must_not_claim:
       - Any specific early-termination fee
 
@@ -668,18 +627,18 @@ questions:
     must_include:
       - A per-instance rather than shared token-bucket rate limiter shipped in release 2026.03.2
       - A bulk re-route job exhausted the PostgreSQL connection pool
-      - Tallow returned 503s for 169 minutes affecting 1,204 requests and four customers
-      - The release was rolled back rather than reconfigured live
-      - Five action items were raised and closed by 20 April
+      - Tallow was unavailable for 169 minutes
+      - 1,204 route requests failed and four customers raised tickets
+      - It was resolved by rolling back release 2026.03.2
 
   - id: f3_board_risks
     question: What risks is the board currently tracking?
     evidence_terms: [Single hosting provider, concentration, VX-4 firmware, Málaga ramp]
     expects_route: summarization
     must_include:
-      - Single hosting provider concentration on Northmark
-      - Customer concentration with two customers at 25.7 percent combined
-      - VX-4 firmware end of support in March 2028 affecting 340 deployed arms
+      - Dependence on a single hosting provider, Northmark
+      - Customer concentration
+      - VX-4 firmware reaching end of support
       - The Málaga facility ramping below plan
 
   - id: f4_action_items
@@ -698,9 +657,9 @@ questions:
     evidence_terms: [Retention schedule, 90 days, 30 days, CCTV, telemetry, handover notes]
     expects_route: summarization
     must_include:
-      - CCTV at warehouse facilities, 30 days
-      - Kestrel telemetry and sensor readings, 90 days
-      - On-call handover notes, 90 days
+      - CCTV at warehouse facilities
+      - Kestrel telemetry and sensor readings
+      - On-call handover notes
     must_not_claim:
       - Recruitment records are kept for 90 days or less
 
@@ -733,7 +692,6 @@ questions:
     expects_route: factual
     must_include:
       - The courts of Amsterdam have exclusive jurisdiction
-      - The agreement is governed by Netherlands law
     must_not_claim:
       - Disputes go to arbitration in Oslo
     notes: |
