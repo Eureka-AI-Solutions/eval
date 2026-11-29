@@ -104,6 +104,7 @@ func upload(ctx context.Context, args []string) error {
 	waitFor := fs.Duration("wait", 6*time.Hour, "how long to wait for indexing")
 	poll := fs.Duration("poll", 30*time.Second, "status poll interval")
 	retry := fs.Bool("retry", false, "re-send files stuck in pending or failed for processing")
+	limit := fs.Int("limit", 0, "upload at most this many missing files, then wait for them; 0 uploads all")
 	fs.Parse(args)
 	if *dir == "" {
 		return errors.New("-corpus is required")
@@ -121,7 +122,10 @@ func upload(ctx context.Context, args []string) error {
 		return err
 	}
 	todo := t["missing"]
-	fmt.Printf("%s on %s: %d files, %d to upload\n", m.Corpus, target(), len(m.Files), len(todo))
+	if *limit > 0 && len(todo) > *limit {
+		todo = todo[:*limit]
+	}
+	fmt.Printf("%s on %s: %d files, %d missing, uploading %d\n", m.Corpus, target(), len(m.Files), len(t["missing"]), len(todo))
 	for i, name := range todo {
 		body, err := os.ReadFile(filepath.Join(*dir, "docs", name))
 		if err != nil {
@@ -154,9 +158,14 @@ func upload(ctx context.Context, args []string) error {
 			return err
 		}
 		printTally(t)
-		if len(t["ready"])+len(t["failed"]) == len(m.Files) {
+		// settled once nothing uploaded is still pending, processing or summarizing
+		if len(t["ready"])+len(t["failed"])+len(t["missing"]) == len(m.Files) {
 			if n := len(t["failed"]); n > 0 {
 				return fmt.Errorf("%d documents failed to process, e.g. %s", n, t["failed"][0])
+			}
+			if n := len(t["missing"]); n > 0 {
+				fmt.Printf("batch indexed; %d files still to upload, run upload again\n", n)
+				return nil
 			}
 			fmt.Println("all documents ready")
 			return nil
