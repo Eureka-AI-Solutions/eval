@@ -396,7 +396,7 @@ func askOne(ctx context.Context, c *eureka.Client, timeout time.Duration, q ques
 
 func main() {
 	if len(os.Args) < 2 {
-		fmt.Fprintln(os.Stderr, "usage: eureka upload|status|ask [flags]")
+		fmt.Fprintln(os.Stderr, "usage: eureka upload|status|check|ask [flags]")
 		os.Exit(2)
 	}
 	if err := dotenv.Load(".env"); err != nil {
@@ -411,6 +411,8 @@ func main() {
 		err = upload(ctx, os.Args[2:])
 	case "status":
 		err = status(ctx, os.Args[2:])
+	case "check":
+		err = check(ctx, os.Args[2:])
 	case "ask":
 		err = ask(ctx, os.Args[2:])
 	default:
