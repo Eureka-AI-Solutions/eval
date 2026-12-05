@@ -116,7 +116,7 @@ func ask(ctx context.Context, args []string) error {
 		}
 		est := int(float64(c.m.TotalTokens)*tokenRatio) + 2000
 		if est > info.ContextLength {
-			return fmt.Errorf("%s does not fit %s: about %d tokens against a %d-token context; leave it out of this run",
+			return fmt.Errorf("%s does not fit %s: about %d tokens against a %d-token context",
 				c.m.Corpus, *model, est, info.ContextLength)
 		}
 		cs = append(cs, c)
